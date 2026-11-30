@@ -119,7 +119,7 @@ test("each request with an id gets exactly 1 JSON-RPC 2.0 reply that carries tha
       const [reply] = replies;
       expect(reply?.jsonrpc).toBe("2.0");
       expect(reply?.id).toEqual(parsed(JSON.stringify(id)));
-      expect(REPLY_SHAPES).toContainEqual(reply?.fields);
+      expect(REPLY_SHAPES).toContainEqual([...(reply?.fields ?? [])]);
     }),
   );
 });
