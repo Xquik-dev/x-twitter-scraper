@@ -2,6 +2,10 @@
 
 # Xquik X (Twitter) scraper, Twitter API alternatifi ve MCP sunucusu
 
+[![Framer, Xquik ile kayan tweet şeridi yapıyor](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[Framer'ın Xquik scraper'larını Claude Code, Codex, Cursor & daha fazlasıyla nasıl kullandığını](https://youtu.be/4UOSpoOoC3Y?t=367)
+6:07'den itibaren izle.
+
 Xquik'in X (Twitter) scraper hizmetiyle tweet ve gönderi arayabilirsiniz.
 Profilleri, takipçileri ve yanıtları REST, MCP, SDK, CLI, webhook ve Apify ile dışa aktarabilirsiniz.
 Twitter API alternatifi olarak kullanabilirsiniz. Herkese açık veriler için X geliştirici hesabı gerekmez.
@@ -12,7 +16,7 @@ Xquik yalnızca teslim edilen, benzersiz ve filtrenize uyan sonuçlar için ücr
 Xquik bağımsızdır ve X Corp. ile bağlantılı değildir.
 
 <p align="center">
-  <a href="README.md">English</a> ·
+  <a href="../README.md">English</a> ·
   <a href="README.es.md">Español</a> ·
   <strong>Türkçe</strong> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -25,7 +29,7 @@ Xquik bağımsızdır ve X Corp. ile bağlantılı değildir.
 
 <!-- trust:win:start -->
 
-2026-10-15 tarihinde Xquik X Tweet Scraper saniyede 170 tweet okudu, 1.000 sonuç $0,155 tuttu. 4 rakip Actor içinde en hızlısı saniyede 12,5 okudu. En ucuzu 1.000 sonuç için $0,173 tuttu. [Her çalıştırmayı karşılaştırın](https://xquik.com/benchmarks#benchmark-x-tweet-scraper).
+2026-10-15 tarihinde Xquik X Tweet Scraper saniyede 170 tweet okudu, 1.000 sonuç $0,155 tuttu. 4 rakip Actor içinde en hızlısı saniyede 12,5 okudu. En ucuzu 1.000 sonuç için $0,173 tuttu. [Her çalıştırmayı karşılaştırın](https://xquik.com/benchmarks#benchmark-x-tweet-scraper). Çoğu rakip Actor, filtrelemeden ve tekrarları ayıklamadan önce ücret alır. Xquik yalnızca teslim edilen, benzersiz ve filtreye uyan sonuçlar için ücret alır.
 
 <!-- trust:win:end -->
 
@@ -148,20 +152,6 @@ değeri değiştirmeden kopyalayın. `has_next_page` değeri `true` olduğu sür
 devam edin. Filtreler yüzünden boş dönen bir sayfadan sonra da başka bir sayfa
 gelebilir.
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://youtu.be/4UOSpoOoC3Y?t=367">
-        <img src="https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg" alt="Framer connects Xquik MCP to coding agents" width="720">
-      </a>
-      <br>
-      <strong>Framer demosu</strong>
-      <br>
-      <sub>Xquik MCP bağlantısını <a href="https://youtu.be/4UOSpoOoC3Y?t=367">Connect Framer to Claude Code, Codex, Cursor, and more</a> videosunda 6:07'den itibaren izleyebilirsiniz.</sub>
-    </td>
-  </tr>
-</table>
-
 <!-- trust:start -->
 
 ## Karşılaştırmalar ve kullanım
@@ -171,12 +161,12 @@ gelebilir.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- Bu deponun Skill'leri skills.sh'te 1.500+ kez kuruldu ([kaynak](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1544 -->
-- Xquik'in Apify'daki X (Twitter) scraper Actor'larını 11.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 11846 -->
-- Xquik'in Apify'daki X (Twitter) scraper Actor'ları 8.400.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 8467303 -->
-- 4,66/5 puan, X Tweet Scraper için 16 Apify yorumundan ([kaynak](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.66 16 -->
+- Bu deponun Skill'leri skills.sh'te 1.500+ kez kuruldu ([kaynak](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1560 -->
+- Xquik'in Apify'daki X (Twitter) scraper Actor'larını 17.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 17146 -->
+- Xquik'in Apify'daki X (Twitter) scraper Actor'ları 12.000.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 12011341 -->
+- 4,73/5 puan, X Tweet Scraper için 17 Apify yorumundan ([kaynak](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-2026-11-08 tarihinde kontrol edildi. Her sayıyı tarihi ve kaynağıyla [xquik.com/benchmarks](https://xquik.com/benchmarks) sayfasında ya da [JSON](https://xquik.com/trust.json) olarak gör.
+2026-11-30 tarihinde kontrol edildi. Her sayıyı tarihi ve kaynağıyla [xquik.com/benchmarks](https://xquik.com/benchmarks) sayfasında ya da [JSON](https://xquik.com/trust.json) olarak görebilirsiniz.
 
 <!-- trust:end -->
 
@@ -355,9 +345,8 @@ x-twitter-scraper x:tweets search \
 
 Actor'ı Apify hesabınız ve token'ınızla Apify Console veya API üzerinden çalıştırın.
 
-29 Ağustos 2026'ya kadar Free planında satır başına $0.015 ödersiniz. Ücretli
-planlarda bu tutar $0.00015 olur. Bu tarihten sonra tüm planlarda tutar $0.00015
-olur. Platform kullanımının ücreti ayrıdır. Tanılama satırlarını
+Tüm Apify planlarında teslim edilen satır başına $0.00015 ödersiniz. Platform
+kullanımının ücreti ayrıdır. Tanılama satırlarını
 `resultType !== "diagnostic"` ile ayıklayın.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -529,10 +518,10 @@ Projenize uyan SDK'yı veya aracı kullanın.
 - [Ücretlendirme](https://docs.xquik.com/guides/billing)
 - [Toplu iş akışı](https://docs.xquik.com/guides/extraction-workflow)
 - [MCP kılavuzu](https://docs.xquik.com/mcp/overview)
-- [X API istek kılavuzu](skills/x-twitter-scraper/references/reads.md)
-- [Güvenlik kılavuzu](skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
-- [API karşılaştırması](skills/x-twitter-scraper/references/compare-faq.md)
-- [İngilizce README](README.md)
+- [X API istek kılavuzu](../skills/x-twitter-scraper/references/reads.md)
+- [Güvenlik kılavuzu](../skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
+- [API karşılaştırması](../skills/x-twitter-scraper/references/compare-faq.md)
+- [İngilizce README](../README.md)
 
 ## Lisans
 

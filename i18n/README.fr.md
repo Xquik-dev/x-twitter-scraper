@@ -2,6 +2,10 @@
 
 # API de scraping X (Twitter) et serveur MCP Twitter de Xquik
 
+[![Framer crée un ticker de tweets avec Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[Découvrez comment Framer utilise les scrapers Xquik](https://youtu.be/4UOSpoOoC3Y?t=367)
+avec Claude Code, Codex, Cursor & d'autres outils, à partir de 6:07.
+
 Utilisez ce scraper X (Twitter) de Xquik pour rechercher des tweets et des posts.
 Exportez profils, abonnés et réponses avec REST, MCP, les SDKs, la CLI, les webhooks et Apify.
 C'est une alternative à l'API Twitter. Les lectures publiques ne demandent aucun compte développeur X.
@@ -12,7 +16,7 @@ Xquik facture seulement les résultats livrés, uniques et conformes à vos filt
 Xquik est indépendant et n'est pas affilié à X Corp.
 
 <p align="center">
-  <a href="README.md">English</a> ·
+  <a href="../README.md">English</a> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.tr.md">Türkçe</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -25,7 +29,7 @@ Xquik est indépendant et n'est pas affilié à X Corp.
 
 <!-- trust:win:start -->
 
-Le 2026-10-15, Xquik X Tweet Scraper a lu 170 tweets par seconde à 0,155 $ les 1 000. Le plus rapide des 4 Actors concurrents a lu 12,5 par seconde. Le moins cher coûtait 0,173 $ les 1 000. [Comparer chaque exécution](https://xquik.com/benchmarks#benchmark-x-tweet-scraper).
+Le 2026-10-15, Xquik X Tweet Scraper a lu 170 tweets par seconde à 0,155 $ les 1 000. Le plus rapide des 4 Actors concurrents a lu 12,5 par seconde. Le moins cher coûtait 0,173 $ les 1 000. [Comparer chaque exécution](https://xquik.com/benchmarks#benchmark-x-tweet-scraper). La plupart des Actors concurrents facturent avant de filtrer ou de dédoublonner. Xquik ne facture que les résultats livrés, uniques et conformes au filtre.
 
 <!-- trust:win:end -->
 
@@ -145,20 +149,6 @@ La réponse contient des posts et un curseur pour la page suivante. Copiez le
 curseur sans le modifier. Continuez tant que `has_next_page` vaut `true`. Une
 page filtrée vide peut encore avoir une page suivante.
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://youtu.be/4UOSpoOoC3Y?t=367">
-        <img src="https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg" alt="Framer connects Xquik MCP to coding agents" width="720">
-      </a>
-      <br>
-      <strong>Framer demo</strong>
-      <br>
-      <sub>Watch <a href="https://youtu.be/4UOSpoOoC3Y?t=367">Connect Framer to Claude Code, Codex, Cursor, and more</a> at 6:07 for the Xquik MCP connection.</sub>
-    </td>
-  </tr>
-</table>
-
 <!-- trust:start -->
 
 ## Benchmarks et utilisation
@@ -168,12 +158,12 @@ page filtrée vide peut encore avoir une page suivante.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1 500+ installations des Skills de ce dépôt sur skills.sh ([source](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1544 -->
-- 11 000+ utilisateurs des Actors de scraping X (Twitter) de Xquik sur Apify ([source](https://apify.com/xquik)) <!-- trust:apify-users 11846 -->
-- 8 400 000+ exécutions des Actors de scraping X (Twitter) de Xquik sur Apify ([source](https://apify.com/xquik)) <!-- trust:apify-runs 8467303 -->
-- 4,66 sur 5 pour X Tweet Scraper d'après 16 avis Apify ([source](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.66 16 -->
+- 1 500+ installations des Skills de ce dépôt sur skills.sh ([source](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1560 -->
+- 17 000+ utilisateurs des Actors de scraping X (Twitter) de Xquik sur Apify ([source](https://apify.com/xquik)) <!-- trust:apify-users 17146 -->
+- 12 000 000+ exécutions des Actors de scraping X (Twitter) de Xquik sur Apify ([source](https://apify.com/xquik)) <!-- trust:apify-runs 12011341 -->
+- 4,73 sur 5 pour X Tweet Scraper d'après 17 avis Apify ([source](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-Vérifié le 2026-11-08. Chaque nombre, sa date et sa source sont sur [xquik.com/benchmarks](https://xquik.com/benchmarks) ou en [JSON](https://xquik.com/trust.json).
+Vérifié le 2026-11-30. Chaque nombre, sa date et sa source sont sur [xquik.com/benchmarks](https://xquik.com/benchmarks) ou en [JSON](https://xquik.com/trust.json).
 
 <!-- trust:end -->
 
@@ -351,8 +341,7 @@ x-twitter-scraper x:tweets search \
 
 Lancez l'Actor dans Apify Console ou son API avec un compte et un token Apify.
 
-Jusqu'au 29 août 2026, l'offre Free coûte $0.015 par ligne livrée. Les offres
-payantes coûtent $0.00015. Ensuite, toutes coûteront $0.00015. L'utilisation de
+Toutes les offres Apify coûtent $0.00015 par ligne livrée. L'utilisation de
 la plateforme est facturée à part. Excluez les diagnostics avec `resultType !== "diagnostic"`.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -522,10 +511,10 @@ Utilisez le SDK ou l'outil adapté à votre projet.
 - [Facturation](https://docs.xquik.com/guides/billing)
 - [Parcours d'extraction](https://docs.xquik.com/guides/extraction-workflow)
 - [Guide MCP](https://docs.xquik.com/mcp/overview)
-- [Guide des requêtes de l'API X](skills/x-twitter-scraper/references/reads.md)
-- [Guide de sécurité](skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
-- [Comparatif des APIs](skills/x-twitter-scraper/references/compare-faq.md)
-- [README anglais complet](README.md)
+- [Guide des requêtes de l'API X](../skills/x-twitter-scraper/references/reads.md)
+- [Guide de sécurité](../skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
+- [Comparatif des APIs](../skills/x-twitter-scraper/references/compare-faq.md)
+- [README anglais complet](../README.md)
 
 ## Licence
 

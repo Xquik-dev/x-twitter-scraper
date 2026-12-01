@@ -2,6 +2,10 @@
 
 # Xquik X(Twitter) Scraper API 및 Twitter MCP 서버
 
+[![Framer가 Xquik으로 트윗 티커를 만드는 모습](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[Framer가 Xquik 스크레이퍼를 Claude Code, Codex, Cursor 등과 함께 사용하는 방법](https://youtu.be/4UOSpoOoC3Y?t=367)을
+6:07부터 보세요.
+
 Xquik의 X(Twitter) 스크레이퍼로 트윗과 게시물을 검색하세요.
 프로필, 팔로워, 답글은 REST, MCP, SDK, CLI, webhook, Apify로 내보낼 수 있습니다.
 Twitter API 대안으로 쓸 수 있습니다. 공개 데이터 읽기에는 X 개발자 계정이 필요 없습니다.
@@ -12,7 +16,7 @@ Xquik은 필터에 맞고 중복되지 않은 결과를 전달했을 때만 요�
 Xquik은 독립 서비스이며 X Corp.과 제휴 관계가 없습니다.
 
 <p align="center">
-  <a href="README.md">English</a> ·
+  <a href="../README.md">English</a> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.tr.md">Türkçe</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -25,7 +29,7 @@ Xquik은 독립 서비스이며 X Corp.과 제휴 관계가 없습니다.
 
 <!-- trust:win:start -->
 
-2026-10-15 측정에서 Xquik X Tweet Scraper는 초당 트윗 170개를 읽었고 1,000개당 $0.155였습니다. 경쟁 Actor 4개 중 가장 빠른 것은 초당 12.5개, 가장 저렴한 것은 1,000개당 $0.173였습니다. [각 실행 비교하기](https://xquik.com/benchmarks#benchmark-x-tweet-scraper).
+2026-10-15 측정에서 Xquik X Tweet Scraper는 초당 트윗 170개를 읽었고 1,000개당 $0.155였습니다. 경쟁 Actor 4개 중 가장 빠른 것은 초당 12.5개, 가장 저렴한 것은 1,000개당 $0.173였습니다. [각 실행 비교하기](https://xquik.com/benchmarks#benchmark-x-tweet-scraper). 대부분의 경쟁 Actor는 필터링과 중복 제거 전에 과금합니다. Xquik은 전달된 고유하고 필터에 맞는 결과에만 과금합니다.
 
 <!-- trust:win:end -->
 
@@ -140,20 +144,6 @@ type SearchResponse = {
 `has_next_page`가 `true`인 동안 계속 요청하세요. 필터 결과가 빈 페이지에도 다음
 페이지가 있을 수 있습니다.
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://youtu.be/4UOSpoOoC3Y?t=367">
-        <img src="https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg" alt="Framer connects Xquik MCP to coding agents" width="720">
-      </a>
-      <br>
-      <strong>Framer demo</strong>
-      <br>
-      <sub>Watch <a href="https://youtu.be/4UOSpoOoC3Y?t=367">Connect Framer to Claude Code, Codex, Cursor, and more</a> at 6:07 for the Xquik MCP connection.</sub>
-    </td>
-  </tr>
-</table>
-
 <!-- trust:start -->
 
 ## 벤치마크와 사용 현황
@@ -163,12 +153,12 @@ type SearchResponse = {
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 이 저장소의 Skill은 skills.sh에서 1,500회 이상 설치되었습니다 ([출처](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1544 -->
-- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor 사용자는 11,000명 이상입니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-users 11846 -->
-- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor는 8,400,000회 이상 실행되었습니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-runs 8467303 -->
-- X Tweet Scraper는 Apify 리뷰 16개에서 5점 만점에 4.66점입니다 ([출처](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.66 16 -->
+- 이 저장소의 Skill은 skills.sh에서 1,500회 이상 설치되었습니다 ([출처](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1560 -->
+- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor 사용자는 17,000명 이상입니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-users 17146 -->
+- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor는 12,000,000회 이상 실행되었습니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-runs 12011341 -->
+- X Tweet Scraper는 Apify 리뷰 17개에서 5점 만점에 4.73점입니다 ([출처](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-2026-11-08에 확인했습니다. 각 숫자의 날짜와 출처는 [xquik.com/benchmarks](https://xquik.com/benchmarks) 또는 [JSON](https://xquik.com/trust.json)에서 볼 수 있습니다.
+2026-11-30에 확인했습니다. 각 숫자의 날짜와 출처는 [xquik.com/benchmarks](https://xquik.com/benchmarks) 또는 [JSON](https://xquik.com/trust.json)에서 볼 수 있습니다.
 
 <!-- trust:end -->
 
@@ -346,8 +336,7 @@ x-twitter-scraper x:tweets search \
 
 Apify 계정과 token으로 Apify Console 또는 API에서 Actor를 실행하세요.
 
-2026년 8월 29일까지 Free 요금제는 전달 행당 $0.015, 유료 요금제는
-$0.00015입니다. 이후에는 모든 요금제가 $0.00015입니다. 플랫폼 사용료는 별도입니다.
+모든 Apify 요금제에서 전달 행당 $0.00015입니다. 플랫폼 사용료는 별도입니다.
 진단 행은 `resultType !== "diagnostic"`으로 제외하세요.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -508,10 +497,10 @@ Xquik은 사용할 수 있는 데이터만 반환합니다. 누락된 필드를 
 - [요금 안내](https://docs.xquik.com/guides/billing)
 - [대량 추출 흐름](https://docs.xquik.com/guides/extraction-workflow)
 - [MCP 가이드](https://docs.xquik.com/mcp/overview)
-- [X API 요청 가이드](skills/x-twitter-scraper/references/reads.md)
-- [보안 가이드](skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
-- [API 비교](skills/x-twitter-scraper/references/compare-faq.md)
-- [영문 전체 README](README.md)
+- [X API 요청 가이드](../skills/x-twitter-scraper/references/reads.md)
+- [보안 가이드](../skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
+- [API 비교](../skills/x-twitter-scraper/references/compare-faq.md)
+- [영문 전체 README](../README.md)
 
 ## 라이선스
 

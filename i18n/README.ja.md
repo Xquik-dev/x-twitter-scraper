@@ -2,12 +2,15 @@
 
 # Xquik の X（Twitter）Scraper API と Twitter MCP サーバー
 
+[![FramerがXquikでツイートのティッカーを作る様子](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[FramerがXquikのスクレイパーをClaude Code、Codex、Cursorなどと一緒に使う様子](https://youtu.be/4UOSpoOoC3Y?t=367)を6:07から視聴できます。
+
 Xquik の X（Twitter）スクレイパーで、ツイートと投稿を検索できます。プロフィール、フォロワー、返信は REST、MCP、SDK、CLI、webhook、Apify で出力できます。Twitter API の代替として使えます。公開データの読み取りに X 開発者アカウントは不要です。
 
 Xquik は世界最速かつ最安値の X（Twitter）スクレイパーサービスで、最も網羅的な X（Twitter）データを提供します。他の多くの Apify Actor は、フィルターや重複排除の前に課金します。Xquik が課金するのは、配信した結果のうち、重複がなくフィルター条件に合うものだけです。行を水増しすることもありません。Xquik は独立したサービスで、X Corp. とは提携していません。
 
 <p align="center">
-  <a href="README.md">English</a> ·
+  <a href="../README.md">English</a> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.tr.md">Türkçe</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -20,7 +23,7 @@ Xquik は世界最速かつ最安値の X（Twitter）スクレイパーサー�
 
 <!-- trust:win:start -->
 
-2026-10-15 の計測で、Xquik X Tweet Scraper は毎秒 170 件のツイートを読み取り、1,000 件あたり $0.155 でした。競合 4 件の Actor のうち最速は毎秒 12.5 件、最安は 1,000 件あたり $0.173 でした。[各実行を比較する](https://xquik.com/benchmarks#benchmark-x-tweet-scraper)。
+2026-10-15 の計測で、Xquik X Tweet Scraper は毎秒 170 件のツイートを読み取り、1,000 件あたり $0.155 でした。競合 4 件の Actor のうち最速は毎秒 12.5 件、最安は 1,000 件あたり $0.173 でした。[各実行を比較する](https://xquik.com/benchmarks#benchmark-x-tweet-scraper)。多くの競合 Actor はフィルターと重複除去の前に課金します。Xquik は、届けた重複のない、フィルターに合う結果だけに課金します。
 
 <!-- trust:win:end -->
 
@@ -134,20 +137,6 @@ type SearchResponse = {
 レスポンスには投稿と次ページ用のカーソルが含まれます。カーソルは変更せずにコピーします。
 `has_next_page` が `true` の間は続けます。空のフィルター結果にも次ページがあり得ます。
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://youtu.be/4UOSpoOoC3Y?t=367">
-        <img src="https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg" alt="Framer connects Xquik MCP to coding agents" width="720">
-      </a>
-      <br>
-      <strong>Framer demo</strong>
-      <br>
-      <sub>Watch <a href="https://youtu.be/4UOSpoOoC3Y?t=367">Connect Framer to Claude Code, Codex, Cursor, and more</a> at 6:07 for the Xquik MCP connection.</sub>
-    </td>
-  </tr>
-</table>
-
 <!-- trust:start -->
 
 ## ベンチマークと利用状況
@@ -157,12 +146,12 @@ type SearchResponse = {
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- このリポジトリの Skill は skills.sh で 1,500 回以上インストールされています ([出典](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1544 -->
-- Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 11,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 11846 -->
-- Apify にある Xquik の X（Twitter）スクレイパー Actor は 8,400,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 8467303 -->
-- X Tweet Scraper は Apify で 16 件のレビューから 5 点中 4.66 点です ([出典](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.66 16 -->
+- このリポジトリの Skill は skills.sh で 1,500 回以上インストールされています ([出典](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1560 -->
+- Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 17,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 17146 -->
+- Apify にある Xquik の X（Twitter）スクレイパー Actor は 12,000,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 12011341 -->
+- X Tweet Scraper は Apify で 17 件のレビューから 5 点中 4.73 点です ([出典](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-2026-11-08 に確認しました。各数値の日付と出典は [xquik.com/benchmarks](https://xquik.com/benchmarks) か [JSON](https://xquik.com/trust.json) で確認できます。
+2026-11-30 に確認しました。各数値の日付と出典は [xquik.com/benchmarks](https://xquik.com/benchmarks) か [JSON](https://xquik.com/trust.json) で確認できます。
 
 <!-- trust:end -->
 
@@ -338,8 +327,7 @@ x-twitter-scraper x:tweets search \
 
 Apify のアカウントと token を使い、Apify Console または API から Actor を実行します。
 
-2026 年 8 月 29 日までは、Free プランが配信行ごとに $0.015、
-有料プランが $0.00015 です。以降は全プランが $0.00015 になります。
+すべての Apify プランで、配信行ごとに $0.00015 です。
 プラットフォーム利用料は別です。診断行は `resultType !== "diagnostic"` で除外します。
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -500,10 +488,10 @@ X データの収集も、その方法と利用が適用法に従う限り、一
 - [課金](https://docs.xquik.com/guides/billing)
 - [一括取得フロー](https://docs.xquik.com/guides/extraction-workflow)
 - [MCP ガイド](https://docs.xquik.com/mcp/overview)
-- [X API リクエストガイド](skills/x-twitter-scraper/references/reads.md)
-- [セキュリティガイド](skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
-- [API 比較](skills/x-twitter-scraper/references/compare-faq.md)
-- [英語版 README](README.md)
+- [X API リクエストガイド](../skills/x-twitter-scraper/references/reads.md)
+- [セキュリティガイド](../skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
+- [API 比較](../skills/x-twitter-scraper/references/compare-faq.md)
+- [英語版 README](../README.md)
 
 ## ライセンス
 

@@ -2,12 +2,15 @@
 
 # Xquik X（Twitter）抓取 API 与 Twitter MCP 服务器
 
+[![Framer 用 Xquik 制作推文滚动条](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[观看 Framer 如何在 Claude Code、Codex、Cursor 等工具中使用 Xquik 抓取工具](https://youtu.be/4UOSpoOoC3Y?t=367)，从 6:07 开始。
+
 使用 Xquik 的 X（Twitter）抓取工具搜索推文和帖子。通过 REST、MCP、SDK、CLI、webhook 和 Apify 导出资料、关注者和回复。它是 Twitter API 的替代方案。读取公开数据无需 X 开发者账号。
 
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X（Twitter）数据也最完整。其他大多数 Apify Actor 在过滤或去重之前就已计费。Xquik 只对已交付、不重复且符合过滤条件的结果收费，绝不虚增行数。Xquik 是独立服务，与 X Corp. 无关联。
 
 <p align="center">
-  <a href="README.md">English</a> ·
+  <a href="../README.md">English</a> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.tr.md">Türkçe</a> ·
   <strong>简体中文</strong> ·
@@ -20,7 +23,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X（Twitter）
 
 <!-- trust:win:start -->
 
-2026-10-15 的测试中，Xquik X Tweet Scraper 每秒读取 170 条推文，每 1,000 条 $0.155。4 个竞品 Actor 中最快的每秒读取 12.5 条，最便宜的每 1,000 条 $0.173。[比较每次运行](https://xquik.com/benchmarks#benchmark-x-tweet-scraper)。
+2026-10-15 的测试中，Xquik X Tweet Scraper 每秒读取 170 条推文，每 1,000 条 $0.155。4 个竞品 Actor 中最快的每秒读取 12.5 条，最便宜的每 1,000 条 $0.173。[比较每次运行](https://xquik.com/benchmarks#benchmark-x-tweet-scraper)。多数竞品 Actor 在过滤和去重之前就计费。Xquik 只对交付的、不重复且符合筛选条件的结果计费。
 
 <!-- trust:win:end -->
 
@@ -133,20 +136,6 @@ type SearchResponse = {
 响应包含帖子和下一页游标。请原样复制游标，不要自行解析或修改。
 当 `has_next_page` 为 `true` 时继续请求。筛选后的空页仍可能有下一页。
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://youtu.be/4UOSpoOoC3Y?t=367">
-        <img src="https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg" alt="Framer connects Xquik MCP to coding agents" width="720">
-      </a>
-      <br>
-      <strong>Framer demo</strong>
-      <br>
-      <sub>Watch <a href="https://youtu.be/4UOSpoOoC3Y?t=367">Connect Framer to Claude Code, Codex, Cursor, and more</a> at 6:07 for the Xquik MCP connection.</sub>
-    </td>
-  </tr>
-</table>
-
 <!-- trust:start -->
 
 ## 基准测试与使用情况
@@ -156,12 +145,12 @@ type SearchResponse = {
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 本仓库的 Skill 在 skills.sh 上至少安装了 1,500 次 ([来源](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1544 -->
-- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少有 11,000 位用户 ([来源](https://apify.com/xquik)) <!-- trust:apify-users 11846 -->
-- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少运行了 8,400,000 次 ([来源](https://apify.com/xquik)) <!-- trust:apify-runs 8467303 -->
-- X Tweet Scraper 在 Apify 上获得 4.66 分（满分 5 分），共 16 条评价 ([来源](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.66 16 -->
+- 本仓库的 Skill 在 skills.sh 上至少安装了 1,500 次 ([来源](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1560 -->
+- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少有 17,000 位用户 ([来源](https://apify.com/xquik)) <!-- trust:apify-users 17146 -->
+- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少运行了 12,000,000 次 ([来源](https://apify.com/xquik)) <!-- trust:apify-runs 12011341 -->
+- X Tweet Scraper 在 Apify 上获得 4.73 分（满分 5 分），共 17 条评价 ([来源](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-检查日期为 2026-11-08。可在 [xquik.com/benchmarks](https://xquik.com/benchmarks) 查看每个数字的日期和来源，也可获取 [JSON](https://xquik.com/trust.json)。
+检查日期为 2026-11-30。可在 [xquik.com/benchmarks](https://xquik.com/benchmarks) 查看每个数字的日期和来源，也可获取 [JSON](https://xquik.com/trust.json)。
 
 <!-- trust:end -->
 
@@ -336,8 +325,7 @@ x-twitter-scraper x:tweets search \
 
 可在 Apify Console 或 Apify API 中运行 Actor。需要 Apify 账号和 token。
 
-2026 年 8 月 29 日前，Free 方案每交付一行收费 $0.015，付费方案收费
-$0.00015。之后所有方案均为 $0.00015。平台使用费另计。请用
+所有 Apify 方案均为每交付一行收费 $0.00015。平台使用费另计。请用
 `resultType !== "diagnostic"` 排除诊断行。
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -493,10 +481,10 @@ Xquik 返回当前可用的数据。它不会编造缺失字段，也不会恢�
 - [计费](https://docs.xquik.com/guides/billing)
 - [批量提取流程](https://docs.xquik.com/guides/extraction-workflow)
 - [MCP 指南](https://docs.xquik.com/mcp/overview)
-- [X API 请求指南](skills/x-twitter-scraper/references/reads.md)
-- [安全指南](skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
-- [API 对比](skills/x-twitter-scraper/references/compare-faq.md)
-- [英文完整版 README](README.md)
+- [X API 请求指南](../skills/x-twitter-scraper/references/reads.md)
+- [安全指南](../skills/x-twitter-scraper/SKILL.md#keep-accounts-and-money-safe)
+- [API 对比](../skills/x-twitter-scraper/references/compare-faq.md)
+- [英文完整版 README](../README.md)
 
 ## 许可证
 
