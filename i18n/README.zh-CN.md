@@ -146,8 +146,8 @@ type SearchResponse = {
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
 - 本仓库的 Skill 在 skills.sh 上至少安装了 1,500 次 ([来源](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1565 -->
-- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少有 19,000 位用户 ([来源](https://apify.com/xquik)) <!-- trust:apify-users 19749 -->
-- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少运行了 13,000,000 次 ([来源](https://apify.com/xquik)) <!-- trust:apify-runs 13431134 -->
+- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少有 19,000 位用户 ([来源](https://apify.com/xquik)) <!-- trust:apify-users 19734 -->
+- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少运行了 13,000,000 次 ([来源](https://apify.com/xquik)) <!-- trust:apify-runs 13437977 -->
 - X Tweet Scraper 在 Apify 上获得 4.73 分（满分 5 分），共 17 条评价 ([来源](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
 检查日期为 2026-12-07。可在 [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) 查看每个数字的日期和来源，也可获取 [JSON](https://xquik.com/trust.json)。
