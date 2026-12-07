@@ -29,7 +29,7 @@ Xquik es independiente y no está afiliado a X Corp.
 
 <!-- trust:win:start -->
 
-El 2026-10-15, Xquik X Tweet Scraper leyó 170 tweets por segundo a $0.155 por cada 1,000. El más rápido de 4 Actors rivales leyó 12.5 por segundo. El más barato costó $0.173 por cada 1,000. [Compara cada ejecución](https://xquik.com/benchmarks#benchmark-x-tweet-scraper). La mayoría de los Actors rivales cobran antes de filtrar o quitar duplicados. Xquik cobra solo los resultados entregados, únicos y que cumplen el filtro.
+El 2026-10-15, Xquik X Tweet Scraper leyó 170 tweets por segundo a $0.155 por cada 1,000. El más rápido de 4 Actors rivales leyó 12.5 por segundo. El más barato costó $0.173 por cada 1,000. [Compara cada ejecución](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). La mayoría de los Actors rivales cobran antes de filtrar o quitar duplicados. Xquik cobra solo los resultados entregados, únicos y que cumplen el filtro.
 
 <!-- trust:win:end -->
 
@@ -157,12 +157,12 @@ página filtrada puede estar vacía y aun tener otra página.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1,500+ instalaciones de los Skills de este repositorio en skills.sh ([fuente](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1560 -->
-- 17,000+ usuarios de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-users 17146 -->
-- 12,000,000+ ejecuciones de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-runs 12011341 -->
+- 1,500+ instalaciones de los Skills de este repositorio en skills.sh ([fuente](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1565 -->
+- 19,000+ usuarios de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-users 19749 -->
+- 13,000,000+ ejecuciones de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-runs 13431134 -->
 - 4.73 de 5 para X Tweet Scraper con 17 reseñas en Apify ([fuente](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-Revisado el 2026-11-30. Mira cada número con su fecha y fuente en [xquik.com/benchmarks](https://xquik.com/benchmarks) o en [JSON](https://xquik.com/trust.json).
+Revisado el 2026-12-07. Mira cada número con su fecha y fuente en [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) o en [JSON](https://xquik.com/trust.json).
 
 <!-- trust:end -->
 
