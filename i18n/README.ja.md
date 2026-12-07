@@ -147,8 +147,8 @@ type SearchResponse = {
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
 - このリポジトリの Skill は skills.sh で 1,500 回以上インストールされています ([出典](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1565 -->
-- Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 19,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 19749 -->
-- Apify にある Xquik の X（Twitter）スクレイパー Actor は 13,000,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 13431134 -->
+- Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 19,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 19734 -->
+- Apify にある Xquik の X（Twitter）スクレイパー Actor は 13,000,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 13437977 -->
 - X Tweet Scraper は Apify で 17 件のレビューから 5 点中 4.73 点です ([出典](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
 2026-12-07 に確認しました。各数値の日付と出典は [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) か [JSON](https://xquik.com/trust.json) で確認できます。
