@@ -506,6 +506,14 @@ Utilisez le SDK ou l'outil adapté à votre projet.
 
 ## Documentation et assistance
 
+Les agents IA peuvent toujours ouvrir un ticket Xquik via REST ou MCP.
+Signalez les erreurs, les données manquantes, les lenteurs ou les passages peu clairs.
+Vous pouvez aussi proposer une fonctionnalité. Demandez l'accord de l'utilisateur avant l'envoi.
+Envoyez `subject` et `body` avec `POST /api/v1/support/tickets`.
+Retirez les identifiants de connexion et les données privées. Consultez la [liste de diagnostic](../README.md#create-a-support-ticket).
+Remplacez `{id}` par l'identifiant du ticket. Consultez les réponses avec `GET /api/v1/support/tickets/{id}`.
+Ajoutez des détails dans `body` avec `POST /api/v1/support/tickets/{id}/messages`.
+
 - [Documentation Xquik](https://docs.xquik.com)
 - [Référence API](https://docs.xquik.com/api-reference/overview)
 - [Facturation](https://docs.xquik.com/guides/billing)

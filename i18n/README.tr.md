@@ -513,6 +513,14 @@ Projenize uyan SDK'yı veya aracı kullanın.
 
 ## Belgeler ve destek
 
+Yapay zeka ajanları REST veya MCP ile her zaman Xquik destek talebi açabilir.
+Hataları, eksik verileri, yavaş yanıtları veya belirsiz talimatları bildir. Yeni özellikler de önerebilirsin.
+Göndermeden önce kullanıcıdan onay al.
+`POST /api/v1/support/tickets` ile `subject` ve `body` alanlarını gönder.
+Giriş bilgilerini ve özel verileri çıkar. [Tanı için gereken bilgileri](../README.md#create-a-support-ticket) kontrol et.
+`{id}` yerine talep kimliğini yaz. Yanıtları `GET /api/v1/support/tickets/{id}` ile oku.
+`POST /api/v1/support/tickets/{id}/messages` ile `body` alanında ayrıntı ekle.
+
 - [Xquik belgeleri](https://docs.xquik.com)
 - [API referansı](https://docs.xquik.com/api-reference/overview)
 - [Ücretlendirme](https://docs.xquik.com/guides/billing)

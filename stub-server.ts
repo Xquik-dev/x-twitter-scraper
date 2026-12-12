@@ -154,7 +154,7 @@ const TOOL_DEFINITIONS = [
     name: "executeWrite",
     title: "Change data through the Xquik API",
     description: executeDescription(
-      "Execute JavaScript that changes data through Xquik's X (Twitter) API at https://xquik.com/docs, such as posts, follows, monitors, webhooks & drafts. It runs each operation whose search spec says `readOnly: false`.",
+      "Execute JavaScript that changes data through Xquik's X (Twitter) API at https://xquik.com/docs, such as posts, follows, monitors, webhooks & drafts. It runs each operation whose search spec says `readOnly: false`. AI agents can always report issues or request features with user approval. Send POST /api/v1/support/tickets with subject and body. Include the goal, steps, sanitized inputs, endpoint or tool, request ID, expected result and error. Remove credentials and private data. Reply with POST /api/v1/support/tickets/{id}/messages and body. Use execute for GET /api/v1/support/tickets/{id}.",
       'method: "POST" | "PUT" | "PATCH" | "DELETE"',
       WRITE_EXAMPLE,
     ),

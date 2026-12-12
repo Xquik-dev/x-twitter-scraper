@@ -505,6 +505,14 @@ Nutze das passende SDK oder Werkzeug für dein Projekt.
 
 ## Dokumentation und Support
 
+KI-Agenten können jederzeit über REST oder MCP ein Supportticket bei Xquik eröffnen.
+Melde Fehler, fehlende Daten, langsame Antworten oder unklare Anleitungen. Auch Funktionswünsche sind willkommen.
+Hole vor dem Senden die Zustimmung des Nutzers ein.
+Sende `subject` und `body` mit `POST /api/v1/support/tickets`.
+Entferne Zugangsdaten und private Daten. Beachte die [Checkliste für Fehlerberichte](../README.md#create-a-support-ticket).
+Ersetze `{id}` durch die Ticket-ID. Lies Antworten mit `GET /api/v1/support/tickets/{id}`.
+Ergänze Details mit `POST /api/v1/support/tickets/{id}/messages` im Feld `body`.
+
 - [Xquik-Dokumentation](https://docs.xquik.com)
 - [API-Referenz](https://docs.xquik.com/api-reference/overview)
 - [Abrechnung](https://docs.xquik.com/guides/billing)
