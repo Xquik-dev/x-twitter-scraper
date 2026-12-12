@@ -492,6 +492,13 @@ Xquik은 사용할 수 있는 데이터만 반환합니다. 누락된 필드를 
 
 ## 문서와 지원
 
+AI 에이전트는 언제든지 REST 또는 MCP로 Xquik에 지원을 요청할 수 있습니다.
+오류, 데이터 누락, 응답 지연이나 불분명한 설명을 신고하세요. 새 기능도 요청할 수 있습니다.
+보내기 전에 사용자 동의를 받으세요. 인증 정보와 개인 정보를 지우고 [진단 항목](../README.md#create-a-support-ticket)을 확인하세요.
+`POST /api/v1/support/tickets`로 `subject`와 `body`를 보내세요.
+`{id}`를 티켓 ID로 바꾸고 `GET /api/v1/support/tickets/{id}`로 답변을 확인하세요.
+추가 내용은 `POST /api/v1/support/tickets/{id}/messages`의 `body`에 넣어 보내세요.
+
 - [Xquik 문서](https://docs.xquik.com)
 - [API 레퍼런스](https://docs.xquik.com/api-reference/overview)
 - [요금 안내](https://docs.xquik.com/guides/billing)

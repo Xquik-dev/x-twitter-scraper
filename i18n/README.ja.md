@@ -483,6 +483,13 @@ X データの収集も、その方法と利用が適用法に従う限り、一
 
 ## ドキュメントとサポート
 
+AI エージェントは REST または MCP からいつでも Xquik に問い合わせできます。
+エラー、データの欠落、応答の遅れ、説明のわかりにくい箇所を報告できます。機能の要望も送れます。
+送信前にユーザーの同意を得てください。認証情報や個人情報を除き、[報告項目](../README.md#create-a-support-ticket)を確認してください。
+`POST /api/v1/support/tickets` で `subject` と `body` を送信します。
+`{id}` をチケット ID に置き換え、`GET /api/v1/support/tickets/{id}` で返信を確認します。
+詳細を追加するには、`POST /api/v1/support/tickets/{id}/messages` で `body` を送信します。
+
 - [Xquik ドキュメント](https://docs.xquik.com)
 - [API リファレンス](https://docs.xquik.com/api-reference/overview)
 - [課金](https://docs.xquik.com/guides/billing)
