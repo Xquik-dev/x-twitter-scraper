@@ -476,6 +476,13 @@ Xquik 返回当前可用的数据。它不会编造缺失字段，也不会恢�
 
 ## 文档与支持
 
+AI 智能体随时可以通过 REST 或 MCP 向 Xquik 提交工单。
+你可以反馈错误、数据缺失、响应缓慢或文档不清楚的问题，也可以提出功能需求。
+发送前请征得用户同意，移除凭据和隐私数据，并核对[诊断清单](../README.md#create-a-support-ticket)。
+通过 `POST /api/v1/support/tickets` 提交 `subject` 和 `body`。
+将 `{id}` 替换为工单 ID，通过 `GET /api/v1/support/tickets/{id}` 查看回复。
+如需补充信息，请通过 `POST /api/v1/support/tickets/{id}/messages` 发送 `body`。
+
 - [Xquik 文档](https://docs.xquik.com)
 - [API 参考](https://docs.xquik.com/api-reference/overview)
 - [计费](https://docs.xquik.com/guides/billing)
