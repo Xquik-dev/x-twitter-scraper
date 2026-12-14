@@ -153,12 +153,12 @@ type SearchResponse = {
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 이 저장소의 Skill은 skills.sh에서 1,500회 이상 설치되었습니다 ([출처](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1565 -->
-- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor 사용자는 19,000명 이상입니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-users 19734 -->
-- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor는 13,000,000회 이상 실행되었습니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-runs 13437977 -->
+- 이 저장소의 Skill은 skills.sh에서 1,500회 이상 설치되었습니다 ([출처](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
+- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor 사용자는 21,000명 이상입니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
+- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor는 14,000,000회 이상 실행되었습니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
 - X Tweet Scraper는 Apify 리뷰 17개에서 5점 만점에 4.73점입니다 ([출처](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-2026-12-07에 확인했습니다. 각 숫자의 날짜와 출처는 [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) 또는 [JSON](https://xquik.com/trust.json)에서 볼 수 있습니다.
+2026-12-14에 확인했습니다. 각 숫자의 날짜와 출처는 [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) 또는 [JSON](https://xquik.com/trust.json)에서 볼 수 있습니다.
 
 <!-- trust:end -->
 
