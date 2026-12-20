@@ -53,9 +53,9 @@ release is API-key-only. Pi has no native MCP client.
 5. In a chat, select **+ > Connectors**, enable Xquik, then select **Connect** and approve access.
 
 Leave advanced client ID and client secret fields empty. Free accounts can add
-1 custom connector. On Team and Enterprise plans, an Owner or Primary Owner
-must first add the Web connector under **Organization settings > Connectors >
-Add > Custom**. The feature is currently beta.
+1 custom connector. On Team and Enterprise plans, an Owner adds the Web
+connector first. Open **Organization settings > Connectors > Add > Custom**.
+The feature is currently beta.
 
 ### Claude Desktop
 
@@ -230,9 +230,9 @@ Run `/mcp auth xquik` to complete OAuth.
 copilot mcp add --transport http xquik https://xquik.com/mcp
 ```
 
-If your installed CLI does not recognize those flags, start `copilot`, run
-`/mcp add`, choose HTTP, name the server `xquik`, enter the endpoint above, and
-save. This interactive path works across Copilot CLI command variants.
+If those flags fail, start `copilot` and run `/mcp add`. Choose HTTP, name the
+server `xquik`, enter the endpoint above, and save. This interactive path works
+across Copilot CLI command variants.
 
 In an interactive Copilot CLI session, run `/mcp auth xquik`. Enterprise policy
 may block servers that are not on the organization allowlist.

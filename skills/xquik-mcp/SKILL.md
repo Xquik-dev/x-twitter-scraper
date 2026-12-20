@@ -85,9 +85,9 @@ Get the user's approval before sending a report or reading private replies.
 In MCP, find the route with `search` & call it with `execute`.
 When `executeWrite` is available, use it for both POST requests.
 Over REST, this endpoint accepts only a full-access API key. Use one only if
-the user already holds it. If the user holds a read-only or scoped key, do not
-ask them to create or switch to a full-access key. Draft the report so they
-can send it to `support@xquik.com` instead.
+the user already holds it. For a read-only or scoped key, never ask for a
+full-access key. Draft the report so they can send it to `support@xquik.com`
+instead.
 
 1. Send `POST /api/v1/support/tickets` with JSON fields `subject` & `body`.
 2. Save the ticket's `publicId` as `{id}`. MCP returns `public_id`.
