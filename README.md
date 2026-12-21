@@ -1,12 +1,13 @@
 # X (Twitter) Scraper API & MCP Server by Xquik
 
-[![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
-[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
-with Claude Code, Codex, Cursor & more, from 6:07.
+[![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)
+
+[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367) with Claude Code, Codex & Cursor, from 6:07.
 
 Use this X (Twitter) scraper by Xquik to search tweets & posts.
-Export profiles, followers & replies through REST, MCP, SDKs, CLI, webhooks & Apify.
-It's an X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
+Run X (Twitter) search, export X (Twitter) followers & track X (Twitter) trends.
+Read profiles, timelines, threads & replies through REST, MCP, SDKs, CLI, webhooks & Apify.
+It's a pay-per-use X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
 
 Xquik is the world's fastest and cheapest X (Twitter) scraper service with the most complete X (Twitter) data.
 Most other Apify Actors charge before filtering or deduplication.
@@ -101,12 +102,13 @@ The command discovers `x-twitter-scraper`, `xquik-mcp`, and `xquik-social-resear
 You need an `XQUIK_API_KEY` for the request below. Public reads need no official
 X (Twitter) developer account or connected X account.
 
-Private reads and X account actions require a connected X account. Never send
-X passwords, cookies, session exports, or 2FA codes. Keep them out of Xquik and
-agent chats.
+Connect an X account only for write actions & private endpoints, never public reads.
+Never send X passwords, cookies, session exports, or 2FA codes.
+Keep them out of Xquik and agent chats.
 
 Create an API key in the
-[Xquik dashboard](https://dashboard.xquik.com/en/account?tab=api-keys). Then run this request.
+[Xquik dashboard](https://dashboard.xquik.com/en/api-keys).
+Send that X (Twitter) API key in the `x-api-key` header. Then run this request.
 
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
@@ -182,8 +184,11 @@ Checked on 2026-12-14. See each number with its date & source on [xquik.com/en/b
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/13731/badge)](https://www.bestpractices.dev/projects/13731)
 
-## What you pay for
+## X (Twitter) API pricing & billing
 
+Compare X (Twitter) API pricing & cost with pay-per-use Xquik credits.
+Pay-as-you-go credits cost $0.00015 per returned tweet, profile, or follower.
+Monthly plans start at $20, down to $0.00012 per credit on Business.
 Xquik bills only delivered, unique, filter-matching results.
 Server-side filters remove unwanted tweets before billing.
 An estimate shows usage before each bulk job.
@@ -465,9 +470,9 @@ an estimate as a final invoice.
 
 ## Monitoring, events, and webhooks
 
-Create account or keyword monitors for ongoing detection. Active monitors check
-every second. Each active monitor costs 30 credits per hour. That price
-includes stored events and webhook deliveries.
+Create an X (Twitter) monitor to monitor X (Twitter) accounts or keywords.
+Active monitors check every second & cost 30 credits per hour.
+That price includes stored events & X (Twitter) webhook deliveries.
 
 ```bash
 curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
@@ -525,7 +530,7 @@ stable IDs. Have a lawful purpose and a deletion plan for collected data.
 | Do it yourself | Full control over code and storage | You own browser state, pacing, proxies, breakage, and maintenance |
 
 Compare providers with the same query, filters, result limit & delivery format.
-[Compare each measured run](https://xquik.com/benchmarks).
+[Compare each measured run](https://xquik.com/en/benchmarks).
 
 ## Common questions
 
@@ -543,6 +548,18 @@ the response says another page exists. Deduplicate stable IDs across retries.
 Responses may omit optional fields. Some bounded reply reads can return `424` with
 safe partial rows and a diagnostic. Keep those rows, disclose coverage, and
 follow the suggested fallback. Retry only documented transient failures.
+
+### How does X (Twitter) API pricing compare to the official X API?
+
+Xquik charges $0.00015 per tweet, profile, or follower on pay-as-you-go credits.
+Monthly plans start at $20 & empty filtered searches cost nothing.
+Read the [X (Twitter) API pricing guide](https://docs.xquik.com/guides/billing) for full rates.
+
+### Can I search old tweets and build a Twitter archive?
+
+Yes. Search tweets by date with X (Twitter) advanced search operators.
+Export an X (Twitter) timeline, X (Twitter) thread, or X (Twitter) follower list.
+Save any X (Twitter) archive or tweet archive as JSON, CSV, or XLSX.
 
 ### Can Xquik post Tweets and send DMs?
 
@@ -572,7 +589,7 @@ Get qualified advice for regulated, sensitive, or unclear work.
 | [X (Twitter) API Kotlin SDK](https://github.com/Xquik-dev/x-twitter-scraper-kotlin) | `com.xquik.api:x-twitter-scraper-kotlin` |
 | [X (Twitter) API C# SDK for .NET](https://github.com/Xquik-dev/x-twitter-scraper-csharp) | `dotnet add package XTwitterScraper` |
 | [X (Twitter) API PHP SDK](https://github.com/Xquik-dev/x-twitter-scraper-php) | `composer require xquik/x-twitter-scraper` |
-| [Twitter CLI & X CLI](https://github.com/Xquik-dev/x-twitter-scraper-cli) | `go install github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@latest` |
+| [X (Twitter) CLI](https://github.com/Xquik-dev/x-twitter-scraper-cli) | `go install github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@latest` |
 | [Terraform provider for X API monitors](https://github.com/Xquik-dev/terraform-provider-x-twitter-scraper) | [Terraform Registry](https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper/latest) |
 | [TweetClaw, the OpenClaw Twitter plugin](https://github.com/Xquik-dev/tweetclaw) | `openclaw plugins install clawhub:@xquik/tweetclaw` |
 | [Hermes Agent Twitter plugin](https://github.com/Xquik-dev/hermes-tweet) | `hermes plugins install Xquik-dev/hermes-tweet --enable` |
