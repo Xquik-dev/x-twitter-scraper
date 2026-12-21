@@ -1,6 +1,6 @@
 ---
 name: clean-followers
-description: "Use when the user wants to inspect X followers for bots or inactive accounts. Report candidates only. The user removes accounts in the dashboard or X app."
+description: "Use to inspect X (Twitter) followers for bots or inactive accounts. Report candidates only. Require per-account confirmation before any removal or block."
 license: MIT
 metadata:
   internal: true
@@ -26,9 +26,9 @@ metadata:
     credentialProxy: false
 ---
 
-# Clean X followers
+# Clean X (Twitter) followers
 
-Identify likely bots or inactive followers. The API only reports candidates. The user blocks or unfollows accounts on X or the Xquik dashboard.
+Identify likely bots or inactive Twitter followers. This guide reports candidates only. Remove or block an account only after explicit per-account confirmation.
 
 ## Choose an endpoint
 
@@ -55,7 +55,7 @@ Poll `GET /extractions/{id}` until `status: "completed"`, then `GET /extractions
    - Flag accounts that match the declared count and age thresholds.
    - Flag missing avatars and copied or empty bios for review.
 3. Show the user a flagged shortlist.
-4. If removal is desired, direct the user to the Xquik dashboard or X app. The API does not expose a block endpoint.
+4. If the user asks to remove or block specific accounts, review each handle first. Use `POST /x/users/{id}/remove-follower` or `POST /x/users/{id}/block` only after per-account confirmation.
 
 ## Leave removal to the user
 

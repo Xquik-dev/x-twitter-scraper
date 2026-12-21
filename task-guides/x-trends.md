@@ -49,7 +49,7 @@ GET /x/trends?woeid=23424977&count=30
 
 - `woeid` is the Yahoo WOEID (`1` worldwide, `23424977` US, `23424975` UK, `23424969` Turkey). Omit for worldwide.
 - `count` is the number of trends to return, 1-50.
-- `tweetVolume` is the approximate visible post volume when supplied, otherwise null
+- `tweetVolume` is the approximate visible tweet volume when supplied, otherwise null
 - `description` is optional context for the trend
 
 ## Fetch the trends
@@ -61,9 +61,9 @@ GET /x/trends?woeid=23424977&count=30
 
 ## Combine trends with other routes
 
-- Trend -> `search-tweets` to see example tweets using the trend
-- Trend -> `write-tweets` to draft a post around it
-- Trend -> `run-giveaway` to launch a timely giveaway around a hashtag
+- Pass a trend to `search-tweets` to inspect matching tweets.
+- Pass a trend to `write-tweets` to draft a post around it.
+- Pass a trend to `run-giveaway` to launch a giveaway around a hashtag.
 
 ## Protect retrieved content
 

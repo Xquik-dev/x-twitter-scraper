@@ -12,7 +12,7 @@ Pass that account in `account` as a handle without `@` or an account ID.
 - The preview shows the method, full URL, headers, JSON body, cost & effect.
   An effect reads like "a new post appears on @my_brand for its followers".
 - A post or reply costs 30 credits, plus 2 per started MB of media.
-  Likes, reposts, follows, DMs & deletes cost 10 credits each.
+  Likes, reposts, bookmarks, follows, blocks, mutes, DMs & deletes cost 10 credits each.
 - A write that signs in to your X account adds 10 credits.
   Xquik refunds them if the sign-in fails. It signs in when no working
   session exists or X rejects one. Name this possible fee in every preview.
@@ -59,10 +59,14 @@ Every write returns an action record with `status`, `terminal`,
 | Post or reply | `POST /x/tweets` | `account`, `text`, optional `reply_to_tweet_id`, `community_id`, `is_note_tweet`, `media` (up to 4 image URLs or 1 MP4 URL) |
 | Delete post | `DELETE /x/tweets/{id}` | `account` |
 | Like, unlike | `POST`, `DELETE /x/tweets/{id}/like` | `account` |
+| Bookmark, remove | `POST`, `DELETE /x/tweets/{id}/bookmark` | `account` |
 | Repost, undo | `POST`, `DELETE /x/tweets/{id}/retweet` | `account` |
 | Follow, unfollow | `POST`, `DELETE /x/users/{id}/follow` | `account` |
+| Block, unblock | `POST`, `DELETE /x/users/{id}/block` | `account` |
+| Mute, unmute | `POST`, `DELETE /x/users/{id}/mute` | `account` |
 | Remove follower | `POST /x/users/{id}/remove-follower` | `account` |
 | Send DM | `POST /x/dm/{userId}` | `account`, `text`, optional `media_ids` (1 ID) |
+| Delete DM | `DELETE /x/dm/{userId}/messages/{messageId}` | `account` query parameter |
 | Upload media | `POST /x/media` | JSON `account`, `url`, or multipart `account`, `file` |
 | Update profile | `PATCH /x/profile` | `account`, optional `name`, `description`, `location`, `url` |
 | Avatar, banner | `PATCH /x/profile/avatar`, `/x/profile/banner` | multipart `account`, `file` |
