@@ -35,8 +35,8 @@ use Authorization Code with S256 PKCE and the `mcp:tools` scope.
 
 Use the [canonical client compatibility matrix](https://docs.xquik.com/mcp/overview#client-compatibility)
 for current per-client support. Cline and Qwen Code support OAuth.
-Affected Goose releases need an environment-backed API key. Roo Code's archived final
-release is API-key-only. Pi has no native MCP client.
+Pi 1.0.0 has native MCP. Goose supports native OAuth.
+Roo Code's archived final release accepts only API keys.
 
 > Start OAuth from the MCP client. Do not open Xquik login routes
 > directly. Do not proxy Xquik credentials through local bridge packages or
@@ -155,7 +155,7 @@ Add this to `~/.cursor/mcp.json` or `.cursor/mcp.json`.
 ```
 
 Cursor starts OAuth after the server returns `401`. You can also run
-`cursor-agent mcp login xquik`.
+`agent mcp login xquik`.
 
 ### VS Code
 
@@ -237,9 +237,32 @@ across Copilot CLI command variants.
 In an interactive Copilot CLI session, run `/mcp auth xquik`. Enterprise policy
 may block servers that are not on the organization allowlist.
 
+### Pi
+
+Pi 1.0.0 has native MCP and OAuth.
+
+```bash
+pi mcp add xquik --url https://xquik.com/mcp
+pi mcp login xquik
+pi mcp list
+```
+
+For an API key instead, pass `--bearer-token-env-var XQUIK_API_KEY` when adding the server.
+
+### Goose
+
+Goose supports native OAuth over Streamable HTTP.
+
+```bash
+goose session --with-streamable-http-extension https://xquik.com/mcp
+```
+
+Complete the browser authorization flow. Goose also supports environment-backed API-key headers.
+
 ## API key fallback
 
 Use fallback only when the client cannot complete OAuth.
+Create an API key at [dashboard.xquik.com/en/api-keys](https://dashboard.xquik.com/en/api-keys).
 Use its documented secure secret-input or environment-variable mechanism.
 Load `XQUIK_API_KEY` from a password manager or operating-system secret store.
 Keep keys out of shell commands, history, configuration files, tool code, & commits.
@@ -251,7 +274,7 @@ eligible read routes only.
 
 ## After setup
 
-[Use docs, search, & execute safely](../SKILL.md#tools).
+[Use docs, search, execute, & whoami safely](../SKILL.md#tools).
 Binary downloads & uncataloged account changes use REST or dashboard flows.
 
 AI agents can always [create a support ticket](../SKILL.md#create-a-support-ticket)

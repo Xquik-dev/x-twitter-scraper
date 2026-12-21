@@ -10,7 +10,7 @@
   "uiHints": {
     "apiKey": {
       "label": "Xquik API key",
-      "help": "Create an API key on the Xquik dashboard account page.",
+      "help": "Create an API key at https://dashboard.xquik.com/en/api-keys.",
       "sensitive": true,
       "placeholder": "xq_..."
     }
