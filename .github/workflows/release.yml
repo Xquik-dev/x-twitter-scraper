@@ -86,6 +86,7 @@ jobs:
 
   publish:
     needs: build
+    environment: npm
     if: github.ref_type == 'tag' && (github.event_name == 'push' || !inputs.dry_run)
     runs-on: ubuntu-24.04
     timeout-minutes: 10
