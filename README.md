@@ -168,12 +168,12 @@ or [open the complete documentation](https://docs.xquik.com).
 
 ## Benchmarks & usage
 
-[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://skills.sh/xquik-dev/x-twitter-scraper)
+[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://www.skills.sh/xquik-dev/x-twitter-scraper)
 [![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://apify.com/xquik)
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1,500+ installs of this repo's Skills on skills.sh ([source](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
+- 1,500+ installs of this repo's Skills on skills.sh ([source](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
 - 24,000+ users of Xquik's X (Twitter) scraper Actors on Apify ([source](https://apify.com/xquik)) <!-- trust:apify-users 24645 -->
 - 16,000,000+ runs of Xquik's X (Twitter) scraper Actors on Apify ([source](https://apify.com/xquik)) <!-- trust:apify-runs 16180582 -->
 - 4.26 of 5 for the X Tweet Scraper from 20 Apify reviews ([source](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
@@ -187,8 +187,9 @@ Checked on 2026-12-21. See each number with its date & source on [xquik.com/en/b
 ## X (Twitter) API pricing & billing
 
 Compare X (Twitter) API pricing & cost with pay-per-use Xquik credits.
-Pay-as-you-go credits cost $0.00015 per returned tweet, profile, or follower.
-Monthly plans start at $20, down to $0.00012 per credit on Business.
+Reads bill 1 credit per returned tweet, profile, or follower, at $0.00015 per credit.
+Monthly plans start with Starter at $20/month for 140,000 monthly credits.
+Business lowers each credit down to about $0.00012 on the largest plan.
 Xquik bills only delivered, unique, filter-matching results.
 Server-side filters remove unwanted tweets before billing.
 An estimate shows usage before each bulk job.
@@ -212,7 +213,7 @@ An estimate shows usage before each bulk job.
 | Profiles | Lookup, batch lookup, search, followers, following, relationships, account details, and availability |
 | Other X (Twitter) data | Lists, communities, trends, Spaces, articles, bookmarks, notifications, and supported feeds |
 | AI analysis | Sentiment, brand mentions, news classification, market signals, viral score, and your own labels, at 2 credits per analyzed post |
-| Bulk work | 23 extraction types, estimates, result caps, multi-target jobs, cursor pages, and exports |
+| Bulk work | 24 extraction types, estimates, result caps, multi-target jobs, cursor pages, and exports |
 | Monitoring | Account monitors, keyword monitors, stored events, and signed webhooks |
 | Delivery | JSON, CSV, Markdown, PDF, TXT, XLSX, API pages, and webhook events |
 | Integrations | REST, MCP, Skills, typed SDKs, CLI, Apify Actors, n8n, Zapier, Make, and Pipedream |
@@ -384,7 +385,7 @@ Filter diagnostic rows with `resultType !== "diagnostic"`.
 
 Apify users wrote these reviews. The quotes are exact and unedited. Each review
 reports 1 user's experience. It does not prove the same result for everyone.
-[Apify tells Actor developers to share user testimonials](https://docs.apify.com/academy/actor-marketing-playbook/promote-your-actor/social-media).
+[Apify tells Actor developers to share user testimonials](https://docs.apify.com/academy/build-and-publish/promote-your-actor/social-media).
 
 | Actor | Exact review | Reviewer and review date | Rating |
 | --- | --- | --- | ---: |
@@ -551,8 +552,8 @@ follow the suggested fallback. Retry only documented transient failures.
 
 ### How does X (Twitter) API pricing compare to the official X API?
 
-Xquik charges $0.00015 per tweet, profile, or follower on pay-as-you-go credits.
-Monthly plans start at $20 & empty filtered searches cost nothing.
+Xquik bills 1 credit per tweet, profile, or follower, at $0.00015 per credit.
+Monthly Starter plans cost $20/month, and empty filtered searches cost nothing.
 Read the [X (Twitter) API pricing guide](https://docs.xquik.com/guides/billing) for full rates.
 
 ### Can I search old tweets and build a Twitter archive?
