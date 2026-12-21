@@ -307,48 +307,49 @@ post's thread.
 
 - `xquik/x-reply-scraper` delivered 200 useful replies at $0.000156 per useful
   reply, 19.7 per second & 100 fields per row.
-  [View run](https://console.apify.com/view/runs/nhLt4g4YMjck0a3EJ)
+  `nhLt4g4YMjck0a3EJ`
 - `xquik/x-reply-scraper` delivered 200 useful replies at $0.000156 per useful
   reply, 16.5 per second & 101 fields per row.
-  [View run](https://console.apify.com/view/runs/d89hq348wWv3uXKbF)
+  `d89hq348wWv3uXKbF`
 - `xquik/x-reply-scraper` delivered 200 useful replies at $0.000157 per useful
   reply, 14.4 per second & 101 fields per row.
-  [View run](https://console.apify.com/view/runs/EviOWh0mfuQCmg5Qb)
+  `EviOWh0mfuQCmg5Qb`
 - `xquik/x-reply-scraper` delivered 200 useful replies at $0.000157 per useful
   reply, 13.6 per second & 101 fields per row.
-  [View run](https://console.apify.com/view/runs/fcaxea2NSgv1bYBz5)
+  `fcaxea2NSgv1bYBz5`
 - `xquik/x-reply-scraper` delivered 200 useful replies at $0.000156 per useful
   reply, 16.5 per second & 100 fields per row.
-  [View run](https://console.apify.com/view/runs/ZPA7cXLo2Cjp5w1K4)
+  `ZPA7cXLo2Cjp5w1K4`
 - `xquik/x-reply-scraper` delivered 200 useful replies at $0.000157 per useful
   reply, 11.3 per second & 100 fields per row.
-  [View run](https://console.apify.com/view/runs/W1WJthlB7HlUlsdn2)
+  `W1WJthlB7HlUlsdn2`
 - `xquik/x-reply-scraper` delivered 200 useful replies at $0.000156 per useful
   reply, 20.1 per second & 100 fields per row.
-  [View run](https://console.apify.com/view/runs/cjEy8ukBzYaMNPLEP)
+  `cjEy8ukBzYaMNPLEP`
 - `xquik/x-reply-scraper` delivered 200 useful replies at $0.000156 per useful
   reply, 20.6 per second & 100 fields per row.
-  [View run](https://console.apify.com/view/runs/7KovOrh4gHEhmypa3)
+  `7KovOrh4gHEhmypa3`
 - `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest` delivered
   200 useful replies at $0.000220 per useful reply, 9.6 per second & 50 fields
-  per row. [View run](https://console.apify.com/view/runs/ayhXrguBqIitOaHiQ)
+  per row. `ayhXrguBqIitOaHiQ`
 - `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest` delivered
   200 useful replies at $0.000220 per useful reply, 8.1 per second & 50 fields
-  per row. [View run](https://console.apify.com/view/runs/dzdRog1lxaEysgPIO)
+  per row. `dzdRog1lxaEysgPIO`
 - `scraper_one/x-post-replies-scraper` delivered 200 useful replies at $0.000263
   per useful reply, 6.6 per second & 15 fields per row.
-  [View run](https://console.apify.com/view/runs/sQOzCIlLD9zZxhOXi)
+  `sQOzCIlLD9zZxhOXi`
 - `api-ninja/x-twitter-replies-retweets-scraper` delivered 200 useful replies at
   $0.000400 per useful reply, 5.0 per second & 33 fields per row.
-  [View run](https://console.apify.com/view/runs/Ld8JStCa5Nnhn6jAH)
+  `Ld8JStCa5Nnhn6jAH`
 - `apidojo/tweet-scraper` delivered 199 useful replies at $0.000402 per useful
   reply, 6.7 per second & 51 fields per row.
-  [View run](https://console.apify.com/view/runs/iwVzxxn5QL5hBsswR)
+  `iwVzxxn5QL5hBsswR`
 
 All runs took place on 2026-10-15 on the Bronze tier. Cost is the customer's
 total spend per useful result. Ours includes the Apify usage our customers pay.
 Fields per row is the median count of non-empty fields. That count includes
-nested fields, & a list counts as 1. Open a run for its input, log & dataset.
+nested fields, & a list counts as 1. Each row lists the Apify run IDs from that
+test.
 
 ## Empty, partial & stopped runs
 
@@ -884,16 +885,17 @@ diagnostics. Pick the one that matches the data you need.
   Use it when the preset analyses do not fit your labels. From $0.0003 per
   analyzed tweet.
 - [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
-  estimates a Viral Score from 0 to 100 & a verdict for every tweet from 8 AI
-  trait answers. Use it when you study why tweets spread or flop. From $0.0003
-  per analyzed tweet.
+  scores every tweet from 0 to 100. It pairs that Viral Score with a verdict
+  from 8 AI traits. Use it when you study why tweets spread or flop. From
+  $0.0003 per analyzed tweet.
 - [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches every
-  new tweet, reply, quote, repost & profile change of accounts, usually in under
-  a second after X shows it, plus keyword tweets & follows. Use it when you need
-  alerts as soon as X shows a tweet. From $0.0045 per monitor-hour.
+  new tweet, reply, quote, repost & profile change. It usually catches each one
+  in under a second after X shows it. It also tracks keyword tweets & follows.
+  Use it when you need alerts as soon as X shows a tweet. From $0.0045 per
+  monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  sends every new tweet, reply, quote & repost of accounts to a Discord channel
-  through its webhook, with no bot to host. Use it when you want an account's
+  sends new tweets, replies, quotes & reposts to Discord. It delivers through
+  your channel webhook with no bot to host. Use it when you want an account's
   tweets in a Discord channel. From $0.0045 per monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   tracks the tweets, deleted tweets, profile changes & follows of crypto
@@ -904,9 +906,9 @@ diagnostics. Pick the one that matches the data you need.
   with each account's full profile. Use it when you read an account's followers
   or follows as a signal. From $0.0045 per monitor-hour.
 - [X (Twitter) Post Tracker](https://apify.com/xquik/x-twitter-post-tracker)
-  records the views, likes, reposts, replies, quotes & bookmarks of chosen posts
-  on each run, with the change since the last run. Use it when you track how
-  posts perform over time. From $0.00015 per snapshot.
+  records views, likes, reposts, replies, quotes & bookmarks. Each run also
+  tracks changes since the previous run. Use it when you track how posts perform
+  over time. From $0.00015 per snapshot.
 
 ## FAQ
 
