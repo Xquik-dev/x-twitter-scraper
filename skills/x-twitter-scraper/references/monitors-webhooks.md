@@ -84,8 +84,8 @@ to a file instead of pasting them into chat.
 ## Webhooks
 
 The user creates webhooks outside the conversation. They add one at
-`https://dashboard.xquik.com/monitors/webhooks` or run this exact request in
-their own environment. Never call it over MCP.
+`https://dashboard.xquik.com/en/monitors/webhooks`. Or they run this exact
+request in their own environment. Never call it over MCP.
 
 ```http
 POST https://xquik.com/api/v1/webhooks

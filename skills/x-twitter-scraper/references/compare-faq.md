@@ -2,10 +2,11 @@
 
 ## Pricing facts
 
-Xquik bills credits. Pay-as-you-go credits cost $0.00015 each. Monthly
-plans bundle credits at a lower rate, down to about $0.00012 on the largest
-plan. Plans sell fixed monthly bundles, so do not price a job by multiplying
-that rate. Current plan prices are in the dashboard.
+Xquik bills credits. Pay-as-you-go credits cost $0.00015 each. Starter plans
+cost $20/month with 140,000 monthly credits. Monthly plans save up to 20%.
+Monthly plans bundle credits at a lower rate, down to about $0.00012 on the
+largest plan. Plans sell fixed monthly bundles, so do not price a job by
+multiplying that rate. Current plan prices are in the dashboard.
 
 | Work | Credits |
 | --- | --- |
@@ -24,6 +25,7 @@ that rate. Current plan prices are in the dashboard.
 | Media download | 1 per tweet with media |
 | Post or reply | 30, plus 2 per started MB of media |
 | Like, repost, follow, their undo calls, remove follower, DM, delete, media upload | 10 per call |
+| Sign-in a write needs, refunded if it fails | 10 |
 | Active monitor | 30 per hour, 720 a day |
 | Giveaway draw | 2, plus 1 per inspected reply, 1 per reposter read, and 1 per follow check |
 
@@ -84,7 +86,7 @@ information, not legal advice.
 
 | Work | Needs |
 | --- | --- |
-| Visible reads, search, profiles, followers, extractions | Xquik API key |
+| Public reads, search, profiles, followers, extractions | Xquik API key |
 | DMs, bookmarks, notifications, home timeline, likers, own likes | Xquik API key and a connected X account |
 | Posts, likes, follows, DMs, profile changes | Xquik API key and a connected X account |
 
