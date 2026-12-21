@@ -2,7 +2,8 @@
 
 # Xquik の X（Twitter）Scraper API と Twitter MCP サーバー
 
-[![FramerがXquikでツイートのティッカーを作る様子](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[![FramerがXquikでツイートのティッカーを作る様子](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)
+
 [FramerがXquikのスクレイパーをClaude Code、Codex、Cursorなどと一緒に使う様子](https://youtu.be/4UOSpoOoC3Y?t=367)を6:07から視聴できます。
 
 Xquik の X（Twitter）スクレイパーで、ツイートと投稿を検索できます。プロフィール、フォロワー、返信は REST、MCP、SDK、CLI、webhook、Apify で出力できます。Twitter API の代替として使えます。公開データの読み取りに X 開発者アカウントは不要です。
@@ -50,7 +51,7 @@ bunx skills@1.5.3 add Xquik-dev/x-api
 
 ### LobeHub
 
-LobeHub にログインし、2 つの Skill をインストールして確認します。
+LobeHub にログインし、3 つの Skill をインストールして確認します。
 
 ```bash
 lh login
@@ -85,12 +86,12 @@ gemini skills list
 
 ## 最初のリクエスト
 
-公式 X 開発者アカウントは不要です。対応する取得ルートでは、X アカウントを接続、
-使用する必要もありません。Xquik API キーだけを使います。非表示データの読み取りと
-X 上の操作には、接続済みの X アカウントが必要です。
+公開データの読み取りに公式 X 開発者アカウントも X アカウント接続も不要です。
+Xquik API キーだけを使います。
+X アカウントの接続は書き込み操作と非公開エンドポイントだけで必要です。
 
-[Xquik ダッシュボード](https://dashboard.xquik.com/en/account?tab=api-keys)で
-API キーを作成します。`XQUIK_API_KEY` として保存し、件数を制限した検索を実行します。
+[Xquik ダッシュボード](https://dashboard.xquik.com/ja/api-keys)で API キーを作成します。
+`XQUIK_API_KEY` として保存し、件数を制限した検索を実行します。
 
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
@@ -141,12 +142,12 @@ type SearchResponse = {
 
 ## ベンチマークと利用状況
 
-[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://skills.sh/xquik-dev/x-twitter-scraper)
+[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://www.skills.sh/xquik-dev/x-twitter-scraper)
 [![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://apify.com/xquik)
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- このリポジトリの Skill は skills.sh で 1,500 回以上インストールされています ([出典](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
+- このリポジトリの Skill は skills.sh で 1,500 回以上インストールされています ([出典](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
 - Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 21,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
 - Apify にある Xquik の X（Twitter）スクレイパー Actor は 14,000,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
 - X Tweet Scraper は Apify で 17 件のレビューから 5 点中 4.73 点です ([出典](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
@@ -160,7 +161,7 @@ type SearchResponse = {
 | 目的 | Xquik の方法 |
 | --- | --- |
 | 直接読み取り | 投稿 ID、URL、ユーザー名、検索条件を送り、構造化 JSON を取得します。 |
-| 大量データ | 対応する 23 種類のデータセットを上限付きジョブで取得します。 |
+| 大量データ | 対応する 24 種類のデータセットを上限付きジョブで取得します。 |
 | フィルター | 日付、言語、投稿者、メディア、反応数で配信前に絞り込みます。 |
 | ジョブ見積もり | ジョブ作成前に使用量を確認します。 |
 | ファイル出力 | CSV、JSON、Markdown、PDF、TXT、XLSX をダウンロードします。 |
@@ -170,7 +171,12 @@ type SearchResponse = {
 
 ## 課金の対象
 
-Xquik が課金するのは、配信した結果のうち、重複がなくフィルター条件に合うものだけです。サーバー側のフィルターが、課金前に不要なツイートを除きます。大量取得の前に、見積もりで使用量を確認できます。
+従量課金クレジットは、ツイート・プロフィール・フォロワー 1 件あたり $0.00015 です。
+初回の従量課金チャージ額は $10 で、未使用クレジットは繰り越されます。
+月額プランは $20 から始まり、Business では 1 クレジットあたり $0.00012 まで下がります。
+Xquik が課金するのは、配信した結果のうち、重複がなくフィルター条件に合うものだけです。
+サーバー側のフィルターが、課金前に不要なツイートを除きます。
+大量取得の前に、見積もりで使用量を確認できます。
 
 フィルター、出力、監視、webhook、クライアントを 1 つのサービスで使えます。
 
@@ -178,9 +184,9 @@ Xquik が課金するのは、配信した結果のうち、重複がなくフ�
 
 | 目的 | 最初に使うもの |
 | --- | --- |
-| ID が分かる投稿を読む | `GET /x/tweets/{id}` |
-| 新着または上位の投稿を検索する | `GET /x/tweets/search` |
-| プロフィールやタイムラインを読む | `GET /x/users/{id}` または `/x/users/{id}/tweets` |
+| ID が分かる投稿を読む | `GET /api/v1/x/tweets/{id}` |
+| 新着または上位の投稿を検索する | `GET /api/v1/x/tweets/search` |
+| プロフィールやタイムラインを読む | `GET /api/v1/x/users/{id}` または `GET /api/v1/x/users/{id}/tweets` |
 | フォロワー、投稿、コミュニティを出力する | 見積もり、確認、extraction 作成の順に進めます。 |
 | アカウントやキーワードを監視する | monitor を作成し、必要なら webhook を追加します。 |
 | AI エージェントから使う | `https://xquik.com/mcp` に接続します。 |
@@ -199,8 +205,10 @@ Xquik が課金するのは、配信した結果のうち、重複がなくフ�
 ## パッケージと MCP の契約
 
 `x-developer` v2.8.1 には Skills とプラグインのメタデータが含まれます。
-ホスト型 MCP は `docs`、`search`、`execute`、`whoami` を提供します。ライブ OpenAPI は
-公開されているすべての REST 操作を定義します。
+ホスト型 MCP は `docs`、`search`、`execute`、`whoami` を提供します。
+`whoami` は不変の Xquik アカウント `id` を返します。
+最新クライアントは `server/discover` で MCP プロトコル `2026-07-28` をネゴシエートします。
+ライブ OpenAPI は公開されているすべての REST 操作を定義します。
 
 `x-developer` は Skill とプラグインのバンドルです。別の
 `x-twitter-scraper` パッケージが TypeScript SDK です。
@@ -337,7 +345,7 @@ Apify のアカウントと token を使い、Apify Console または API から
 以下は Apify ユーザーが投稿したレビューです。引用は英語の原文を変更していません。
 文面を守るため、翻訳は追加していません。各レビューは一人の体験です。
 すべての利用者に同じ結果を保証するものではありません。
-[Apify は Actor 開発者によるユーザーレビューの共有を案内しています](https://docs.apify.com/academy/actor-marketing-playbook/promote-your-actor/social-media).
+[Apify は Actor 開発者によるユーザーレビューの共有を案内しています](https://docs.apify.com/academy/build-and-publish/promote-your-actor/social-media).
 
 | Actor | 英語の原文 | 投稿者と投稿日 | 評価 |
 | --- | --- | --- | ---: |
@@ -378,17 +386,19 @@ hashtag、cashtag を含められます。単語、返信、再投稿、引用�
 再試行、後処理のコストが分かりません。
 
 Xquik は対応するフィルターを配信前に適用します。除外された行には、配信結果の料金が
-かかりません。大量ジョブの前に `POST /extractions/estimate` を呼び出します。
+かかりません。大量ジョブの前に `POST /api/v1/extractions/estimate` を呼び出します。
 
 ## 一括取得、重複排除、課金
 
-一括取得は 23 種類、件数上限、複数対象、ファイル出力に対応します。
-`dedupeAcrossTargets` と `dedupeMode` で重複を制御します。見積もり、保存済み
-ジョブの読み取り、出力ではクレジットを消費しません。
+一括取得は 24 種類、件数上限、複数対象、ファイル出力に対応します。
+`dedupeAcrossTargets` と `dedupeMode` で重複を制御します。
+見積もり、保存済みジョブの読み取り、出力ではクレジットを消費しません。
 
-検索は返却 Tweet ごとに 1 クレジットです。多くの取得結果は 1、記事は 5 です。
-ライブ文書は、重複排除された各行の最終課金をまだ証明していません。見積もりを
-最終請求として扱わないでください。
+検索は返却 Tweet ごとに 1 クレジットです。
+多くの取得結果は 1 クレジット、記事は 5 クレジットです。
+AI 分析は分析した投稿ごとに 2 クレジットです。
+フィルターで除外された行や重複行には課金されません。
+見積もりを最終請求として扱わないでください。
 
 作成前にジョブを見積もります。この呼び出しはクレジットを使いません。
 
@@ -411,9 +421,10 @@ curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## モニター、イベント、webhook
 
-アカウントとキーワードの monitor は変化を継続確認します。有効な monitor は
-1 時間に 30 クレジットです。保存イベントと webhook 配信は含まれます。処理前に
-`X-Xquik-Timestamp`、`X-Xquik-Nonce`、`X-Xquik-Signature` を検証します。
+アカウントとキーワードの monitor は毎秒チェックします。
+有効な monitor は 1 時間に 30 クレジット、1 日あたり 720 クレジットです。
+保存イベントと webhook 配信は含まれます。
+処理前に `X-Xquik-Timestamp`、`X-Xquik-Nonce`、`X-Xquik-Signature` を検証します。
 
 範囲を絞ったクエリでキーワードモニターを作成します。
 
@@ -426,6 +437,17 @@ curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
     "eventTypes": ["tweet.new"]
   }'
 ```
+
+## レート制限
+
+認証済みレスポンスには `RateLimit-Policy` と `RateLimit` ヘッダーが含まれます。
+上限超過時は `Retry-After` 付きの `429` を返します。
+
+| 区分 | 上限 |
+| --- | --- |
+| 読み取り | 毎秒 500 回 |
+| 変更 | 毎分 6,000 回 |
+| X 操作 | 毎分 120 回 |
 
 ## アカウントとエージェントの安全
 
@@ -468,7 +490,7 @@ X データの収集も、その方法と利用が適用法に従う限り、一
 
 プロジェクトに合う SDK またはツールを選んでください。
 
-| Tool | Install or source |
+| ツール | インストールまたはソース |
 | --- | --- |
 | TypeScript | [`bun add x-twitter-scraper`](https://github.com/Xquik-dev/x-twitter-scraper-typescript) |
 | Python | [`pip install x_twitter_scraper`](https://github.com/Xquik-dev/x-twitter-scraper-python) |
@@ -476,7 +498,7 @@ X データの収集も、その方法と利用が適用法に従う限り、一
 | Ruby | [x-twitter-scraper-ruby](https://github.com/Xquik-dev/x-twitter-scraper-ruby) |
 | Java | [x-twitter-scraper-java](https://github.com/Xquik-dev/x-twitter-scraper-java) |
 | Kotlin | [x-twitter-scraper-kotlin](https://github.com/Xquik-dev/x-twitter-scraper-kotlin) |
-| C# and .NET | [XTwitterScraper](https://github.com/Xquik-dev/x-twitter-scraper-csharp) |
+| C#・.NET | [XTwitterScraper](https://github.com/Xquik-dev/x-twitter-scraper-csharp) |
 | PHP | [xquik/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper-php) |
 | CLI | [x-twitter-scraper-cli](https://github.com/Xquik-dev/x-twitter-scraper-cli) |
 | Terraform | [Xquik provider](https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper/latest) |

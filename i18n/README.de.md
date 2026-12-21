@@ -2,9 +2,9 @@
 
 # X (Twitter) Scraper API & Twitter MCP-Server von Xquik
 
-[![Framer baut mit Xquik einen Tweet-Ticker](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
-[Sieh dir an, wie Framer Xquik-Scraper nutzt](https://youtu.be/4UOSpoOoC3Y?t=367),
-mit Claude Code, Codex, Cursor & mehr, ab Minute 6:07.
+[![Framer baut mit Xquik einen Tweet-Ticker](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)
+
+[Sieh, wie Framer Xquik-Scraper nutzt](https://youtu.be/4UOSpoOoC3Y?t=367), mit Claude Code, Codex & Cursor, ab 6:07.
 
 Nutze diesen X (Twitter) Scraper von Xquik, um Tweets & Beiträge zu durchsuchen.
 Exportiere Profile, Follower & Antworten über REST, MCP, SDKs, CLI, Webhooks & Apify.
@@ -95,13 +95,11 @@ gemini skills list
 
 ## Erste Anfrage senden
 
-Du brauchst kein offizielles X-Entwicklerkonto. Für unterstützte Abrufe musst du
-auch kein X-Konto verbinden oder verwenden. Ein Xquik-API-Schlüssel reicht aus.
-Private Lesezugriffe und X-Aktionen benötigen ein verbundenes X-Konto.
+Öffentliche Abrufe brauchen kein offizielles X-Entwicklerkonto und kein verbundenes X-Konto.
+Verbinde ein X-Konto nur für Schreibaktionen und private Endpunkte, nie für öffentliche Abrufe.
 
-Erstelle im [Xquik-Dashboard](https://dashboard.xquik.com/en/account?tab=api-keys)
-einen API-Schlüssel. Speichere ihn als `XQUIK_API_KEY`. Starte dann eine Suche
-mit festem Ergebnislimit.
+Erstelle im [Xquik-Dashboard](https://dashboard.xquik.com/en/api-keys) einen API-Schlüssel.
+Speichere ihn als `XQUIK_API_KEY` und starte eine begrenzte Suche.
 
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
@@ -153,12 +151,12 @@ Eine gefilterte leere Seite kann trotzdem eine Folgeseite haben.
 
 ## Benchmarks & Nutzung
 
-[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://skills.sh/xquik-dev/x-twitter-scraper)
+[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://www.skills.sh/xquik-dev/x-twitter-scraper)
 [![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://apify.com/xquik)
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1.500+ Installationen der Skills dieses Repos auf skills.sh ([Quelle](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
+- 1.500+ Installationen der Skills dieses Repos auf skills.sh ([Quelle](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
 - 21.000+ Nutzer der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
 - 14.000.000+ Läufe der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
 - 4,73 von 5 für X Tweet Scraper aus 17 Apify-Bewertungen ([Quelle](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
@@ -172,7 +170,7 @@ Geprüft am 2026-12-14. Jede Zahl mit Datum & Quelle steht auf [xquik.com/en/ben
 | Bedarf | Xquik-Lösung |
 | --- | --- |
 | Direkter Abruf | Sende Beitrags-ID, URL, Nutzername oder Suchanfrage. Erhalte strukturiertes JSON. |
-| Große Datensätze | Starte begrenzte Jobs für 23 unterstützte Datensatztypen. |
+| Große Datensätze | Starte begrenzte Jobs für 24 unterstützte Datensatztypen. |
 | Filter | Filtere vor der Lieferung nach Datum, Sprache, Autor, Medien oder Interaktionen. |
 | Job-Schätzung | Prüfe die Nutzung, bevor du einen Job erstellst. |
 | Dateiexport | Lade CSV, JSON, Markdown, PDF, TXT oder XLSX herunter. |
@@ -182,6 +180,9 @@ Geprüft am 2026-12-14. Jede Zahl mit Datum & Quelle steht auf [xquik.com/en/ben
 
 ## Wofür du zahlst
 
+Pay-as-you-go-Credits kosten $0.00015 pro geliefertem Tweet, Profil oder Follower.
+Die erste Einzahlung beträgt $10, und ungenutzte Credits bleiben erhalten.
+Monatstarife starten ab $20, bis hinab zu $0.00012 pro Credit im Business-Tarif.
 Xquik rechnet nur gelieferte, eindeutige Ergebnisse ab, die zu deinen Filtern passen.
 Serverseitige Filter entfernen unerwünschte Tweets vor der Abrechnung.
 Eine Schätzung zeigt die Nutzung vor jedem Massenjob.
@@ -192,9 +193,9 @@ Filter, Exporte, Monitore, Webhooks und Clients laufen über 1 Dienst.
 
 | Ziel | Einstieg |
 | --- | --- |
-| Einen bekannten Beitrag lesen | `GET /x/tweets/{id}` |
-| Neueste oder führende Beiträge suchen | `GET /x/tweets/search` |
-| Profil oder Zeitleiste lesen | `GET /x/users/{id}` oder `/x/users/{id}/tweets` |
+| Einen bekannten Beitrag lesen | `GET /api/v1/x/tweets/{id}` |
+| Neueste oder führende Beiträge suchen | `GET /api/v1/x/tweets/search` |
+| Profil oder Zeitleiste lesen | `GET /api/v1/x/users/{id}` oder `GET /api/v1/x/users/{id}/tweets` |
 | Follower, Beiträge oder Communities exportieren | Schätzen, bestätigen und Extraction erstellen. |
 | Konto oder Schlüsselwort überwachen | Monitor erstellen. Bei Bedarf Webhook hinzufügen. |
 | In einem KI-Agenten verwenden | Mit `https://xquik.com/mcp` verbinden. |
@@ -212,8 +213,11 @@ Filter, Exporte, Monitore, Webhooks und Clients laufen über 1 Dienst.
 
 ## Paket- und MCP-Vertrag
 
-`x-developer` v2.8.1 bündelt Skills und Plugin-Metadaten. Hosted MCP bietet
-`docs`, `search`, `execute` und `whoami`. Der Live-OpenAPI-Vertrag dokumentiert jede öffentliche REST-Operation.
+`x-developer` v2.8.1 bündelt Skills und Plugin-Metadaten.
+Hosted MCP bietet `docs`, `search`, `execute` und `whoami`.
+`whoami` liefert die unveränderliche Konto-`id`.
+Aktuelle Clients handeln MCP-Protokollversion `2026-07-28` über `server/discover` aus.
+Der Live-OpenAPI-Vertrag dokumentiert jede öffentliche REST-Operation.
 
 `x-developer` enthält den Skill und die Plugins. Das getrennte Paket
 `x-twitter-scraper` ist das TypeScript SDK.
@@ -350,7 +354,7 @@ wird getrennt berechnet. Filtere Diagnosezeilen mit `resultType !== "diagnostic"
 Diese Bewertungen stammen von Apify-Nutzern. Die englischen Zitate bleiben unverändert.
 Es wurde keine Übersetzung ergänzt. Jede Bewertung beschreibt eine einzelne Erfahrung.
 Sie garantiert nicht dasselbe Ergebnis für alle.
-[Apify erlaubt Actor-Entwicklern, Nutzerstimmen zu teilen](https://docs.apify.com/academy/actor-marketing-playbook/promote-your-actor/social-media).
+[Apify erlaubt Actor-Entwicklern, Nutzerstimmen zu teilen](https://docs.apify.com/academy/build-and-publish/promote-your-actor/social-media).
 
 | Actor | Englisches Original | Verfasser und Datum | Bewertung |
 | --- | --- | --- | ---: |
@@ -394,18 +398,19 @@ pro Anfrage zeigt keine unnötigen Zeilen, Wiederholungen oder Nacharbeit.
 
 Xquik wendet unterstützte Filter vor der Lieferung an. Ausgeschlossene Zeilen
 erzeugen keine Kosten für gelieferte Ergebnisse. Rufe vor jedem großen Job
-`POST /extractions/estimate` auf.
+`POST /api/v1/extractions/estimate` auf.
 
 ## Massenextraktion, Deduplizierung und Abrechnung
 
-Extraktionen unterstützen 23 Typen, Grenzen, mehrere Ziele und Dateiexporte.
-Steuere Duplikate mit `dedupeAcrossTargets` und `dedupeMode`. Schätzungen,
-gespeicherte Job-Lesezugriffe und Exporte verbrauchen keine Credits.
+Extraktionen unterstützen 24 Typen, Grenzen, mehrere Ziele und Dateiexporte.
+Steuere Duplikate mit `dedupeAcrossTargets` und `dedupeMode`.
+Schätzungen, gespeicherte Job-Lesezugriffe und Exporte verbrauchen keine Credits.
 
-Eine Suche kostet 1 Credit je zurückgegebenem Tweet. Die meisten Ergebnisse
-kosten 1, Artikel kosten 5. Die Live-Dokumentation belegt noch nicht die
-Endabrechnung jeder deduplizierten Zeile. Behandle die Schätzung nicht als
-Rechnung.
+Eine Suche kostet 1 Credit je zurückgegebenem Tweet.
+Die meisten Ergebnisse kosten 1 Credit, Artikel kosten 5 Credits.
+KI-Analyse kostet 2 Credits pro analysiertem Beitrag.
+Gefilterte und doppelte Zeilen kosten keine Credits.
+Behandle die Schätzung nicht als Rechnung.
 
 Schätze den Auftrag vor dem Start. Dieser Aufruf verbraucht keine Credits.
 
@@ -428,10 +433,10 @@ curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## Monitore, Ereignisse und Webhooks
 
-Konto- und Schlüsselwort-Monitore prüfen Änderungen fortlaufend. Ein aktiver
-Monitor kostet 30 Credits pro Stunde. Gespeicherte Ereignisse und Webhook-
-Zustellungen sind enthalten. Prüfe `X-Xquik-Timestamp`, `X-Xquik-Nonce` und
-`X-Xquik-Signature` vor der Verarbeitung.
+Konto- und Schlüsselwort-Monitore prüfen jede Sekunde auf Änderungen.
+Ein aktiver Monitor kostet 30 Credits pro Stunde, also 720 Credits pro Tag.
+Gespeicherte Ereignisse und Webhook-Zustellungen sind enthalten.
+Prüfe `X-Xquik-Timestamp`, `X-Xquik-Nonce` und `X-Xquik-Signature` vor der Verarbeitung.
 
 Erstelle einen Stichwortmonitor mit einer begrenzten Abfrage.
 
@@ -444,6 +449,17 @@ curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
     "eventTypes": ["tweet.new"]
   }'
 ```
+
+## Ratenlimits
+
+Authentifizierte Antworten senden die Header `RateLimit-Policy` und `RateLimit`.
+Bei Überschreitung folgt `429` mit `Retry-After`.
+
+| Bereich | Limit |
+| --- | --- |
+| Lesezugriffe | 500 Abrufe pro Sekunde |
+| Änderungen | 6.000 Änderungen pro Minute |
+| X-Aktionen | 120 X-Aktionen pro Minute |
 
 ## Konto- und Agentensicherheit
 
@@ -478,8 +494,8 @@ Zeitraum zuerst.
 
 ### Ist das Abrufen von X-Daten legal?
 
-Webscraping ist als Technologie legal. Das Abrufen frei zugänglicher X-Daten
-ist im Allgemeinen legal, wenn Methode und Nutzung das geltende Recht einhalten.
+Webscraping ist als Technologie legal.
+Das Abrufen frei zugänglicher X-Daten ist legal, wenn Methode und Nutzung dem Recht entsprechen.
 Prüfe Regeln zu personenbezogenen Daten, Urheberrecht, bindenden Verträgen,
 Zugriffsbeschränkungen und lokalem Recht. Umgehe keine Anmeldesperren. Erfasse
 nur nötige Daten und lösche sie planmäßig.
@@ -490,7 +506,7 @@ Hole für regulierte, sensible oder unklare Vorhaben qualifizierten Rechtsrat ei
 
 Nutze das passende SDK oder Werkzeug für dein Projekt.
 
-| Tool | Install or source |
+| Werkzeug | Installation oder Quelle |
 | --- | --- |
 | TypeScript | [`bun add x-twitter-scraper`](https://github.com/Xquik-dev/x-twitter-scraper-typescript) |
 | Python | [`pip install x_twitter_scraper`](https://github.com/Xquik-dev/x-twitter-scraper-python) |
@@ -498,7 +514,7 @@ Nutze das passende SDK oder Werkzeug für dein Projekt.
 | Ruby | [x-twitter-scraper-ruby](https://github.com/Xquik-dev/x-twitter-scraper-ruby) |
 | Java | [x-twitter-scraper-java](https://github.com/Xquik-dev/x-twitter-scraper-java) |
 | Kotlin | [x-twitter-scraper-kotlin](https://github.com/Xquik-dev/x-twitter-scraper-kotlin) |
-| C# and .NET | [XTwitterScraper](https://github.com/Xquik-dev/x-twitter-scraper-csharp) |
+| C# und .NET | [XTwitterScraper](https://github.com/Xquik-dev/x-twitter-scraper-csharp) |
 | PHP | [xquik/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper-php) |
 | CLI | [x-twitter-scraper-cli](https://github.com/Xquik-dev/x-twitter-scraper-cli) |
 | Terraform | [Xquik provider](https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper/latest) |
