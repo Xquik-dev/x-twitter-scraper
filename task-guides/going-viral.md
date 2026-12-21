@@ -34,7 +34,7 @@ Find recent reference posts, draft in the user's saved style, and score the resu
 
 | Purpose | Endpoint |
 |---|---|
-| Recent viral references | GET /x/tweets/search?q=<topic+min_faves:5000>&queryType=Top |
+| Recent viral references | `GET /x/tweets/search?q=<topic+min_faves:5000>&queryType=Top` |
 | User style | GET /styles/{id} |
 | Ideas | POST /compose with step=compose |
 | Draft | POST /compose |

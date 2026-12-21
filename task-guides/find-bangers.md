@@ -36,7 +36,7 @@ Find tweets that outperformed their author's usual engagement by a wide margin. 
 |---|---|---|
 | GET /x/users/{id} | Resolve a handle to a numeric ID and follower count | Read tier |
 | GET /x/users/{id}/tweets | Paginated recent tweets for an author | Read tier |
-| GET /x/tweets/search?q=from:@user+min_faves:X&queryType=Top | Author posts above a like floor | Read tier |
+| `GET /x/tweets/search?q=from:@user+min_faves:X&queryType=Top` | Author posts above a like floor | Read tier |
 
 The base URL is `https://xquik.com/api/v1`. Authenticate with the `x-api-key: xq_...` header.
 
@@ -46,7 +46,7 @@ The base URL is `https://xquik.com/api/v1`. Authenticate with the `x-api-key: xq
 2. `GET /x/users/{id}` to get the baseline follower count and numeric `id`.
 3. Page `GET /x/users/{id}/tweets?pageSize=300&cursor=<>`, then sort
    client-side. Continue until `has_next_page` is false. Or use Tweet Search
-   with a `minFaves` filter and `queryType=Top`.
+   with a `minLikes` filter and `queryType=Top`.
 4. Divide each post's likes, reposts, and replies by the author's follower count.
 5. Show tweets with an engagement rate above 3-5x the author's median. Those are bangers.
 

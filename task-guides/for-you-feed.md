@@ -26,7 +26,7 @@ metadata:
     credentialProxy: false
 ---
 
-# Read the For You timeline
+# Read the home timeline
 
 Fetch the For You timeline from the caller's connected account. Paginate with the opaque cursor. The API key identifies the caller.
 

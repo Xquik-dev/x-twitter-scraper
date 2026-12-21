@@ -133,7 +133,7 @@ task needs.
 - Reads bill 1 credit per returned tweet or profile. Filtered-out rows cost
   nothing.
 - Articles bill 5 credits per article.
-- Extractions bill 1 credit per returned tweet or profile, so $0.15 per 1,000.
+- Extractions bill 1 credit per returned tweet or profile, so $0.00015 per result.
   `POST /api/v1/extractions/estimate` prices a job for free.
 - An active monitor bills 30 credits per hour, so 720 a day. Pausing or
   deleting it stops the billing.
