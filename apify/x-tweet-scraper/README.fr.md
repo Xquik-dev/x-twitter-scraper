@@ -691,8 +691,8 @@ ont tourné le 2026-09-29. Tous les runs ont utilisé le niveau Bronze. Un tweet
 utile est un post original unique en anglais avec 10 J'aime ou plus. Le coût est
 la dépense totale du client par tweet utile. Le nôtre inclut l'usage Apify que
 payent nos clients. Champs par ligne est le nombre médian de champs non vides,
-champs imbriqués compris. Une liste compte comme 1 champ. Ouvrez un run pour
-voir son entrée, son log & son dataset.
+champs imbriqués compris. Une liste compte comme 1 champ. Chaque ligne indique les IDs de run
+Apify de ce test.
 
 ## Runs vides, partiels & arrêtés
 

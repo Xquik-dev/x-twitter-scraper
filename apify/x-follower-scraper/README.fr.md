@@ -486,7 +486,7 @@ utile est unique, a 30 jours ou plus, 1 abonné ou plus & 1 post ou plus. Le co�
 est la dépense totale du client par profil utile. Le nôtre inclut l'usage Apify
 que payent nos clients. Une ligne avec 3 runs les additionne. Champs par ligne
 est le nombre médian de champs non vides, champs imbriqués compris. Une liste
-compte comme 1 champ. Ouvrez un run pour voir son entrée, son log & son dataset.
+compte comme 1 champ. Chaque ligne indique les IDs de run Apify de ce test.
 
 ## Entrée
 

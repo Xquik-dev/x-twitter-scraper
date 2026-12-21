@@ -498,8 +498,8 @@ eindeutig & 30+ Tage alt, mit 1+ Follower & 1+ Post. Kosten sind die
 Gesamtausgaben des Kunden pro nützlichem Profil. Unsere enthalten die
 Apify-Nutzung, die unsere Kunden zahlen. Ein Eintrag mit 3 Runs zählt alle 3
 zusammen. Felder pro Datensatz ist der Median der nicht leeren Felder,
-verschachtelte inklusive. Eine Liste zählt als 1 Feld. Öffne einen Run für seine
-Eingabe, sein Log & sein Dataset.
+verschachtelte inklusive. Eine Liste zählt als 1 Feld. Jede Zeile nennt die
+Apify-Run-IDs dieses Tests.
 
 ## Eingabe
 

@@ -683,7 +683,7 @@ gönderi, en az 10 beğenisi olan benzersiz, İngilizce ve orijinal bir gönderi
 Maliyet, müşterinin işe yarar gönderi başına toplam harcamasıdır. Bizimkine
 müşterilerimizin ödediği Apify kullanımı dahil. Satır başına alan, iç içe
 olanlar dahil boş olmayan alanların medyan sayısıdır. Bir liste 1 alan sayılır.
-Girdisini, günlüğünü & veri kümesini görmek için bir çalıştırmayı aç.
+Her satır o testin Apify çalıştırma kimliklerini listeler.
 
 ## Boş, kısmi & durdurulan çalıştırmalar
 

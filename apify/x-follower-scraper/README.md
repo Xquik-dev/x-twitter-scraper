@@ -516,7 +516,8 @@ is unique & 30+ days old. It has 1+ follower & 1+ post.
 All runs took place on 2026-10-15 on the Bronze tier. Cost is the customer's
 total spend per useful result. Ours includes the Apify usage our customers pay.
 Fields per row is the median count of non-empty fields. That count includes
-nested fields, & a list counts as 1. Each run ID names a public record under xquik.com/benchmarks/runs/.
+nested fields, & a list counts as 1. Each row lists the Apify run IDs from that
+test.
 
 ## Input
 
@@ -874,16 +875,16 @@ diagnostics. Pick the one that matches the data you need.
   Use it when the preset analyses do not fit your labels. From $0.0003 per
   analyzed tweet.
 - [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
-  estimates a Viral Score from 0 to 100 & a verdict for every tweet from 8 AI
-  trait answers. Use it when you study why tweets spread or flop. From $0.0003
-  per analyzed tweet.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches every
-  new tweet, reply, quote, repost & profile change of accounts, usually in under
-  a second after X shows it, plus keyword tweets & follows. Use it when you need
-  alerts as soon as X shows a tweet. From $0.0045 per monitor-hour.
+  scores every tweet from 0 to 100. It pairs that Viral Score with a verdict
+  from 8 AI traits. Use it when you study why tweets spread or flop. From
+  $0.0003 per analyzed tweet.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches new
+  tweets, replies, quotes, reposts & profile changes. It also tracks keyword
+  tweets & follows, usually within a second. Use it when you need alerts as soon
+  as X shows a tweet. From $0.0045 per monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  sends every new tweet, reply, quote & repost of accounts to a Discord channel
-  through its webhook, with no bot to host. Use it when you want an account's
+  sends new tweets, replies, quotes & reposts to Discord. It delivers through
+  your channel webhook with no bot to host. Use it when you want an account's
   tweets in a Discord channel. From $0.0045 per monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   tracks the tweets, deleted tweets, profile changes & follows of crypto
@@ -894,9 +895,9 @@ diagnostics. Pick the one that matches the data you need.
   with each account's full profile. Use it when you read an account's followers
   or follows as a signal. From $0.0045 per monitor-hour.
 - [X (Twitter) Post Tracker](https://apify.com/xquik/x-twitter-post-tracker)
-  records the views, likes, reposts, replies, quotes & bookmarks of chosen posts
-  on each run, with the change since the last run. Use it when you track how
-  posts perform over time. From $0.00015 per snapshot.
+  records views, likes, reposts, replies, quotes & bookmarks. Each run also
+  tracks changes since the previous run. Use it when you track how posts perform
+  over time. From $0.00015 per snapshot.
 
 ## FAQ
 

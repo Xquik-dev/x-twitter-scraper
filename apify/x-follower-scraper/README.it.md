@@ -495,8 +495,8 @@ hanno usato il livello Bronze. Un profilo utile è unico, ha 30+ giorni, 1+
 follower & 1+ post. Il costo è la spesa totale del cliente per profilo utile. Il
 nostro include l'uso di Apify che pagano i nostri clienti. Una riga con 3
 esecuzioni le somma. Campi per riga è la mediana dei campi non vuoti, inclusi
-quelli annidati. Un elenco conta come 1 campo. Apri un'esecuzione per vederne
-input, log & dataset.
+quelli annidati. Un elenco conta come 1 campo. Ogni riga mostra gli ID delle
+esecuzioni Apify di quel test.
 
 ## Input
 

@@ -686,7 +686,7 @@ ist ein eindeutiger englischer Originalpost mit 10+ Likes. Kosten sind die
 Gesamtausgaben des Kunden pro nützlichem Post. Unsere enthalten die
 Apify-Nutzung, die unsere Kunden zahlen. Felder pro Datensatz ist der Median der
 nicht leeren Felder, verschachtelte inklusive. Eine Liste zählt als 1 Feld.
-Öffne einen Run für seine Eingabe, sein Log & sein Dataset.
+Jede Zeile nennt die Apify-Run-IDs dieses Tests.
 
 ## Leere, unvollständige & gestoppte Runs
 

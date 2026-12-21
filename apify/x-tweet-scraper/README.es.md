@@ -688,7 +688,7 @@ usaron el nivel Bronze. Un post útil es un post original único en inglés con 
 Me gusta. El costo es el gasto total del cliente por post útil. El nuestro
 incluye el uso de Apify que pagan nuestros clientes. Campos por fila es la
 cantidad mediana de campos no vacíos, incluidos los anidados. Una lista cuenta
-como 1 campo. Abre una ejecución para ver su entrada, su registro & su dataset.
+como 1 campo. Cada fila muestra los IDs de ejecución de Apify de esa prueba.
 
 ## Ejecuciones vacías, parciales & detenidas
 

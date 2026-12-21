@@ -495,8 +495,8 @@ profil benzersizdir, en az 30 günlüktür, en az 1 takipçisi & en az 1 gönder
 vardır. Maliyet, müşterinin işe yarar profil başına toplam harcamasıdır.
 Bizimkine müşterilerimizin ödediği Apify kullanımı dahil. 3 çalıştırması olan
 bir satır bunları toplar. Satır başına alan, iç içe olanlar dahil boş olmayan
-alanların medyan sayısıdır. Bir liste 1 alan sayılır. Girdisini, günlüğünü &
-veri kümesini görmek için bir çalıştırmayı aç.
+alanların medyan sayısıdır. Bir liste 1 alan sayılır. Her satır o testin Apify
+çalıştırma kimliklerini listeler.
 
 ## Girdi
 

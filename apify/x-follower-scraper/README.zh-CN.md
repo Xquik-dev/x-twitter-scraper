@@ -347,7 +347,7 @@ Xquik 的 X Follower Scraper 在成本&速度上胜过其他 9 个关注者 Acto
 - `maximedupre/twitter-scraper` 交付了 320 条有用个人资料，每条有用个人资料 $0.002192，每秒 2.1 条&每行 15 个字段。`HblUkhgI2svp1LBGs`、`37yQFzgydzJoWfa39`、`mtBoKcocaM4BUzZmm`
 - `seemuapps/x-followers-following-scraper` 交付了 286 条有用个人资料，每条有用个人资料 $0.003504，每秒 3.9 条&每行 9 个字段。`1r3je034X2qhFGgLj`、`dc4ztVP3n2eemgiNQ`、`gWPiBT00G7D9IJ0Cj`
 
-每个 Actor 都读取了 NASA、SpaceX & esa 的关注者。其他 Actor 在 2026-09-28 运行。Xquik 的运行设置了 `outputMode: "full"` & 在 2026-09-29 运行。所有运行都使用 Bronze 等级。有用个人资料指不重复、账号创建至少 30 天、至少有 1 个关注者&1 条帖子的个人资料。成本是客户为每条有用个人资料支付的总费用。我们的成本包含客户支付的 Apify 用量。含 3 次运行的行会把这些运行加总计算。每行字段数是非空字段数的中位数，包括嵌套字段。1 个列表计为 1 个字段。打开某次运行，即可查看它的输入、日志&数据集。
+每个 Actor 都读取了 NASA、SpaceX & esa 的关注者。其他 Actor 在 2026-09-28 运行。Xquik 的运行设置了 `outputMode: "full"` & 在 2026-09-29 运行。所有运行都使用 Bronze 等级。有用个人资料指不重复、账号创建至少 30 天、至少有 1 个关注者&1 条帖子的个人资料。成本是客户为每条有用个人资料支付的总费用。我们的成本包含客户支付的 Apify 用量。含 3 次运行的行会把这些运行加总计算。每行字段数是非空字段数的中位数，包括嵌套字段。1 个列表计为 1 个字段。每行列出了该测试的 Apify 运行 ID。
 
 ## 输入
 

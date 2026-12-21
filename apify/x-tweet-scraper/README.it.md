@@ -679,7 +679,7 @@ hanno usato il livello Bronze. Un tweet utile è un post originale unico in
 inglese con 10+ Mi piace. Il costo è la spesa totale del cliente per tweet
 utile. Il nostro include l'uso di Apify che pagano i nostri clienti. Campi per
 riga è la mediana dei campi non vuoti, inclusi quelli annidati. Un elenco conta
-come 1 campo. Apri un'esecuzione per vederne input, log & dataset.
+come 1 campo. Ogni riga mostra gli ID delle esecuzioni Apify di quel test.
 
 ## Esecuzioni vuote, parziali & interrotte
 

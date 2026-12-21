@@ -505,8 +505,8 @@ perfil útil es único, tiene 30+ días de antigüedad, 1+ seguidor & 1+ post. E
 costo es el gasto total del cliente por perfil útil. El nuestro incluye el uso
 de Apify que pagan nuestros clientes. Una fila con 3 ejecuciones las suma.
 Campos por fila es la cantidad mediana de campos no vacíos, incluidos los
-anidados. Una lista cuenta como 1 campo. Abre una ejecución para ver su entrada,
-su registro & su dataset.
+anidados. Una lista cuenta como 1 campo. Cada fila muestra los IDs de ejecución
+de Apify de esa prueba.
 
 ## Entrada
 
