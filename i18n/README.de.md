@@ -157,8 +157,8 @@ Eine gefilterte leere Seite kann trotzdem eine Folgeseite haben.
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
 - 1.500+ Installationen der Skills dieses Repos auf skills.sh ([Quelle](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
-- 24.000+ Nutzer der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-users 24645 -->
-- 16.000.000+ Läufe der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-runs 16180582 -->
+- 24.000+ Nutzer der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-users 24642 -->
+- 16.000.000+ Läufe der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-runs 16210023 -->
 - 4,26 von 5 für X Tweet Scraper aus 20 Apify-Bewertungen ([Quelle](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
 Geprüft am 2026-12-21. Jede Zahl mit Datum & Quelle steht auf [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) oder als [JSON](https://xquik.com/trust.json).
