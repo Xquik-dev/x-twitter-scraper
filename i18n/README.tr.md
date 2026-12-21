@@ -159,12 +159,12 @@ gelebilir.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- Bu deponun Skill'leri skills.sh'te 1.500+ kez kuruldu ([kaynak](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
-- Xquik'in Apify'daki X (Twitter) scraper Actor'larını 21.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
-- Xquik'in Apify'daki X (Twitter) scraper Actor'ları 14.000.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
-- 4,73/5 puan, X Tweet Scraper için 17 Apify yorumundan ([kaynak](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
+- Bu deponun Skill'leri skills.sh'te 1.500+ kez kuruldu ([kaynak](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
+- Xquik'in Apify'daki X (Twitter) scraper Actor'larını 24.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 24645 -->
+- Xquik'in Apify'daki X (Twitter) scraper Actor'ları 16.000.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 16180582 -->
+- 4,26/5 puan, X Tweet Scraper için 20 Apify yorumundan ([kaynak](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-2026-12-14 tarihinde kontrol edildi. Her sayıyı tarihi ve kaynağıyla [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) sayfasında ya da [JSON](https://xquik.com/trust.json) olarak görebilirsiniz.
+2026-12-21 tarihinde kontrol edildi. Her sayıyı tarihi ve kaynağıyla [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) sayfasında ya da [JSON](https://xquik.com/trust.json) olarak görebilirsiniz.
 
 <!-- trust:end -->
 
