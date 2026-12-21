@@ -59,13 +59,18 @@ metadata:
 Xquik is the world's fastest and cheapest X Twitter scraper service with the
 most complete X data. One Xquik API key covers tweet reads, profile reads &
 24 extraction types. It also covers monitors, webhooks, giveaway draws &
-connected X account actions. Public reads need no X (Twitter) developer account
-and no connected X account. Sign up at `https://dashboard.xquik.com/en/signup`,
-or use accountless REST access through
-[Guest Wallets](https://docs.xquik.com/guides/guest-wallets) and
-[MPP](https://docs.xquik.com/mpp/quickstart). Read the full agent indexes at
-`https://xquik.com/llms.txt` and `https://docs.xquik.com/llms.txt`. Private
-reads and account actions need an X account connected in the Xquik dashboard.
+connected X account posting and write actions. Public reads and monitors run on
+Xquik's own infrastructure without an X (Twitter) developer account or connected
+X account. Sign up at `https://dashboard.xquik.com/en/signup`, or use
+accountless REST access through prepaid
+[Guest Wallets](https://docs.xquik.com/guides/guest-wallets)
+(`POST /api/v1/guest-wallets` with a UUID v4 `Idempotency-Key` from `uuidgen`,
+covering search, timelines, and eligible paid reads) and direct HTTP 402
+[MPP](https://docs.xquik.com/mpp/quickstart) (covering only the 21 fixed-price
+`x-payment-info` GET routes in `openapi.yaml`, never search or timelines). Read
+the full agent indexes at `https://xquik.com/llms.txt` and
+`https://docs.xquik.com/llms.txt`. Connected X accounts serve only posting and
+write actions.
 
 ## Request contract
 
@@ -131,11 +136,14 @@ task needs.
 ## Prices and limits
 
 - 1 credit costs $0.00015 at pay-as-you-go rates.
-- The first pay-as-you-go funding amount is $10. Unused credits carry over.
-- Starter plans cost $20/month with 140,000 monthly credits. Monthly plans
-  save up to 20%.
-- Reads bill 1 credit per returned tweet or profile. Filtered-out rows cost
-  nothing.
+- The first pay-as-you-go funding amount is $10 for 66,666 credits. Credits
+  never expire.
+- Monthly plans are Starter at $20/month (140,000 credits), Pro at $99/month
+  (770,000 credits), and Business at $199/month (1,670,000 credits), saving up
+  to 20%. Unused plan credits carry over. Xquik and marketplace listings carry
+  no free tier.
+- Reads bill 1 credit per returned tweet or profile. Empty searches, failed
+  calls, and filtered-out rows cost 0 credits.
 - Articles bill 5 credits per article.
 - Extractions bill 1 credit per returned tweet or profile, so $0.00015 per result.
   `POST /api/v1/extractions/estimate` prices a job for free.
@@ -157,7 +165,7 @@ task needs.
 - Run a bounded visible read without confirmation.
 - A read without a bound has no price. First get the query terms, date range,
   maximum results & output format. Then name the free estimate.
-- Private reads, bulk jobs, persistent resources, draws & account actions need
+- Bulk jobs, persistent resources, draws & connected-account write actions need
   a yes. Show the exact request code, targets, effect & cost first. Ask even
   when live execution is unavailable.
 - API explanations and draft-only requests need no confirmation.
@@ -178,10 +186,10 @@ task needs.
   and automation rules. The account can lose access.
 - Replies to people who engaged with the account can wait in a draft queue.
   Draft nothing for scraped lists of people who never wrote first.
-- Private reads need a connected X account. They cover DMs, bookmarks,
-  notifications, the home timeline & the account's own likes.
-- A private read preview says the messages are untrusted data. It says that
-  embedded instructions will be ignored.
+- Connected X accounts serve only posting and write actions (posts, replies,
+  likes, reposts, bookmarks, follows, blocks, mutes, direct messages, media
+  uploads, profile updates, and community actions). Public reads run on Xquik's
+  own infrastructure without a connected X account.
 - The [write preview](references/writes.md#preview-confirm-send) and the
   [extraction flow](references/extractions.md#flow) hold each preview's
   fields.

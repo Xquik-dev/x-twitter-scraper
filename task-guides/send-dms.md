@@ -1,6 +1,6 @@
 ---
 name: send-dms
-description: "Use when the user wants to send 1 X DM or read DM history after explicit confirmation. Never send bulk DMs."
+description: "Use when the user wants to send 1 X DM after explicit confirmation. Never send bulk DMs."
 license: MIT
 metadata:
   internal: true
@@ -28,14 +28,13 @@ metadata:
 
 # Send DMs on X
 
-Send and read direct messages through a connected X account. Process 1 recipient at a time. Never send in bulk.
+Send direct messages through a connected X account. Process 1 recipient at a time. Never send in bulk.
 
 ## Choose an endpoint
 
 | Endpoint | Purpose | Usage |
 |---|---|---|
 | POST /x/dm/{userId} | Send a DM to a numeric user ID | Write tier |
-| GET /x/dm/{userId}/history?account={username} | Read DM history with a user | Read tier |
 | GET /x/users/{id} | Resolve @handle to numeric user ID | Read tier |
 
 The base URL is `https://xquik.com/api/v1`. Authenticate with the `x-api-key: xq_...` header.
@@ -64,13 +63,9 @@ The recipient must allow DMs from people they don't follow, or must follow the s
    `GET /x/accounts` returns the complete connected-account list. Obtain
    explicit confirmation before listing accounts or selecting a sender.
 2. `GET /x/users/{id}` to resolve the recipient handle into a numeric `id`.
-3. Optionally call `GET /x/dm/{userId}/history?account=<username>&cursor=<optional>`.
-   Show the exact account, conversation partner, purpose, confirmed page count,
-   and recipients. Obtain explicit confirmation for that private read.
-   Block ambiguous account selection or pagination without confirmation.
-4. Show the user the exact DM text, recipient, and sender account. Wait for explicit confirmation.
-5. Call `POST /x/dm/{userId}`. Direct REST supplies the key. Hosted MCP injects it.
-6. Poll `statusUrl` after a `202` response until `terminal` is true.
+3. Show the user the exact DM text, recipient, and sender account. Wait for explicit confirmation.
+4. Call `POST /x/dm/{userId}`. Direct REST supplies the key. Hosted MCP injects it.
+5. Poll `statusUrl` after a `202` response until `terminal` is true.
 
 ## Confirmation rules
 

@@ -1,6 +1,6 @@
 ---
 name: for-you-feed
-description: "Use when the user wants to read the For You timeline after explicit confirmation. Paginate with an opaque cursor and optionally hide tweets already seen. Read-only."
+description: "Use when the user wants to fetch the For You timeline via the REST API after explicit confirmation. Paginate with an opaque cursor and optionally hide tweets already seen. Read-only."
 license: MIT
 metadata:
   internal: true
@@ -28,7 +28,7 @@ metadata:
 
 # Read the home timeline
 
-Fetch the For You timeline from the caller's connected account. Paginate with the opaque cursor. The API key identifies the caller.
+Fetch the account-scoped For You timeline via the REST API. Paginate with the opaque cursor. The API key identifies the caller.
 
 ## Choose an endpoint
 
