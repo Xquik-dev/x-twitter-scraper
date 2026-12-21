@@ -1,6 +1,6 @@
 ---
 name: xquik-mcp
-description: Connect, verify, and troubleshoot Xquik's remote MCP server. Use when a user needs MCP setup, OAuth recovery, tool discovery, endpoint execution, or a connection check in ChatGPT, Claude, Codex, Cursor, VS Code, or another compatible client. Covers the endpoint, OAuth and the API key fallback, the docs, search, and execute tools with their inputs and outputs, errors, and the confirmation rules for private, metered, persistent, or state-changing calls. Not affiliated with X Corp.
+description: Connect, verify, and troubleshoot Xquik's remote MCP server. Use when a user needs MCP setup, OAuth recovery, tool discovery, endpoint execution, or a connection check in ChatGPT, Claude, Codex, Cursor, VS Code, or another compatible client. Covers the endpoint, OAuth and the API key fallback, the docs, search, and execute tools with their inputs and outputs, errors, and the confirmation rules for metered, persistent, or state-changing write calls. Not affiliated with X Corp.
 license: MIT
 ---
 
@@ -23,13 +23,17 @@ license: MIT
   secure environment-backed setting.
 - Never read, copy, log, or store OAuth tokens or API keys.
 - Each credential sees only its allowed catalog. Guest `paid_reads` keys see
-  the eligible GET routes.
+  the eligible paid-read GET routes and 6 POST analysis routes.
 - Sign up at `https://dashboard.xquik.com/en/signup` or create API keys at
   `https://dashboard.xquik.com/en/api-keys`.
 - Read `https://xquik.com/llms.txt`, `https://docs.xquik.com/llms.txt`,
-  `https://docs.xquik.com/guides/guest-wallets`, and
-  `https://docs.xquik.com/mpp/quickstart` for product indexes and accountless
-  REST access.
+  `https://docs.xquik.com/guides/guest-wallets` (prepaid accountless access
+  with a UUID v4 `Idempotency-Key` from `uuidgen`, covering search and
+  timelines), and `https://docs.xquik.com/mpp/quickstart` (direct HTTP 402 on
+  only the 21 fixed-price `x-payment-info` GET routes in `openapi.yaml`, never
+  search or timelines).
+- Public reads run on Xquik's own infrastructure without an X account.
+  Connected X accounts serve only posting and write actions.
 
 ## Tools
 
@@ -53,8 +57,8 @@ license: MIT
 ## Consent rules
 
 - Run read-only discovery, `docs` & `search`, without confirmation.
-- Private reads, metered bulk jobs, persistent resources & state changes
-  need a yes. Show the exact path, method & payload first.
+- Metered bulk jobs, persistent resources & state-changing write actions need a
+  yes. Show the exact path, method & payload first.
 - Estimate an extraction with `POST /api/v1/extractions/estimate` before you
   create it.
 - Never retry a write on your own. Check its state first, and retry only when

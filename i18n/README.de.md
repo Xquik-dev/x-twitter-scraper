@@ -95,8 +95,8 @@ gemini skills list
 
 ## Erste Anfrage senden
 
-Öffentliche Abrufe brauchen kein offizielles X-Entwicklerkonto und kein verbundenes X-Konto.
-Verbinde ein X-Konto nur für Schreibaktionen und private Endpunkte, nie für öffentliche Abrufe.
+Öffentliche Abrufe laufen über die Infrastruktur von Xquik ohne offizielles X-Entwicklerkonto und ohne verbundenes X-Konto.
+Verbundene X-Konten dienen ausschließlich zum Veröffentlichen und für Schreibaktionen.
 
 Erstelle im [Xquik-Dashboard](https://dashboard.xquik.com/en/api-keys) einen API-Schlüssel.
 Speichere ihn als `XQUIK_API_KEY` und starte eine begrenzte Suche.

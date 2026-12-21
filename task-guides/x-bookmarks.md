@@ -1,6 +1,6 @@
 ---
 name: x-bookmarks
-description: "Use when the user wants private X bookmarks after explicit confirmation. Supports folders, pagination, and export. Requires a connected account."
+description: "Use when the user wants account-scoped X bookmarks via the REST API after explicit confirmation. Supports folders, pagination, and export."
 license: MIT
 metadata:
   internal: true
@@ -28,7 +28,7 @@ metadata:
 
 # Read X bookmarks
 
-Access the bookmarks of a connected X account after user confirmation. Private to the user's account.
+Access account-scoped bookmarks via the REST API after user confirmation.
 
 ## Choose an endpoint
 
@@ -45,7 +45,7 @@ GET /x/bookmarks?cursor=<optional>&folderId=<optional>
 -> { tweets: Tweet[], has_next_page: boolean, next_cursor?: string }
 ```
 
-The route accepts an opaque `cursor` and an optional `folderId`. It uses the caller's connected account and does not accept `account`.
+The route accepts an opaque `cursor` and an optional `folderId` and does not accept `account`.
 
 ## Fetch the bookmarks
 

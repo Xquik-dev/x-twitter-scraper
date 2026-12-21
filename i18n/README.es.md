@@ -95,9 +95,9 @@ gemini skills list
 
 ## Haz tu primera solicitud
 
-No necesitas cuenta oficial de desarrollador ni cuenta de X para lecturas públicas.
+Las lecturas públicas corren en la infraestructura de Xquik sin cuenta de desarrollador ni cuenta de X.
 Usa solo una clave de API de Xquik.
-Conecta una cuenta de X solo para acciones de escritura y rutas privadas.
+Las cuentas de X conectadas sirven solo para publicar y realizar acciones de escritura.
 
 Crea una clave en el [panel de Xquik](https://dashboard.xquik.com/es/api-keys).
 Guárdala como `XQUIK_API_KEY` y ejecuta una búsqueda limitada.

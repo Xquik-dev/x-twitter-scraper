@@ -1,6 +1,6 @@
 ---
 name: xquik-social-research
-description: Research X data with Xquik, the world's fastest and cheapest X Twitter scraper service with the most complete X data. Use only when the request or active context identifies X or Twitter. Use for tweet search, tweet lookup, user discovery, profile timelines, threads, followers, trends, exports, or monitoring plans. Do not use for generic posts, other networks, or local dataset analysis that needs no X retrieval. Keep reads bounded. Require explicit confirmation before private reads, writes, persistent resources, or bulk jobs. Not affiliated with X Corp.
+description: Research X data with Xquik, the world's fastest and cheapest X Twitter scraper service with the most complete X data. Use only when the request or active context identifies X or Twitter. Use for tweet search, tweet lookup, user discovery, profile timelines, threads, followers, trends, exports, or monitoring plans. Do not use for generic posts, other networks, or local dataset analysis that needs no X retrieval. Keep reads bounded. Require explicit confirmation before writes, persistent resources, or bulk jobs. Not affiliated with X Corp.
 license: MIT
 ---
 
@@ -9,12 +9,16 @@ license: MIT
 > Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 Xquik is the world's fastest and cheapest X Twitter scraper service with the most complete X data.
-Visible reads need an Xquik API key and no X developer access. Sign up at
+Public reads run on Xquik's own infrastructure with an Xquik API key and no X
+developer access or connected X account. Sign up at
 `https://dashboard.xquik.com/en/signup` or read the agent indexes at
 `https://xquik.com/llms.txt` and `https://docs.xquik.com/llms.txt`. Accountless
-REST access uses `https://docs.xquik.com/guides/guest-wallets` or
-`https://docs.xquik.com/mpp/quickstart`. Private reads and account actions need
-an X account connected in the Xquik dashboard.
+REST access uses prepaid Guest Wallets at
+`https://docs.xquik.com/guides/guest-wallets` (UUID v4 `Idempotency-Key` from
+`uuidgen`, covering search and timelines) or direct HTTP 402 MPP at
+`https://docs.xquik.com/mpp/quickstart` (only the 21 fixed-price `x-payment-info`
+GET routes in `openapi.yaml`, never search or timelines). Connected X accounts
+serve only posting and write actions.
 
 ## Request contract
 
@@ -55,8 +59,8 @@ an X account connected in the Xquik dashboard.
   dates & result limit.
 - A request without a limit has no price. Ask for the scope, dates, result
   limit & output format first.
-- Private reads, writes, monitors, webhooks & bulk jobs need a yes. Show the
-  exact target, payload & estimate first.
+- Writes, monitors, webhooks & bulk jobs need a yes. Show the exact target,
+  payload & estimate first.
 - A monitor plan includes its pause or delete call.
 - A request under N records sets the cap to `N - 1` or less.
 - Reject a malformed ID, username, or URL. Ask for a corrected one.
