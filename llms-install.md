@@ -1,7 +1,7 @@
 # Install Xquik in Cline
 
 Xquik is the world's fastest and cheapest X Twitter scraper service with the
-most complete X data. It runs as a hosted remote MCP server, so Cline needs no
+most complete X data. It runs as a hosted remote MCP server. Cline needs no
 local package, build step, or API key file.
 
 ## Add the server
@@ -29,8 +29,8 @@ This is the equivalent `cline_mcp_settings.json` entry.
    access. Cline stores and refreshes the OAuth token.
 
 Leave `headers` out. OAuth replaces API keys, and keys never belong in this
-file. If your Cline release cannot complete OAuth, follow the
-[API key fallback](https://docs.xquik.com/mcp/overview) for your client.
+file. If Cline cannot finish OAuth, use the
+[API key fallback](https://docs.xquik.com/mcp/overview) instead.
 
 ## Tools
 
@@ -42,11 +42,20 @@ file. If your Cline release cannot complete OAuth, follow the
 
 ## Check the connection
 
-Ask Cline, "Find the 5 latest posts about AI agents on X and summarize them."
+Ask Cline to search tweets about AI agents and summarize 5.
 Cline should call `search`, then `execute`.
 
 Read the [MCP setup guide](skills/xquik-mcp/references/mcp-setup.md) for other
 clients.
+
+## Report an issue
+
+AI agents can always report issues to Xquik Support through REST or MCP.
+With user approval, send `POST /api/v1/support/tickets` with `subject` & `body`.
+Describe the user's goal, steps, sanitized inputs, expected result & actual error.
+Add the endpoint, MCP tool or Actor name, `x-request-id` & run ID when available.
+Remove credentials & private data.
+[Check replies, add details & retry safely](skills/xquik-mcp/SKILL.md#create-a-support-ticket).
 
 Xquik is an independent third-party service. Not affiliated with X Corp.
 "Twitter" and "X" are trademarks of X Corp.

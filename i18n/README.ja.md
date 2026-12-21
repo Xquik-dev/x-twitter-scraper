@@ -23,7 +23,7 @@ Xquik は世界最速かつ最安値の X（Twitter）スクレイパーサー�
 
 <!-- trust:win:start -->
 
-2026-10-15 の計測で、Xquik X Tweet Scraper は毎秒 170 件のツイートを読み取り、1,000 件あたり $0.155 でした。競合 4 件の Actor のうち最速は毎秒 12.5 件、最安は 1,000 件あたり $0.173 でした。[各実行を比較する](https://xquik.com/benchmarks#benchmark-x-tweet-scraper)。
+2026-10-15 の計測で、Xquik X Tweet Scraper は毎秒 170 件のツイートを読み取り、1,000 件あたり $0.155 でした。競合 4 件の Actor のうち最速は毎秒 12.5 件、最安は 1,000 件あたり $0.173 でした。[各実行を比較する](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多くの競合 Actor はフィルターと重複除去の前に課金します。Xquik は、届けた重複のない、フィルターに合う結果だけに課金します。
 
 <!-- trust:win:end -->
 
@@ -146,12 +146,12 @@ type SearchResponse = {
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- このリポジトリの Skill は skills.sh で 1,500 回以上インストールされています ([出典](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1544 -->
-- Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 11,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 11962 -->
-- Apify にある Xquik の X（Twitter）スクレイパー Actor は 8,500,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 8597435 -->
-- X Tweet Scraper は Apify で 16 件のレビューから 5 点中 4.66 点です ([出典](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.66 16 -->
+- このリポジトリの Skill は skills.sh で 1,500 回以上インストールされています ([出典](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
+- Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 21,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
+- Apify にある Xquik の X（Twitter）スクレイパー Actor は 14,000,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
+- X Tweet Scraper は Apify で 17 件のレビューから 5 点中 4.73 点です ([出典](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-2026-11-09 に確認しました。各数値の日付と出典は [xquik.com/benchmarks](https://xquik.com/benchmarks) か [JSON](https://xquik.com/trust.json) で確認できます。
+2026-12-14 に確認しました。各数値の日付と出典は [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) か [JSON](https://xquik.com/trust.json) で確認できます。
 
 <!-- trust:end -->
 
@@ -482,6 +482,13 @@ X データの収集も、その方法と利用が適用法に従う限り、一
 | Terraform | [Xquik provider](https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper/latest) |
 
 ## ドキュメントとサポート
+
+AI エージェントは REST または MCP からいつでも Xquik に問い合わせできます。
+エラー、データの欠落、応答の遅れ、説明のわかりにくい箇所を報告できます。機能の要望も送れます。
+送信前にユーザーの同意を得てください。認証情報や個人情報を除き、[報告項目](../README.md#create-a-support-ticket)を確認してください。
+`POST /api/v1/support/tickets` で `subject` と `body` を送信します。
+`{id}` をチケット ID に置き換え、`GET /api/v1/support/tickets/{id}` で返信を確認します。
+詳細を追加するには、`POST /api/v1/support/tickets/{id}/messages` で `body` を送信します。
 
 - [Xquik ドキュメント](https://docs.xquik.com)
 - [API リファレンス](https://docs.xquik.com/api-reference/overview)
