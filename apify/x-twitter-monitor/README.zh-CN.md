@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X (Twitter) Monitor 针对你选择的账号和关键词发送 Twitter 提醒。它会捕获被监控账号的每一条新推文、回复、引用、转帖和个人资料变更。在 X 显示之后，它通常不到一秒就能捕获每一项。对于关键词，它会捕获 X 最新搜索结果中出现的每一条新推文。它还会捕获关注动态和关注者。每个事件都会以提醒的形式送达 Discord、Telegram、Slack 或你的 webhook。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付且不重复的结果收费，在这里也只对监控运行的小时数收费。
 
 粘贴账号或关键词，然后点击 Start。监控立即开始，提醒会在运行之间送达。费用为**每个 monitor-hour $0.0045**。事件和提醒免费，Apify 另行收取平台使用费。
@@ -95,8 +97,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 - 每个事件都会写入本次运行的数据集，以及每个已保存任务或监控名称各自的 1 个历史数据集。
 
 ## 如何设置 Twitter 关键词提醒
-
-监控需要 Apify 付费套餐。[选择套餐](https://apify.com/pricing?fpr=xquik)，然后回到这里点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X (Twitter) Monitor。
 2. 把用户名粘贴到 `twitterHandles`，或把 X 搜索粘贴到 `searchTerms`。
@@ -225,7 +225,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 与它支付的监控小时数相比，每小时运行一次的定时调度产生的 Apify 用量很小。每隔几分钟运行一次会增加用量，但对提醒没有任何影响，因为提醒本来就在运行之间送达。
 
-监控需要 [Apify 付费套餐](https://apify.com/pricing?fpr=xquik)。在免费套餐中，运行不会启动监控，也不收费。它会改为显示你第一个账号最新的 5 条推文，让你看到提醒会包含什么内容。
+监控需要 [Apify 付费套餐](https://apify.com/pricing)。在免费套餐中，运行不会启动监控，也不收费，仅返回一条提示（0 条数据）。
 
 ## 限制&恢复
 

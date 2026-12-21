@@ -1,7 +1,3 @@
-[![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
-[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
-with Claude Code, Codex, Cursor & more, from 6:07.
-
 **English** ·
 [Español](https://github.com/Xquik-dev/x-twitter-scraper/blob/master/apify/x-follower-scraper/README.es.md)
 ·
@@ -19,28 +15,36 @@ with Claude Code, Codex, Cursor & more, from 6:07.
 ·
 [Italiano](https://github.com/Xquik-dev/x-twitter-scraper/blob/master/apify/x-follower-scraper/README.it.md)
 
+Xquik requires a [paid Apify plan](https://apify.com/pricing). Free-plan runs
+return only a notice and 0 scraped or generated items.
+
+[![Framer connects Xquik MCP to coding agents](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
+with Claude Code, Codex, Cursor & more, from 6:07.
+
 Xquik is the world's fastest & cheapest X (Twitter) scraper service with the
-most complete X data. Xquik's X Follower Scraper collects followers, following,
-list members, subscribers & community members. Public benchmarks show it is the
-cheapest & fastest of 5 follower Actors. Filtered by follower count, it's 39 to
-273 times cheaper per useful profile. Its full rows carry 1.6x the median
-Actor's fields, as the [benchmark below](#benchmark) shows. Most other Apify
-Actors charge before filtering or deduplicating. Xquik charges only for
+most complete X data. Xquik's X (Twitter) Follower Scraper collects followers,
+following, list members, subscribers & community members. Public benchmarks show
+it is the cheapest & fastest of 5 follower Actors. Filtered by follower count,
+it's 39 to 273 times cheaper per useful profile. Its full rows carry 1.6x the
+median Actor's fields, as the [benchmark below](#benchmark) shows. Most other
+Apify Actors charge before filtering or deduplicating. Xquik charges only for
 delivered, unique, filter-matching results.
 
-Export a Twitter followers list with following, verified followers, List
-members, List subscribers & Community members. Xquik's X Follower Scraper costs
-**from $0.00015 per delivered profile on every Apify plan**. Apify bills
-platform usage separately. You need no X login, & Xquik adds no start or query
+Export a Twitter followers list or any Twitter following list in bulk. Also
+collect verified followers, List members, List subscribers & Community members.
+Scrape Twitter followers **from $0.00015 per delivered profile**. Apify bills
+platform usage separately. You need no X account, & Xquik adds no start or query
 fee.
 
 > Xquik is an independent third-party service. Not affiliated with X Corp.
 > "Twitter" and "X" are trademarks of X Corp.
 
-## What does X Follower Scraper do?
+## What does X (Twitter) Follower Scraper do?
 
-Xquik's X Follower Scraper returns available public profile data for followers,
-following, Lists & Communities. Each row names its source target & relation.
+Xquik's X (Twitter) Follower Scraper returns available public profile data for
+followers, following, Lists & Communities. Each row names its source target &
+relation.
 
 ### Use cases
 
@@ -52,7 +56,7 @@ following, Lists & Communities. Each row names its source target & relation.
 - Build public social-network datasets for research.
 - Segment follower bases by bio keyword, location, or profile type.
 
-## Why use X Follower Scraper?
+## Why use X (Twitter) Follower Scraper?
 
 - **Cheapest filtered follower lists.** The 2026-10-15 [benchmark](#benchmark)
   kept NASA followers with 1,000+ followers. The 4 other Actors billed every
@@ -92,6 +96,7 @@ following, Lists & Communities. Each row names its source target & relation.
 ### Speed
 
 - One slow page doesn't hold up your run.
+- Actors read many handles, posts & queries at once.
 - Reads finish the moment their rows arrive.
 - Stalled Actor calls recover on their own.
 
@@ -102,6 +107,7 @@ following, Lists & Communities. Each row names its source target & relation.
 - A profile shared by several targets is billed once.
 - A restarted run never charges twice.
 - Runs stay within your spend cap & still write their diagnostics.
+- Tweet, reply & follower run reports estimate what the run cost.
 - Small runs end with a tip that cuts cost.
 
 ### Reliability
@@ -118,6 +124,7 @@ following, Lists & Communities. Each row names its source target & relation.
 ### Built for agents
 
 - Actors accept input written for other Actors.
+- Scraper datasets describe every field.
 - Every run says why it ended & whether to retry.
 
 ### Rich data
@@ -129,11 +136,11 @@ following, Lists & Communities. Each row names its source target & relation.
 - Every field X shows is served, left out on purpose or proven absent.
 - Xquik tests every read live against X.
 
-## What data can X Follower Scraper extract?
+## What data can X (Twitter) Follower Scraper extract?
 
 | Field                    | Description                                             |
 | ------------------------ | ------------------------------------------------------- |
-| `id`                     | Numeric X user ID                                       |
+| `id`                     | Numeric X (Twitter) user ID                             |
 | `username`               | Handle (without `@`)                                    |
 | `name`                   | Display name                                            |
 | `description`            | Bio text                                                |
@@ -182,16 +189,10 @@ accounts blue too. Set `verifiedType` to keep 1 badge type.
 Rows never include viewer-only state. Xquik removes follow, block, mute, DM,
 notification & similar viewer flags. Raw output drops them too.
 
-## How do I use X Follower Scraper to scrape follower data?
+## How do I use X (Twitter) Follower Scraper to scrape follower data?
 
-New to Apify?
-[Create a free account](https://console.apify.com/sign-up?fpr=xquik) first. The
-free plan needs no credit card & gives $5 to spend each month. At $0.00015 per
-profile, $5 pays for up to 33,000 profiles before platform usage. Then come back
-here & press Try for free.
-
-1. Open Xquik's X Follower Scraper in Apify Console.
-2. Add profile, List or Community URLs, X handles or numeric IDs.
+1. Open Xquik's X (Twitter) Follower Scraper in Apify Console.
+2. Add profile, List or Community URLs, X (Twitter) handles or numeric IDs.
 3. Pick a relation, such as `followers` or `verified_followers`.
 4. Set `maxItems` & any profile filters.
 5. Start the run.
@@ -244,8 +245,8 @@ affiliates returns no rows.
 Use `subscriptions` for the creators an account subscribes to. An account that
 hides its subscriptions returns no rows.
 
-Use `similar` for the accounts X lists as similar to an account. Each row is a
-full profile. X lists a short set of accounts & can change it between runs.
+Use `similar` for the profiles X suggests as similar to an account. Each row is
+a full profile. X returns a short set of accounts & can change it between runs.
 
 The same input also accepts `username`, `usernames` & `user_names` as aliases.
 
@@ -349,6 +350,11 @@ both accounts' `sourceUsername`, `sourceId`, `targetUsername` & `targetId`.
 Accounts take user IDs, usernames with or without `@`, or profile URLs. A number
 is a user ID. The Follow checks view lists these rows.
 
+X's public follow lists do not settle every check. That can happen when an
+account is protected or follows over about 10,000 others. Such a check gives no
+row & no charge. The run reads the other checks, & the run status counts the
+ones it skipped.
+
 ### Accepted URL shapes
 
 | URL                                         | Relation                     |
@@ -386,22 +392,22 @@ Every task opens with a real audience or filter. Edit it before you run it.
 - [Check who follows who on Twitter](https://apify.com/xquik/x-follower-scraper/examples/check-who-follows-who-on-twitter)
 - [Export Twitter followers to CSV](https://apify.com/xquik/x-follower-scraper/examples/export-twitter-followers-to-csv)
 - [Analyze competitor follower overlap](https://apify.com/xquik/x-follower-scraper/examples/analyze-competitor-follower-overlap)
-- [Find micro-influencers in X followers](https://apify.com/xquik/x-follower-scraper/examples/find-micro-influencers-in-followers)
-- [Export curated Twitter list members](https://apify.com/xquik/x-follower-scraper/examples/export-curated-twitter-list-members)
+- [Find micro-influencers in Twitter followers](https://apify.com/xquik/x-follower-scraper/examples/find-micro-influencers-in-followers)
+- [Export curated X (Twitter) list members](https://apify.com/xquik/x-follower-scraper/examples/export-curated-twitter-list-members)
 - [Analyze public X Community members](https://apify.com/xquik/x-follower-scraper/examples/analyze-public-x-community-members)
 - [Collect Community members for AI agents](https://apify.com/xquik/x-follower-scraper/examples/collect-community-members-for-ai-agents)
-- [Create repeatable X follower snapshots](https://apify.com/xquik/x-follower-scraper/examples/create-repeatable-follower-snapshots)
+- [Create repeatable Twitter follower snapshots](https://apify.com/xquik/x-follower-scraper/examples/create-repeatable-follower-snapshots)
 
-## How much does it cost to scrape X followers?
+## How much does it cost to scrape Twitter followers?
 
-Xquik's X Follower Scraper costs $0.00015 per delivered profile on every Apify
-plan. Apify bills your platform usage separately. Xquik applies one charge per
-delivered data row. You need no separate Xquik subscription, & Xquik adds no
-start fee. Starts, targets & relation selection add no separate query charge. A
-follow check is 1 row at the same price.
+Xquik's X (Twitter) Follower Scraper costs $0.00015 per delivered profile. Apify
+bills your platform usage separately. Xquik applies one charge per delivered
+data row. You need no separate Xquik subscription, & Xquik adds no start fee.
+Starts, targets & relation selection add no separate query charge. A follow
+check is 1 row at the same price.
 
-For more volume, [pick an Apify plan](https://apify.com/pricing?fpr=xquik) with
-more prepaid usage.
+For more volume, [pick an Apify plan](https://apify.com/pricing) with more
+prepaid usage.
 
 One run can read many targets. Filters & duplicate removal run before billing.
 Caps, deduplication & billing stay exact across them.
@@ -429,9 +435,9 @@ Actor. A small run that goes well skips it & saves Apify usage. Turn on
 
 ## Benchmark
 
-Xquik's X Follower Scraper beat 4 other follower Actors on cost & speed. With a
-follower count filter, the others billed every profile they read. They cost 39
-to 273 times more per useful profile.
+Xquik's X (Twitter) Follower Scraper beat 4 other follower Actors on cost &
+speed. With a follower count filter, the others billed every profile they read.
+They cost 39 to 273 times more per useful profile.
 
 ### Followers with a follower count filter
 
@@ -442,28 +448,28 @@ useful profile is unique with 1,000+ followers.
 
 - `xquik/x-follower-scraper` delivered 100 useful profiles at $0.000164 per
   useful profile, 1.8 per second & 42 fields per row.
-  `1fwV7snd3rgaoCZHk`
+  [View run](https://console.apify.com/view/runs/1fwV7snd3rgaoCZHk)
 - `xquik/x-follower-scraper` delivered 100 useful profiles at $0.000163 per
   useful profile, 2.0 per second & 42 fields per row.
-  `XkqZiTmkhgkPH6327`
+  [View run](https://console.apify.com/view/runs/XkqZiTmkhgkPH6327)
 - `xquik/x-follower-scraper` delivered 100 useful profiles at $0.000165 per
   useful profile, 1.6 per second & 42 fields per row.
-  `ixl6hzcwfVxPM3sRu`
+  [View run](https://console.apify.com/view/runs/ixl6hzcwfVxPM3sRu)
 - `xquik/x-follower-scraper` delivered 100 useful profiles at $0.000163 per
   useful profile, 1.9 per second & 42 fields per row.
-  `5QFbBNlUpUP2pemWh`
+  [View run](https://console.apify.com/view/runs/5QFbBNlUpUP2pemWh)
 - `api-ninja/x-twitter-followers-scraper` delivered 22 useful profiles at
   $0.006364 per useful profile, 0.3 per second & 8 fields per row.
-  `aes6bNAOWXiofbNSd`
+  [View run](https://console.apify.com/view/runs/aes6bNAOWXiofbNSd)
 - `altimis/scweet` delivered 22 useful profiles at $0.007091 per useful profile,
   0.1 per second & 21 fields per row.
-  `5OGUfY0cyLetRcTDC`
+  [View run](https://console.apify.com/view/runs/5OGUfY0cyLetRcTDC)
 - `apidojo/twitter-user-scraper` delivered 23 useful profiles at $0.008330 per
   useful profile, 0.9 per second & 25 fields per row.
-  `IXmW8b1si3G31HOF6`
+  [View run](https://console.apify.com/view/runs/IXmW8b1si3G31HOF6)
 - `kaitoeasyapi/premium-x-follower-scraper-following-data` delivered 2 useful
   profiles at $0.045000 per useful profile, 0.2 per second & 48 fields per row.
-  `5PVHCt3uaoFfMY2KU`
+  [View run](https://console.apify.com/view/runs/5PVHCt3uaoFfMY2KU)
 
 ### Followers of NASA, SpaceX & esa
 
@@ -475,49 +481,48 @@ is unique & 30+ days old. It has 1+ follower & 1+ post.
 
 - `xquik/x-follower-scraper` delivered 1,000 useful profiles at $0.000155 per
   useful profile, 72.9 per second & 39 fields per row.
-  `tmCrNYIOtaFcP1QGw`
+  [View run](https://console.apify.com/view/runs/tmCrNYIOtaFcP1QGw)
 - `xquik/x-follower-scraper` delivered 1,000 useful profiles at $0.000155 per
   useful profile, 58.9 per second & 39 fields per row.
-  `ge6n1Bc3uDNITzTkL`
+  [View run](https://console.apify.com/view/runs/ge6n1Bc3uDNITzTkL)
 - `xquik/x-follower-scraper` delivered 1,000 useful profiles at $0.000155 per
   useful profile, 76.5 per second & 39 fields per row.
-  `MxjD0zdsTQm6FiBDR`
+  [View run](https://console.apify.com/view/runs/MxjD0zdsTQm6FiBDR)
 - `xquik/x-follower-scraper` delivered 1,000 useful profiles at $0.000155 per
   useful profile, 72.6 per second & 39 fields per row.
-  `3NTZsXGl5T8IVQz71`
+  [View run](https://console.apify.com/view/runs/3NTZsXGl5T8IVQz71)
 - `xquik/x-follower-scraper` delivered 1,000 useful profiles at $0.000155 per
   useful profile, 73.1 per second & 39 fields per row.
-  `jQjw6MB3jAD9pMBh8`
+  [View run](https://console.apify.com/view/runs/jQjw6MB3jAD9pMBh8)
 - `xquik/x-follower-scraper` delivered 1,000 useful profiles at $0.000155 per
   useful profile, 62.8 per second & 39 fields per row.
-  `g1Z6Pm64Hra4Se7Ch`
+  [View run](https://console.apify.com/view/runs/g1Z6Pm64Hra4Se7Ch)
 - `xquik/x-follower-scraper` delivered 1,000 useful profiles at $0.000155 per
   useful profile, 51.4 per second & 39 fields per row.
-  `fBGDfoZAm1CamIY49`
+  [View run](https://console.apify.com/view/runs/fBGDfoZAm1CamIY49)
 - `xquik/x-follower-scraper` delivered 1,000 useful profiles at $0.000155 per
   useful profile, 57.0 per second & 39 fields per row.
-  `MQWzQabAX1dy6jYYr`
+  [View run](https://console.apify.com/view/runs/MQWzQabAX1dy6jYYr)
 - `kaitoeasyapi/premium-x-follower-scraper-following-data` delivered 347 useful
   profiles at $0.000519 per useful profile, 25.6 per second & 48 fields per row.
-  `FAVT3YDzrb1ARJnKC`
+  [View run](https://console.apify.com/view/runs/FAVT3YDzrb1ARJnKC)
 - `kaitoeasyapi/premium-x-follower-scraper-following-data` delivered 337 useful
   profiles at $0.000534 per useful profile, 25.2 per second & 48 fields per row.
-  `N12VE79E0KPndwaX4`
+  [View run](https://console.apify.com/view/runs/N12VE79E0KPndwaX4)
 - `api-ninja/x-twitter-followers-scraper` delivered 418 useful profiles at
   $0.000687 per useful profile, 5.5 per second & 8 fields per row.
-  `VubKrZpDJ7vTtaggf`
+  [View run](https://console.apify.com/view/runs/VubKrZpDJ7vTtaggf)
 - `altimis/scweet` delivered 306 useful profiles at $0.001000 per useful
   profile, 15.9 per second & 21 fields per row.
-  `X5t2sCi6GOyKePkEG`
+  [View run](https://console.apify.com/view/runs/X5t2sCi6GOyKePkEG)
 - `apidojo/twitter-user-scraper` delivered 314 useful profiles at $0.001194 per
   useful profile, 16.6 per second & 25 fields per row.
-  `tZaM1KGNutasbPJNE`
+  [View run](https://console.apify.com/view/runs/tZaM1KGNutasbPJNE)
 
 All runs took place on 2026-10-15 on the Bronze tier. Cost is the customer's
 total spend per useful result. Ours includes the Apify usage our customers pay.
 Fields per row is the median count of non-empty fields. That count includes
-nested fields, & a list counts as 1. Each row lists the Apify run IDs from that
-test.
+nested fields, & a list counts as 1. Open a run for its input, log & dataset.
 
 ## Input
 
@@ -557,10 +562,10 @@ with aliases keep working. Saved inputs with `dedupeAcrossTargets: false` or
 
 ### Migrate from another follower Actor
 
-Paste the input you already use. Xquik's X Follower Scraper reads the field
-names other X follower Actors use. It maps them to its own fields. Canonical
-names stay the documented default. An alias never drops a field & never changes
-what you pay.
+Paste the input you already use. Xquik's X (Twitter) Follower Scraper reads the
+field names other Twitter follower Actors use. It maps them to its own fields.
+Canonical names stay the documented default. An alias never drops a field &
+never changes what you pay.
 
 Each line names the fields you already use, then the field they map to.
 
@@ -625,17 +630,17 @@ A pasted input behaves like this.
   the Actor to use.
 
 2 names mean something else here. In some Actors `maxFollowers` & `maxFollowing`
-cap how many rows a run returns. In Xquik's X Follower Scraper they filter
-profiles by their follower & following counts. Use `maxItems` to cap rows. A run
-that sets `maxFollowers` & no row cap says in its log & last status that it
-filtered accounts. The Actor has no page unit, so replace `maxPages` with
-`maxItems`.
+cap how many rows a run returns. In Xquik's X (Twitter) Follower Scraper they
+filter profiles by their follower & following counts. Use `maxItems` to cap
+rows. A run that sets `maxFollowers` & no row cap says in its log & last status
+that it filtered accounts. The Actor has no page unit, so replace `maxPages`
+with `maxItems`.
 
 ### Always use the latest build
 
-Store runs use the `latest` build of Xquik's X Follower Scraper. In API calls,
-omit the build override or pass `build=latest`. Update Tasks & integrations that
-pin an older build. Pinned builds never move on their own.
+Store runs use the `latest` build of Xquik's X (Twitter) Follower Scraper. In
+API calls, omit the build override or pass `build=latest`. Update Tasks &
+integrations that pin an older build. Pinned builds never move on their own.
 
 ## Output
 
@@ -741,11 +746,11 @@ price.
 ## Run options
 
 Set `maxTotalChargeUsd` in the Apify API to hard-cap spend. In Console, the same
-limit is Max cost per run. Apify passes that limit to Xquik's X Follower Scraper
-as `ACTOR_MAX_TOTAL_CHARGE_USD`. It stops before it accepts rows beyond the
-limit. Leave `maxItems` empty to return as many profiles as the spend cap
-allows. Set `maxItems` & `maxItemsPerTarget` only when you want fewer profiles
-than the budget allows.
+limit is Max cost per run. Apify passes that limit to Xquik's X (Twitter)
+Follower Scraper as `ACTOR_MAX_TOTAL_CHARGE_USD`. It stops before it accepts
+rows beyond the limit. Leave `maxItems` empty to return as many profiles as the
+spend cap allows. Set `maxItems` & `maxItemsPerTarget` only when you want fewer
+profiles than the budget allows.
 
 - Combine profile filters, such as `minFollowers`, `verifiedType` &
   `bioContains`, to narrow the billed dataset.
@@ -762,8 +767,9 @@ than the budget allows.
 
 ## Empty, partial & stopped runs
 
-Xquik's X Follower Scraper explains empty, partial & stopped runs with free
-diagnostics. A successful Actor exit confirms delivery, not complete extraction.
+Xquik's X (Twitter) Follower Scraper explains empty, partial & stopped runs with
+free diagnostics. A successful Actor exit confirms delivery, not complete
+extraction.
 
 An interrupted run writes a free `partial` diagnostic. Results already delivered
 stay in the dataset. Read `availableResults`, `failedTargets`, `retryable` &
@@ -774,9 +780,11 @@ duplicates & targets read. The status names every cause of an early stop.
 `stopCauses` lists each cause with its own `message`, `retryable` &
 `nextAction`. The causes are `target_not_found`, `target_suspended`,
 `target_protected`, `target_failed` & `deadline_reached`. `target_suspended`
-names the accounts X suspended. A missing or suspended account joins the list
-only when another cause stopped the run. The run is `retryable` when any cause
-is.
+names suspended accounts. A missing or suspended account joins the list only
+when another cause stopped the run. The run is `retryable` when any cause is.
+
+A follow check X's lists do not settle counts as `follow_check_unavailable`. It
+joins the list only when another cause stopped the run.
 
 X keeps the lists of a protected account private. That target gets
 `target_protected` in 1 free diagnostic, & the run reads the other targets.
@@ -797,68 +805,68 @@ published Actor source version.
 
 ## Related Xquik Actors
 
-Every Xquik Actor shares the same extraction engine, filter-first billing &
-diagnostics. Pick the one that matches the data you need.
+Choose the Actor that returns the data you need.
 
-- [X Tweet Scraper](https://apify.com/xquik/x-tweet-scraper) scrapes tweets from
-  searches, profile timelines, Lists & tweet IDs with 50+ filters & flat
-  exports. Use it when you need tweet data without analysis. From $0.00015 per
-  row.
-- [X Profile Scraper](https://apify.com/xquik/x-profile-scraper) scrapes
-  profiles plus their posts, replies, media & followers from handles, IDs or
-  URLs. Use it when you start from accounts rather than searches. From $0.00015
+- [X (Twitter) Tweet Scraper](https://apify.com/xquik/x-tweet-scraper) scrapes
+  tweets from searches, profile timelines, Lists & tweet IDs with 50+ filters &
+  flat exports. Use it when you need tweet data without analysis. From $0.00015
   per row.
-- [X Reply Scraper](https://apify.com/xquik/x-reply-scraper) scrapes replies,
-  comments & whole conversations under posts with 25+ filters. Use it when you
-  need the discussion beneath tweets. From $0.00015 per row.
-- [X Engagement Scraper](https://apify.com/xquik/x-engagement-scraper) scrapes
-  replies, quotes, retweeters & threads for post URLs or IDs in bulk. Use it
-  when you measure who engaged with posts. From $0.00015 per row.
-- [X Quote Tweets Scraper](https://apify.com/xquik/x-quote-tweets-scraper)
+- [X (Twitter) Profile Scraper](https://apify.com/xquik/x-profile-scraper)
+  scrapes profiles plus their posts, replies, media & followers from handles,
+  IDs or URLs. Use it when you start from accounts rather than searches. From
+  $0.00015 per row.
+- [X (Twitter) Reply Scraper](https://apify.com/xquik/x-reply-scraper) scrapes
+  replies, comments & whole conversations under posts with 25+ filters. Use it
+  when you need the discussion beneath tweets. From $0.00015 per row.
+- [X (Twitter) Engagement Scraper](https://apify.com/xquik/x-engagement-scraper)
+  scrapes replies, quotes, retweeters & threads for post URLs or IDs in bulk.
+  Use it when you measure who engaged with posts. From $0.00015 per row.
+- [X (Twitter) Quote Tweets Scraper](https://apify.com/xquik/x-quote-tweets-scraper)
   scrapes the quote tweets of posts with text, media, counts, authors & 11
   filters. Use it when you study who quoted posts & what they said. From
   $0.00015 per tweet.
-- [X User Search Scraper](https://apify.com/xquik/x-user-search-scraper)
+- [X (Twitter) User Search Scraper](https://apify.com/xquik/x-user-search-scraper)
   searches users by handle, bio & location with follower, verification, age &
   location filters. Use it when you build account lists from search. From
   $0.00015 per profile.
-- [X Account Location Scraper](https://apify.com/xquik/x-account-location-scraper)
+- [X (Twitter) Account Location Scraper](https://apify.com/xquik/x-account-location-scraper)
   checks where accounts are based with X's "Account based in" label, "connected
   via" & username changes. Use it when you vet where accounts are based. From
   $0.00015 per account.
-- [X Email Scraper](https://apify.com/xquik/x-email-scraper) gets the emails,
-  phones & links accounts publish on their profiles, from handles, followers or
-  user searches. Use it when you need the emails profiles publish. From $0.00015
-  per profile.
-- [X List Scraper](https://apify.com/xquik/x-list-scraper) scrapes List posts,
-  members & followers from List URLs or IDs. Use it when a curated List defines
-  your sources. From $0.00015 per row.
-- [X Community Scraper](https://apify.com/xquik/x-community-scraper) scrapes
-  Community info, posts, searches, members & moderators. Use it when your
-  sources are X Communities. From $0.00015 per row.
-- [X Space Scraper](https://apify.com/xquik/x-space-scraper) finds Spaces by
-  keyword & reads their titles, states, times, listener counts, hosts &
-  speakers. It also reads broadcasts by URL or ID. Use it when you track live
+- [X (Twitter) Email Scraper](https://apify.com/xquik/x-email-scraper) gets the
+  emails, phones & links accounts publish on their profiles, from handles,
+  followers or user searches. Use it when you need the emails profiles publish.
+  From $0.00015 per profile.
+- [X (Twitter) List Scraper](https://apify.com/xquik/x-list-scraper) scrapes
+  List posts, members & followers from List URLs or IDs. Use it when a curated
+  List defines your sources. From $0.00015 per row.
+- [X (Twitter) Community Scraper](https://apify.com/xquik/x-community-scraper)
+  scrapes Community info, posts, searches, members & moderators. Use it when
+  your sources are X Communities. From $0.00015 per row.
+- [X (Twitter) Space Scraper](https://apify.com/xquik/x-space-scraper) finds
+  Spaces by keyword & reads their titles, states, times, listener counts, hosts
+  & speakers. It also reads broadcasts by URL or ID. Use it when you track live
   audio & video on X. From $0.00015 per Space or broadcast.
-- [X Trends Scraper](https://apify.com/xquik/x-trends-scraper) scrapes real-time
-  trends by location with rank, volume, query & WOEID. Use it when you track
-  what is trending where. From $0.00015 per trend.
-- [X Jobs Scraper](https://apify.com/xquik/x-job-scraper) scrapes X job listings
-  by keyword, place, workplace, seniority & company, with salaries & apply
-  links. Use it when you collect job openings posted on X. From $0.00015 per
-  job.
-- [X Article Scraper](https://apify.com/xquik/x-article-scraper) scrapes
-  long-form X Articles as Markdown & text with covers, authors, dates & metrics.
-  Use it when you need article bodies, not tweets. From $0.00015 per article.
-- [X Media Downloader](https://apify.com/xquik/x-media-downloader) extracts or
-  stores photos, videos & GIFs from posts or profiles with MP4 & metadata
-  options. Use it when you need the media files themselves. From $0.00015 per
-  media row.
+- [X (Twitter) Trends Scraper](https://apify.com/xquik/x-trends-scraper) scrapes
+  real-time trends by location with rank, volume, query & WOEID. Use it when you
+  track what is trending where. From $0.00015 per trend.
+- [X (Twitter) Jobs Scraper](https://apify.com/xquik/x-job-scraper) scrapes X
+  job listings by keyword, place, workplace, seniority & company, with salaries
+  & apply links. Use it when you collect job openings posted on X. From $0.00015
+  per job.
+- [X (Twitter) Article Scraper](https://apify.com/xquik/x-article-scraper)
+  scrapes long-form X Articles as Markdown & text with covers, authors, dates &
+  metrics. Use it when you need article bodies, not tweets. From $0.00015 per
+  article.
+- [X (Twitter) Media Downloader](https://apify.com/xquik/x-media-downloader)
+  extracts or stores photos, videos & GIFs from posts or profiles with MP4 &
+  metadata options. Use it when you need the media files themselves. From
+  $0.00015 per media row.
 - [X (Twitter) Brand Monitoring with AI Analysis](https://apify.com/xquik/x-twitter-brand-monitoring)
   tracks brand mentions with AI relevance, sentiment & customer-experience
   answers & compares runs. Use it when you watch a brand over time. From $0.0003
   per analyzed tweet.
-- [X Tweet Sentiment Analysis with AI](https://apify.com/xquik/x-tweet-sentiment-analysis)
+- [X (Twitter) Tweet Sentiment Analysis with AI](https://apify.com/xquik/x-tweet-sentiment-analysis)
   labels attitude, intensity & sarcasm probability for every tweet with AI. Use
   it when you need general sentiment on any topic. From $0.0003 per analyzed
   tweet.
@@ -870,23 +878,22 @@ diagnostics. Pick the one that matches the data you need.
   labels news posts by format, source attribution & topic relevance with AI. Use
   it when you separate reporting from commentary. From $0.0003 per analyzed
   tweet.
-- [X Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)
+- [X (Twitter) Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)
   answers your own category, score & yes/no questions for every tweet with AI.
   Use it when the preset analyses do not fit your labels. From $0.0003 per
   analyzed tweet.
-- [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
-  scores every tweet from 0 to 100. It pairs that Viral Score with a verdict
-  from 8 AI traits. Use it when you study why tweets spread or flop. From
-  $0.0003 per analyzed tweet.
+- [X (Twitter) Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
+  estimates a Viral Score from 0 to 100 & a verdict for every tweet from 8 AI
+  trait answers. Use it when you study why tweets spread or flop. From $0.0003
+  per analyzed tweet.
 - [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches every
-  new tweet, reply, quote, repost & profile change. It usually catches each one
-  in under a second after X shows it. It also tracks keyword tweets & follows.
-  Use it when you need alerts as soon as X shows a tweet. From $0.0045 per
-  monitor-hour.
+  new tweet, reply, quote tweet, repost & profile change, usually under a second
+  after X shows it, plus keyword tweets & follows. Use it when you need alerts
+  as soon as X shows a tweet. From $0.0045 per monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  sends new tweets, replies, quotes & reposts to Discord. It delivers through
-  your channel webhook with no bot to host. Use it when you want an account's
-  tweets in a Discord channel. From $0.0045 per monitor-hour.
+  sends every new tweet, reply, quote tweet & repost to a Discord channel via
+  webhook, with no bot to host. Use it when you want an account's tweets in a
+  Discord channel. From $0.0045 per monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   tracks the tweets, deleted tweets, profile changes & follows of crypto
   accounts & KOLs, plus cashtag tweets. Use it when you act on what crypto
@@ -895,10 +902,10 @@ diagnostics. Pick the one that matches the data you need.
   tracks the new & lost followers of an account, & whom it follows or unfollows,
   with each account's full profile. Use it when you read an account's followers
   or follows as a signal. From $0.0045 per monitor-hour.
-- [X (Twitter) Post Tracker](https://apify.com/xquik/x-twitter-post-tracker)
-  records views, likes, reposts, replies, quotes & bookmarks. Each run also
-  tracks changes since the previous run. Use it when you track how posts perform
-  over time. From $0.00015 per snapshot.
+- [X (Twitter) Tweet Tracker](https://apify.com/xquik/x-twitter-post-tracker)
+  records the views, likes, reposts, replies, quotes & bookmarks of chosen posts
+  on each run, with the change since the last run. Use it when you track how
+  posts perform over time. From $0.00015 per snapshot.
 
 ## FAQ
 
@@ -906,7 +913,7 @@ Answers to common questions, then where to get help.
 
 ### Do I need an X API key?
 
-No. You need no X API key, login or credentials.
+No. You need no X account or X API key.
 
 ### What limits a run?
 
@@ -915,16 +922,16 @@ limits still apply.
 
 ### How fast is it?
 
-The speed of Xquik's X Follower Scraper depends on target size, filters & X
-availability. Its 8 [benchmark](#benchmark) runs delivered 51.4 to 76.5 useful
-profiles per second.
+The speed of Xquik's X (Twitter) Follower Scraper depends on target size,
+filters & X availability. Its 8 [benchmark](#benchmark) runs delivered 51.4 to
+76.5 useful profiles per second.
 
 ### Why does my run return fewer rows than my limit?
 
 Filters such as `minFollowers`, `verifiedOnly` & `bioContains` apply before
 writes. Relax them to return more results. A filtered run also stops at 100,000
-scanned profiles a list unless you set `maxScan`. Xquik's X Follower Scraper
-also removes repeats across targets.
+scanned profiles a list unless you set `maxScan`. Xquik's X (Twitter) Follower
+Scraper also removes repeats across targets.
 
 ### How many followers can I scrape from a single account?
 
@@ -934,14 +941,14 @@ filtered run stops at 100,000 scanned profiles a list unless you set `maxScan`.
 
 ### Does the Actor retry temporary failures?
 
-Yes. It recovers from temporary X errors on its own. After a hard failure, the
-run keeps its partial results.
+Yes. It recovers from temporary Twitter errors on its own. After a hard failure,
+the run keeps its partial results.
 
 ### What happens near the Apify run time limit?
 
-Xquik's X Follower Scraper adds no shorter deadline of its own. Before your
-limit, it saves profiles, writes the report & exits. Rows that never reach the
-dataset cost nothing.
+Xquik's X (Twitter) Follower Scraper adds no shorter deadline of its own. Before
+your limit, it saves profiles, writes the report & exits. Rows that never reach
+the dataset cost nothing.
 
 ### Can I resume where I left off?
 
@@ -958,11 +965,11 @@ Yes. Use Apify's built-in
 [scheduling](https://docs.apify.com/platform/schedules) to run this Actor on a
 cron. Compare stored datasets to find follower changes.
 
-### Is it legal to scrape X data?
+### Is it legal to scrape Twitter data?
 
-Xquik's X Follower Scraper requests public X profile fields. Results can contain
-personal data, including self-reported locations. Confirm a lawful purpose &
-follow applicable privacy rules. Ask qualified counsel when uncertain.
+Xquik's X (Twitter) Follower Scraper requests public X profile fields. Results
+can contain personal data, including self-reported locations. Confirm a lawful
+purpose & follow applicable privacy rules. Ask qualified counsel when uncertain.
 
 ### Where do I get help?
 

@@ -6,6 +6,10 @@ avec Claude Code, Codex, Cursor & d'autres outils, à partir de 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · **Français** · [Italiano](README.it.md)
 
+Xquik nécessite un [plan Apify payant](https://apify.com/pricing). Les
+exécutions sur le plan gratuit renvoient uniquement un avis et 0 élément
+collecté ou généré.
+
 Xquik est le service de scraping X (Twitter) le plus rapide et le moins cher au
 monde. Ses données X sont les plus complètes. X Account Location Scraper de
 Xquik vérifie où sont basés les comptes X, sans connexion X. La plupart des
@@ -108,12 +112,6 @@ plateforme à part.
   images.
 
 ## Comment vérifier où sont basés des comptes X
-
-Vous débutez sur Apify ?
-[Créez d'abord un compte gratuit](https://console.apify.com/sign-up?fpr=xquik).
-Le plan gratuit ne demande aucune carte bancaire & donne $5 à dépenser chaque
-mois. À $0.00015 par compte, $5 couvrent jusqu'à 33 000 comptes, hors usage de
-la plateforme. Revenez ensuite ici & cliquez sur Try for free.
 
 1. Ouvrez X Account Location Scraper de Xquik dans Apify Console.
 2. Collez des noms d'utilisateur, des URL de profil ou des ID d'utilisateur dans
@@ -264,11 +262,11 @@ sur son profil. C'est un champ différent.
 
 ## Combien coûte la vérification de la localisation des comptes X ?
 
-Sur chaque plan Apify, le prix est de $0.00015 par ligne livrée. Apify facture
+Sur chaque plan Apify payant, le prix est de $0.00015 par ligne livrée. Apify facture
 votre usage de la plateforme à part.
 
 Pour plus de volume,
-[choisissez un plan Apify](https://apify.com/pricing?fpr=xquik) avec plus
+[choisissez un plan Apify](https://apify.com/pricing) avec plus
 d'usage prépayé.
 
 - Une facturation par ligne de données livrée. Les diagnostics sont gratuits

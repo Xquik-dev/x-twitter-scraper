@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X Quote Tweets Scraper 收集引用了公开 X 帖子的帖子，无需 X 登录。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付、不重复且符合过滤条件的结果收费。
 
 粘贴帖子 URL 或帖子 ID & 在 1 次运行中拿到 X 为每条帖子提供的全部引用帖子。每行包含引用帖子、它的作者的完整公开个人资料&被引用的帖子。费用为**每个已交付行 $0.00015** & Apify 另行收取平台使用费。
@@ -93,8 +95,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 - `position`，即该行在运行中的位置，& `scrapedAt`，即它的交付时间。
 
 ## 如何抓取引用帖子
-
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每条帖子 $0.00015 计算，不算平台用量，$5 最多可支付 33,000 条帖子。然后回到这里&点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X Quote Tweets Scraper。
 2. 把帖子 URL 粘贴到 `startUrls`，或把帖子 ID 粘贴到 `tweetIds`。
@@ -221,9 +221,9 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ## 抓取引用帖子要花多少钱？
 
-所有 Apify 套餐的价格都是每个已交付行 $0.00015。Apify 另行收取你的平台使用费。
+所有 Apify 付费套餐的价格都是每个已交付行 $0.00015。Apify 另行收取你的平台使用费。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 - 每个已交付的数据行收费 1 次。`diagnostics` 中的诊断信息免费。
 - 没有启动费。

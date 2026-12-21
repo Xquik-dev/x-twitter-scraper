@@ -6,6 +6,9 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X (Twitter) Crypto Tracker는 고른 암호화폐
 계정 & KOL의 모든 새 트윗을 잡아냅니다. 보통 X에 표시된 뒤 일 초 안에 각각을
@@ -107,10 +110,6 @@ $0.0045**입니다. 이벤트 & 알림은 무료이며, Apify 플랫폼 사용�
 - 실행 데이터셋 & 이력 데이터셋 1개에 남는 모든 이벤트.
 
 ## 암호화폐 Twitter 계정 추적 방법
-
-모니터링에는 Apify 유료 요금제가 필요합니다.
-[요금제를 고른](https://apify.com/pricing?fpr=xquik) 뒤 여기로 돌아와 Try for
-free를 누르세요.
 
 1. Apify Console에서 Xquik의 X (Twitter) Crypto Tracker를 여세요.
 2. 암호화폐 계정 & KOL을 `twitterHandles`에, 캐시태그, 코인 이름 또는 컨트랙트
@@ -227,9 +226,7 @@ Telegram에는 사용자 아이디나 채팅 ID가 필요 없습니다. 실행 �
 분마다 실행하면 사용량만 늘고 알림에는 아무 변화가 없습니다. 알림은 어차피 실행
 사이에 도착합니다.
 
-모니터링에는 [Apify 유료 요금제](https://apify.com/pricing?fpr=xquik)가
-필요합니다. 무료 요금제에서는 실행이 모니터를 시작하지 않고 요금도 청구하지
-않습니다. 대신 첫 번째 계정의 최신 트윗 5개를 보여 줍니다.
+모니터링에는 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다. 무료 요금제에서는 실행이 모니터를 시작하지 않고 요금도 청구하지 않으며, 안내 문구만 반환합니다(수집 항목 0개).
 
 ## 제한 & 복구
 

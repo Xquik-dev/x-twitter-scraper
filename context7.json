@@ -1,6 +1,6 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "projectTitle": "X Twitter Scraper",
+  "projectTitle": "X (Twitter) Scraper",
   "description": "Docs for Xquik, the world's fastest and cheapest X (Twitter) data API & Twitter scraper service from $0.00015 per result. Covers REST, MCP, Guest Wallets, MPP, SDKs, Skills, exports, monitors, and webhooks. Not affiliated with X Corp.",
   "branch": "master",
   "excludeFolders": [

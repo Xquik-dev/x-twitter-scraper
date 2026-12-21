@@ -6,6 +6,10 @@ avec Claude Code, Codex, Cursor & d'autres outils, à partir de 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · **Français** · [Italiano](README.it.md)
 
+Xquik nécessite un [plan Apify payant](https://apify.com/pricing). Les
+exécutions sur le plan gratuit renvoient uniquement un avis et 0 élément
+collecté ou généré.
+
 Xquik est le service de scraping X (Twitter) le plus rapide et le moins cher au
 monde. Ses données X sont les plus complètes. X Tweet Sentiment Analysis de
 Xquik évalue l'attitude, l'intensité & le sarcasme de chaque post. La plupart
@@ -146,12 +150,6 @@ Séparez les réactions fortes des mentions en passant.
 
 ## Comment analyser le sentiment des tweets
 
-Vous débutez sur Apify ?
-[Créez d'abord un compte gratuit](https://console.apify.com/sign-up?fpr=xquik).
-Le plan gratuit ne demande aucune carte bancaire & donne $5 à dépenser chaque
-mois. À $0.0003 par post analysé, $5 couvrent jusqu'à 16 000 posts analysés,
-hors usage de la plateforme. Revenez ensuite ici & cliquez sur Try for free.
-
 1. Ajoutez des termes de recherche, des noms d'utilisateur, des URL de posts ou
    des ID de post.
 2. Réglez `maxItems` & les filtres d'extraction utiles à votre tâche.
@@ -271,7 +269,7 @@ jusqu'à 8 questions & 64 000 octets de contexte par post. Chaque définition de
 question peut utiliser jusqu'à 8 000 octets.
 
 Pour plus de volume,
-[choisissez un plan Apify](https://apify.com/pricing?fpr=xquik) avec plus
+[choisissez un plan Apify](https://apify.com/pricing) avec plus
 d'usage prépayé.
 
 Les filtres d'extraction & la déduplication passent avant l'analyse. Vous ne

@@ -3,9 +3,11 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X Reply Scraper 收集回复、评论&完整对话。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对**已交付、不重复且符合过滤条件的结果**收费。
 
-在所有 Apify 套餐上，以**每个已交付行 $0.00015** 的价格抓取 Twitter 回复&评论，&无需 X 账号即可阅读。粘贴帖子 URL、帖子 ID、个人资料 URL 或用户名即可。可以导出回复、对话、作者、互动数据、实体&媒体 URL。Apify 另行收取你的平台使用费。你不需要登录 X。过滤在写入数据集之前进行，所以你只为已交付的行付费。
+在所有 Apify 付费套餐上，以**每个已交付行 $0.00015** 的价格抓取 Twitter 回复&评论，&无需 X 账号即可阅读。粘贴帖子 URL、帖子 ID、个人资料 URL 或用户名即可。可以导出回复、对话、作者、互动数据、实体&媒体 URL。Apify 另行收取你的平台使用费。你不需要登录 X。过滤在写入数据集之前进行，所以你只为已交付的行付费。
 
 > Xquik 是独立的第三方服务，与 X Corp 无关联。
 > “Twitter”和“X”是 X Corp 的商标。
@@ -140,8 +142,6 @@ Xquik 的 X Reply Scraper 收集公开回复&评论对话。它可以处理单�
 
 ## 如何用 X Reply Scraper 抓取回复？
 
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每行 $0.00015 计算，不算平台用量，$5 最多可支付 33,000 行。然后回到这里&点击 Try for free。
-
 1. 粘贴帖子 URL、帖子 ID、个人资料 URL 或用户名。
 2. 设置 `maxItems`、`scope` & 任务所需的过滤条件。
 3. 运行 Xquik 的 X Reply Scraper & 打开数据集。
@@ -234,9 +234,9 @@ Xquik 的 X Reply Scraper 收集公开回复&评论对话。它可以处理单�
 
 ## 抓取 X 回复要花多少钱？
 
-Xquik 的 X Reply Scraper 在所有 Apify 套餐上都按每个已交付行 $0.00015 收费。Apify 另行收取平台使用费。
+Xquik 的 X Reply Scraper 在所有 Apify 付费套餐上都按每个已交付行 $0.00015 收费。Apify 另行收取平台使用费。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 Xquik 对每个已交付的数据行收费 1 次。被你的过滤条件或去重移除的回复不收费。`diagnostics` 中的诊断记录免费。不收取启动费、URL 费、查询费、翻页费或过滤费。
 
@@ -573,7 +573,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 ```bash
 actor=xquik~x-reply-scraper
-curl "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
+curl -fsS "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
   -X POST \
   -H "Authorization: Bearer <APIFY_API_TOKEN>" \
   -H "Content-Type: application/json" \

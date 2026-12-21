@@ -6,6 +6,10 @@ avec Claude Code, Codex, Cursor & d'autres outils, à partir de 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · **Français** · [Italiano](README.it.md)
 
+Xquik nécessite un [plan Apify payant](https://apify.com/pricing). Les
+exécutions sur le plan gratuit renvoient uniquement un avis et 0 élément
+collecté ou généré.
+
 Xquik est le service de scraping X (Twitter) le plus rapide et le moins cher au
 monde. Ses données X sont les plus complètes. X Engagement Scraper de Xquik
 collecte les réponses, les citations, les comptes qui ont reposté & les
@@ -118,12 +122,6 @@ de clé API X ni de connexion.
 - L'attribution de chaque ligne à son post source & à son type d'engagement.
 
 ## Comment scraper l'engagement de posts X
-
-Vous débutez sur Apify ?
-[Créez d'abord un compte gratuit](https://console.apify.com/sign-up?fpr=xquik).
-Le plan gratuit ne demande aucune carte bancaire & donne $5 à dépenser chaque
-mois. À $0.00015 par ligne, $5 couvrent jusqu'à 33 000 lignes, hors usage de la
-plateforme. Revenez ensuite ici & cliquez sur Try for free.
 
 1. Ouvrez X Engagement Scraper de Xquik dans Apify Console.
 2. Collez des URL de posts dans `startUrls` ou des ID de post numériques dans
@@ -289,11 +287,11 @@ restent les mêmes.
 
 ## Combien coûte le scraping de l'engagement de posts X ?
 
-Sur chaque plan Apify, le prix est de $0.00015 par ligne livrée. Apify facture
+Sur chaque plan Apify payant, le prix est de $0.00015 par ligne livrée. Apify facture
 votre usage de la plateforme à part.
 
 Pour plus de volume,
-[choisissez un plan Apify](https://apify.com/pricing?fpr=xquik) avec plus
+[choisissez un plan Apify](https://apify.com/pricing) avec plus
 d'usage prépayé.
 
 - Une facturation par ligne de données livrée. Les diagnostics sont gratuits

@@ -56,7 +56,7 @@ metadata:
 
 > Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
-Xquik is the world's fastest and cheapest X Twitter scraper service with the
+Xquik is the world's fastest and cheapest X (Twitter) scraper service with the
 most complete X data. One Xquik API key covers tweet reads, profile reads &
 24 extraction types. It also covers monitors, webhooks, giveaway draws &
 connected X account posting and write actions. Public reads and monitors run on

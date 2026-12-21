@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & más, desde el minuto 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik requiere un [plan de pago de Apify](https://apify.com/pricing). Las
+ejecuciones en el plan gratuito solo devuelven un aviso y 0 resultados extraídos
+o generados.
+
 Xquik es el servicio de scraping de X (Twitter) más rápido y económico del
 mundo, con los datos de X más completos. X (Twitter) Brand Monitoring de Xquik
 sigue las menciones de tu marca con respuestas de relevancia, sentimiento &
@@ -152,12 +156,6 @@ ejecución a otra.
 
 ## Cómo monitorear una marca en X
 
-¿Recién llegas a Apify? Primero
-[crea una cuenta gratis](https://console.apify.com/sign-up?fpr=xquik). El plan
-gratuito no pide tarjeta de crédito & te da $5 para gastar cada mes. A $0.0003
-por post analizado, $5 alcanzan para hasta 16,000 posts analizados, sin contar
-el uso de la plataforma. Luego vuelve aquí & haz clic en Try for free.
-
 1. Agrega términos de búsqueda, nombres de usuario de perfiles, URLs de posts o
    IDs de posts. Por ejemplo, busca `(Sony OR "WH-1000XM5") headphones lang:en`.
 2. Define `maxItems` & los filtros de extracción que necesite tu tarea. Algunos
@@ -263,7 +261,7 @@ No necesitas cuenta de IA, tokens ni clave. El precio cubre hasta 8 preguntas &
 64,000 bytes de contexto por post. Cada definición de pregunta puede usar hasta
 8,000 bytes.
 
-Para más volumen, [elige un plan de Apify](https://apify.com/pricing?fpr=xquik)
+Para más volumen, [elige un plan de Apify](https://apify.com/pricing)
 con más uso prepagado.
 
 Los filtros de extracción & la eliminación de duplicados se aplican antes del

@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & más, desde el minuto 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik requiere un [plan de pago de Apify](https://apify.com/pricing). Las
+ejecuciones en el plan gratuito solo devuelven un aviso y 0 resultados extraídos
+o generados.
+
 Xquik es el servicio de scraping de X (Twitter) más rápido y económico del
 mundo, con los datos de X más completos. X Tweet Scraper de Xquik recopila
 posts, respuestas, perfiles, Listas & búsquedas con más de 50 filtros. Pruebas
@@ -15,8 +19,7 @@ de posts. Sus filas traen 2x los campos del Actor mediano, como muestra la
 Actores de Apify cobran antes de filtrar o quitar duplicados. Xquik solo cobra
 los resultados entregados, únicos y que cumplen tus filtros.
 
-Extrae tweets de Twitter **desde $0.00015 por resultado entregado en todos los
-planes de Apify**, una alternativa a la API de Twitter. Apify factura aparte el
+Extrae tweets de Twitter **desde $0.00015 por resultado entregado en todos los planes de pago de Apify**, una alternativa a la API de Twitter. Apify factura aparte el
 uso de la plataforma. No necesitas iniciar sesión en X & no pagas tarifa de
 inicio ni de consulta. Creado por Xquik.
 
@@ -251,12 +254,6 @@ permiso de edición & otras similares del espectador. La salida raw también las
 quita.
 
 ## ¿Cómo uso X Tweet Scraper para extraer datos de tuits?
-
-¿Recién llegas a Apify? Primero
-[crea una cuenta gratis](https://console.apify.com/sign-up?fpr=xquik). El plan
-gratuito no pide tarjeta de crédito & te da $5 para gastar cada mes. A $0.00015
-por fila, $5 alcanzan para hasta 33,000 filas, sin contar el uso de la
-plataforma. Luego vuelve aquí & haz clic en Try for free.
 
 Sigue estos pasos en Apify Console.
 
@@ -590,12 +587,11 @@ real. Edítala antes de ejecutarla.
 
 ## ¿Cuánto cuesta extraer tuits?
 
-X Tweet Scraper de Xquik cuesta $0.00015 por fila entregada en todos los planes
-de Apify. Apify factura aparte tu uso de la plataforma. Xquik aplica un solo
+X Tweet Scraper de Xquik cuesta $0.00015 por fila entregada en todos los planes de pago de Apify. Apify factura aparte tu uso de la plataforma. Xquik aplica un solo
 cobro por cada fila de datos entregada. Los diagnósticos son gratis en la salida
 `diagnostics`.
 
-Para más volumen, [elige un plan de Apify](https://apify.com/pricing?fpr=xquik)
+Para más volumen, [elige un plan de Apify](https://apify.com/pricing)
 con más uso prepagado.
 
 - No necesitas suscripción de Xquik.

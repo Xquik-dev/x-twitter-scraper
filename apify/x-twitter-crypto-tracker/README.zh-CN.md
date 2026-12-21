@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X (Twitter) Crypto Tracker 会捕获你选择的加密货币账号和 KOL 的每一条新推文。在 X 显示之后，它通常不到一秒就能捕获每一项。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付且不重复的结果收费，在这里也只对监控运行的小时数收费。
 
 粘贴加密货币账号或 cashtag，然后点击 Start。已删除的推文和个人资料变更也会送达，提醒会在运行之间送达。费用为**每个 monitor-hour $0.0045**。事件和提醒免费，Apify 另行收取平台使用费。
@@ -93,8 +95,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ## 如何追踪加密货币 Twitter 账号
 
-监控需要 Apify 付费套餐。[选择套餐](https://apify.com/pricing?fpr=xquik)，然后回到这里点击 Try for free。
-
 1. 在 Apify Console 中打开 Xquik 的 X (Twitter) Crypto Tracker。
 2. 把加密货币账号和 KOL 粘贴到 `twitterHandles`，把 cashtag、币种名称或合约地址粘贴到 `searchTerms`。
 3. 开启 `telegram`，或把 Discord 或 Slack 的 webhook URL 粘贴到 `webhookUrls`。
@@ -180,7 +180,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 与它支付的监控小时数相比，每小时运行一次的定时调度产生的 Apify 用量很小。每隔几分钟运行一次会增加用量，但对提醒没有任何影响，因为提醒本来就在运行之间送达。
 
-监控需要 [Apify 付费套餐](https://apify.com/pricing?fpr=xquik)。在免费套餐中，运行不会启动监控，也不收费。它会改为显示你第一个账号最新的 5 条推文。
+监控需要 [Apify 付费套餐](https://apify.com/pricing)。在免费套餐中，运行不会启动监控，也不收费，仅返回一条提示（0 条数据）。
 
 ## 限制&恢复
 

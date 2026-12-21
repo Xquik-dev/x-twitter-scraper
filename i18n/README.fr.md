@@ -70,18 +70,19 @@ lh skill list --source market
 
 ### Codex
 
-Ajoutez le marketplace. Installez et vérifiez le plugin, puis connectez-vous.
+Ajoutez le marketplace, installez et vérifiez le plugin, puis enregistrez le serveur MCP avec votre clé API.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-codex mcp login xquik
+export XQUIK_API_KEY="xq_your_api_key_here"
+codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
-Le plugin ajoute le serveur MCP hébergé sous le nom `xquik`.
-`codex mcp login xquik` ouvre votre navigateur une fois pour la connexion. Dans
-l'app Codex, choisissez plutôt Authenticate. Pour une clé API, suivez les
+Le plugin ajoute les Skills et pointe Codex vers `https://xquik.com/mcp`. L'option
+`--bearer-token-env-var XQUIK_API_KEY` authentifie Codex avec votre clé API depuis
+`XQUIK_API_KEY` sans l'enregistrer dans les fichiers de configuration. Suivez les
 [étapes de clé API pour
 Codex](https://docs.xquik.com/mcp/overview#codex-api-key-authentication).
 
@@ -107,7 +108,7 @@ Enregistrez-la sous `XQUIK_API_KEY` et lancez une recherche limitée.
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
 
-curl --get 'https://xquik.com/api/v1/x/tweets/search' \
+curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
   --data-urlencode 'language=en' \
@@ -186,6 +187,7 @@ Vérifié le 2026-12-21. Chaque nombre, sa date et sa source sont sur [xquik.com
 Les crédits à la demande coûtent $0.00015 par tweet, profil ou abonné.
 Le premier dépôt est de $10 et les crédits inutilisés restent valables.
 Les forfaits mensuels débutent à $20, jusqu'à $0.00012 par crédit en Business.
+Xquik et les marketplaces ne proposent pas d'offre gratuite.
 Xquik facture seulement les résultats livrés, uniques et conformes à vos filtres.
 Les filtres côté serveur retirent les tweets indésirables avant la facturation.
 Une estimation montre l'utilisation avant chaque tâche en masse.
@@ -320,7 +322,8 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 ### CLI
 
 ```bash
-go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.3'
+npm install --global x-twitter-scraper-cli
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \
@@ -345,10 +348,13 @@ x-twitter-scraper x:tweets search \
 }
 ```
 
-Lancez l'Actor dans Apify Console ou l'API avec votre token Apify.
+Lancez l'Actor dans Apify Console ou l'API avec un plan Apify payant et votre
+token. Les exécutions sur le plan gratuit renvoient uniquement un avis et 0
+élément collecté ou généré.
 
-Toutes les offres Apify coûtent $0.00015 par ligne livrée. L'utilisation de
-la plateforme est facturée à part. Excluez les diagnostics avec `resultType !== "diagnostic"`.
+Toutes les offres Apify payantes coûtent $0.00015 par ligne livrée. L'utilisation
+de la plateforme est facturée à part. Excluez les diagnostics avec
+`resultType !== "diagnostic"`.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
 
@@ -371,13 +377,11 @@ Il ne garantit pas le même résultat pour tous.
 | X Tweet Scraper | "Good one. thank you" | intense_broker, 2026-04-11. [Source](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Seems its the cheapest one and still better than all I used before" | furkkann1, 2026-04-11. [Source](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Amazing tools and pretty cheap" | citrine_owl, 2026-04-11. [Source](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
-| X Follower Scraper | "thanks. Surely I ll subscribe when free usage is ended" | personable_detail, 2026-04-23. [Source](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "thank you" | intense_broker, 2026-04-23. [Source](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "using for my job. recommended" | furkkann1, 2026-04-23. [Source](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "works well" | rural_washer, 2026-04-23. [Source](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Reply Scraper | "thank you. I got even more than I need :)" | Twittermartyr, 2026-07-31. [Source](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "I ve been using many of the scrapers, I got better results with this one." | darthraper, 2026-07-31. [Source](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
-| X Reply Scraper | "Recommended. Thank you for the free usage, working." | furkkann1, 2026-07-31. [Source](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "We are able to get much more replies comparing the other scrapers, thank you!" | Tovuk (Tovuk), 2026-07-31. [Source](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 
 Apify affiche tous les avis, y compris les notes plus basses. Lisez tous les avis de [X Tweet Scraper](https://apify.com/xquik/x-tweet-scraper/reviews), [X Follower Scraper](https://apify.com/xquik/x-follower-scraper/reviews) et [X Reply Scraper](https://apify.com/xquik/x-reply-scraper/reviews).
@@ -418,7 +422,7 @@ Une estimation n'est pas une facture.
 Estimez la tâche avant sa création. Cet appel ne consomme aucun crédit.
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
+curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{
@@ -444,7 +448,7 @@ Vérifiez `X-Xquik-Timestamp`, `X-Xquik-Nonce` et `X-Xquik-Signature` avant tout
 Créez un moniteur de mots-clés avec une requête limitée.
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
+curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{

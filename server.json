@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.xquik/mcp",
-  "version": "2.6.67",
+  "version": "2.8.1",
   "title": "X (Twitter) MCP Server by Xquik",
-  "description": "Xquik is the world's fastest and cheapest X (Twitter) data API with the most complete X data.",
+  "description": "Fastest, cheapest X (Twitter) MCP & API from $0.00015 per result. Not affiliated with X Corp.",
   "websiteUrl": "https://docs.xquik.com/mcp/overview",
   "icons": [
     {

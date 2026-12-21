@@ -6,6 +6,9 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X Space Scraper는 키워드, 호스트 또는
 해시태그로 스페이스를 찾고 URL이나 ID로 스페이스 & 방송을 읽습니다. 다른 Apify
@@ -86,12 +89,6 @@ $0.00015**이며, Apify 플랫폼 사용료는 Apify가 따로 청구합니다.
 - URL이나 ID로 읽는 방송. 제목, 상태, 시간, 시청 수 & 호스트를 읽습니다.
 
 ## X 스페이스 찾는 방법
-
-Apify가 처음인가요? 먼저
-[무료 계정을 만드세요](https://console.apify.com/sign-up?fpr=xquik). 무료
-요금제는 신용카드가 필요 없고 매달 쓸 수 있는 $5를 줍니다. 스페이스 또는 방송
-1개당 $0.00015이므로 $5면 플랫폼 사용료를 빼고 최대 33,000개를 받을 수 있습니다.
-그런 다음 여기로 돌아와 Try for free를 누르세요.
 
 1. Apify Console에서 Xquik의 X Space Scraper를 여세요.
 2. `searchTerms`에 단어, 해시태그 또는 X 검색 연산자를 입력하세요.
@@ -270,11 +267,11 @@ X가 `x.com/i/broadcasts`에서 제공하는 라이브 동영상인 방송은 UR
 
 ## X 스페이스 스크랩 비용은 얼마인가요?
 
-모든 Apify 요금제에서 전달된 스페이스 또는 방송 1개당 $0.00015입니다. Apify
+모든 Apify 유료 요금제에서 전달된 스페이스 또는 방송 1개당 $0.00015입니다. Apify
 플랫폼 사용료는 Apify가 따로 청구합니다.
 
 더 많이 수집하려면 선불 사용량이 더 많은
-[Apify 요금제를 고르세요](https://apify.com/pricing?fpr=xquik).
+[Apify 요금제를 고르세요](https://apify.com/pricing).
 
 - 전달된 데이터 행 1개마다 한 번 과금합니다. 진단은 `diagnostics`에서 무료로
   제공합니다.

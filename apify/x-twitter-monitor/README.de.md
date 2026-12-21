@@ -6,6 +6,10 @@ mit Claude Code, Codex, Cursor & mehr, ab Minute 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 **Deutsch** · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik erfordert einen [kostenpflichtigen Apify-Plan](https://apify.com/pricing).
+Läufe im kostenlosen Plan liefern nur einen Hinweis und 0 gescrapte oder
+generierte Einträge.
+
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
 liefert die vollständigsten X-Daten. X (Twitter) Monitor von Xquik sendet
 Twitter-Alerts für die Accounts & Stichwörter, die du auswählst. Er erfasst
@@ -137,10 +141,6 @@ Plattformnutzung separat.
   oder Monitor-Namen.
 
 ## So richtest du Twitter-Alerts für Stichwörter ein
-
-Monitoring braucht einen kostenpflichtigen Apify-Plan.
-[Wähle einen Plan](https://apify.com/pricing?fpr=xquik), komm dann hierher
-zurück & klicke auf Try for free.
 
 1. Öffne X (Twitter) Monitor von Xquik in der Apify Console.
 2. Füge Nutzernamen in `twitterHandles` oder X-Suchen in `searchTerms` ein.
@@ -327,11 +327,9 @@ Ein stündlicher Zeitplan hält die Apify-Nutzung klein im Vergleich zu den
 Stunden, die er bezahlt. Runs alle paar Minuten erhöhen die Nutzung & ändern
 nichts an den Alerts, die ohnehin zwischen den Runs ankommen.
 
-Monitoring braucht einen
-[kostenpflichtigen Apify-Plan](https://apify.com/pricing?fpr=xquik). Auf dem
-kostenlosen Plan startet ein Run keinen Monitor & berechnet nichts. Stattdessen
-zeigt er die 5 neuesten Tweets deines ersten Accounts, damit du siehst, was
-Alerts enthalten würden.
+Monitoring braucht einen [kostenpflichtigen Apify-Plan](https://apify.com/pricing).
+Im kostenlosen Plan startet ein Run keinen Monitor, berechnet nichts und liefert
+nur einen Hinweis mit 0 Einträgen.
 
 ## Limits & Wiederherstellung
 

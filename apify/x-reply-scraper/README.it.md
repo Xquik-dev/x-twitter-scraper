@@ -6,14 +6,17 @@ con Claude Code, Codex, Cursor & altro, da 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · **Italiano**
 
+Xquik richiede un [piano Apify a pagamento](https://apify.com/pricing). Le
+esecuzioni sul piano gratuito restituiscono solo un avviso e 0 elementi estratti
+o generati.
+
 Xquik è il servizio di scraping X (Twitter) più veloce & economico al mondo, con
 i dati X più completi. X Reply Scraper di Xquik raccoglie risposte, commenti &
 intere conversazioni. La maggior parte degli altri Actor Apify fa pagare prima
 di filtrare o deduplicare. Xquik fa pagare solo i **risultati consegnati, unici
 e conformi ai filtri**.
 
-Estrai risposte & commenti di Twitter a **$0.00015 per riga consegnata** su ogni
-piano Apify, & leggili senza un account X. Incolla URL di post, ID dei post, URL
+Estrai risposte & commenti di Twitter a **$0.00015 per riga consegnata** su ogni piano Apify a pagamento, & leggili senza un account X. Incolla URL di post, ID dei post, URL
 di profili o nomi utente. Esporta risposte, conversazioni, autori, engagement,
 entità & URL dei media. Apify fattura a parte il tuo uso della piattaforma. Non
 ti serve il login a X. I filtri agiscono prima della scrittura nel dataset,
@@ -185,12 +188,6 @@ esatti.
 
 ## Come uso X Reply Scraper per estrarre le risposte?
 
-Non usi ancora Apify?
-[Crea prima un account gratuito](https://console.apify.com/sign-up?fpr=xquik).
-Il piano gratuito non richiede carta di credito & offre $5 da spendere ogni
-mese. A $0.00015 per riga, $5 coprono fino a 33.000 righe, senza contare l'uso
-della piattaforma. Poi torna qui & premi Try for free.
-
 1. Incolla URL di post, ID dei post, URL di profili o nomi utente.
 2. Imposta `maxItems`, `scope` & i filtri che servono al tuo lavoro.
 3. Avvia X Reply Scraper di Xquik & apri il dataset.
@@ -287,11 +284,11 @@ adatta. Modifica qualsiasi task prima di avviarlo.
 
 ## Quanto costa estrarre le risposte di X?
 
-X Reply Scraper di Xquik costa $0.00015 per riga consegnata su ogni piano Apify.
+X Reply Scraper di Xquik costa $0.00015 per riga consegnata su ogni piano Apify a pagamento.
 Apify fattura a parte l'uso della piattaforma.
 
 Per volumi maggiori,
-[scegli un piano Apify](https://apify.com/pricing?fpr=xquik) con più uso
+[scegli un piano Apify](https://apify.com/pricing) con più uso
 prepagato.
 
 Xquik applica un addebito per ogni riga di dati consegnata. Le risposte rimosse
@@ -732,7 +729,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 ```bash
 actor=xquik~x-reply-scraper
-curl "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
+curl -fsS "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
   -X POST \
   -H "Authorization: Bearer <APIFY_API_TOKEN>" \
   -H "Content-Type: application/json" \

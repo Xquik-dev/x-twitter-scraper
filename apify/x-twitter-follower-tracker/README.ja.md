@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquikの利用には[Apifyの有料プラン](https://apify.com/pricing)が必要です。無料プランでの実行では案内のみが返され、取得または生成されるアイテムは0件です。
+
 Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービスで、最も網羅的なXデータを提供します。XquikのX (Twitter) Follower Trackerは、選んだアカウントの新しいフォロワーと失ったフォロワー、そのアカウントが誰をフォローまたはフォロー解除したかを表示します。各アラートには相手のアカウントの全プロフィールが入ります。他のApify Actorの多くは、フィルタリングや重複排除の前に課金します。Xquikが課金するのは、配信した重複のない結果だけです。このActorでは、モニターが監視した時間だけに課金します。
 
 追跡するアカウントを貼り付けて、Startをクリックします。アラートは実行と実行の間に届きます。料金は**monitor-hourあたり$0.0045**です。イベントとアラートは無料で、Apifyのプラットフォーム利用料は別途かかります。
@@ -77,8 +79,6 @@ Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービス�
 - 実行のデータセットと1つの履歴データセットに入るすべてのイベント。
 
 ## Twitterのフォロワーを追跡する方法
-
-監視にはApifyの有料プランが必要です。[プランを選び](https://apify.com/pricing?fpr=xquik)、ここに戻ってTry for freeを押してください。
 
 1. Apify ConsoleでXquikのX (Twitter) Follower Trackerを開きます。
 2. ユーザー名を `twitterHandles` に貼り付けます。
@@ -166,7 +166,7 @@ API全体が1回の呼び出しです。各呼び出しはモニターを開始�
 
 1時間ごとのスケジュールなら、支払う監視時間に比べてApifyの利用料は小さく済みます。数分ごとの実行は利用料を増やすだけで、アラートには何の違いもありません。アラートはどのみち実行と実行の間に届きます。
 
-監視には[Apifyの有料プラン](https://apify.com/pricing?fpr=xquik)が必要です。無料プランでは、実行はモニターを開始せず、課金もしません。代わりに最初のアカウントの最新ツイート5件を表示します。
+監視には[Apifyの有料プラン](https://apify.com/pricing)が必要です。無料プランでは実行時にモニターは開始されず、課金も行われず、案内のみが返されます（取得アイテムは0件）。
 
 ## 制限&復旧
 

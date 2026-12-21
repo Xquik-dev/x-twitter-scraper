@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & altro, da 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · **Italiano**
 
+Xquik richiede un [piano Apify a pagamento](https://apify.com/pricing). Le
+esecuzioni sul piano gratuito restituiscono solo un avviso e 0 elementi estratti
+o generati.
+
 Xquik è il servizio di scraping X (Twitter) più veloce & economico al mondo, con
 i dati X più completi. X Tweet Scraper di Xquik raccoglie post, risposte,
 profili, liste & ricerche con oltre 50 filtri. I benchmark pubblici dimostrano
@@ -15,8 +19,7 @@ hanno 2x i campi dell'Actor mediano, come mostra il
 pagare prima di filtrare o deduplicare. Xquik fa pagare solo i risultati
 consegnati, unici e conformi ai filtri.
 
-Estrai i tweet di Twitter **da $0.00015 per risultato consegnato su ogni piano
-Apify**, un'alternativa all'API di Twitter. Apify fattura a parte l'uso della
+Estrai i tweet di Twitter **da $0.00015 per risultato consegnato su ogni piano Apify a pagamento**, un'alternativa all'API di Twitter. Apify fattura a parte l'uso della
 piattaforma. Non ti serve il login a X & non paghi costi di avvio o per query.
 Creato da Xquik.
 
@@ -244,12 +247,6 @@ indicatori di chi guarda per follow, blocco, silenziamento, segnalibro, Mi
 piace, repost, permesso di modifica & simili. Anche l'output raw li elimina.
 
 ## Come uso X Tweet Scraper per estrarre dati dai tweet?
-
-Non usi ancora Apify?
-[Crea prima un account gratuito](https://console.apify.com/sign-up?fpr=xquik).
-Il piano gratuito non richiede carta di credito & offre $5 da spendere ogni
-mese. A $0.00015 per riga, $5 coprono fino a 33.000 righe, senza contare l'uso
-della piattaforma. Poi torna qui & premi Try for free.
 
 Segui questi passaggi in Apify Console.
 
@@ -581,13 +578,13 @@ avviarlo.
 
 ## Quanto costa estrarre i tweet?
 
-X Tweet Scraper di Xquik costa $0.00015 per riga consegnata su ogni piano Apify.
+X Tweet Scraper di Xquik costa $0.00015 per riga consegnata su ogni piano Apify a pagamento.
 Apify fattura a parte il tuo uso della piattaforma. Xquik applica un addebito
 per ogni riga di dati consegnata. La diagnostica è gratuita nell'output
 `diagnostics`.
 
 Per volumi maggiori,
-[scegli un piano Apify](https://apify.com/pricing?fpr=xquik) con più uso
+[scegli un piano Apify](https://apify.com/pricing) con più uso
 prepagato.
 
 - Non ti serve un abbonamento Xquik.

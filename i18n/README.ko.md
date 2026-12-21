@@ -68,16 +68,17 @@ lh skill list --source market
 
 ### Codex
 
-마켓플레이스를 추가하고 플러그인을 설치해 확인한 뒤 로그인하세요.
+마켓플레이스를 추가하고 플러그인을 설치해 확인한 뒤 API 키로 MCP 서버를 등록하세요.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-codex mcp login xquik
+export XQUIK_API_KEY="xq_your_api_key_here"
+codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
-플러그인은 호스팅 MCP 서버를 `xquik`라는 이름으로 추가합니다. `codex mcp login xquik`는 브라우저를 한 번 열어 로그인합니다. Codex 앱에서는 대신 Authenticate를 선택하세요. API 키를 쓰려면 [Codex API 키 단계](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)를 따르세요.
+플러그인은 Skills를 추가하고 Codex를 `https://xquik.com/mcp`에 연결합니다. `--bearer-token-env-var XQUIK_API_KEY`를 사용하면 설정 파일에 키를 저장하지 않고 `XQUIK_API_KEY`로 인증할 수 있습니다. 자세한 내용은 [Codex API 키 단계](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)를 확인하세요.
 
 ### Gemini CLI
 
@@ -101,7 +102,7 @@ Xquik API 키만 사용합니다.
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
 
-curl --get 'https://xquik.com/api/v1/x/tweets/search' \
+curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
   --data-urlencode 'language=en' \
@@ -180,6 +181,7 @@ type SearchResponse = {
 종량제 크레딧은 반환된 트윗, 프로필, 팔로워당 $0.00015입니다.
 최초 종량제 충전 금액은 $10이며 미사용 크레딧은 이월됩니다.
 월간 요금제는 $20부터 시작하며 Business에서는 크레딧당 $0.00012까지 낮아집니다.
+Xquik과 마켓플레이스에는 무료 요금제가 없습니다.
 Xquik은 필터에 맞고 중복되지 않은 결과를 전달했을 때만 요금을 받습니다.
 서버 필터가 과금 전에 불필요한 트윗을 제거합니다.
 대량 작업 전에 예상 사용량을 확인할 수 있습니다.
@@ -314,7 +316,8 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 ### CLI
 
 ```bash
-go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.3'
+npm install --global x-twitter-scraper-cli
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \
@@ -339,9 +342,9 @@ x-twitter-scraper x:tweets search \
 }
 ```
 
-Apify 계정과 token으로 Apify Console 또는 API에서 Actor를 실행하세요.
+Apify 유료 요금제와 token으로 Apify Console 또는 API에서 Actor를 실행하세요. 무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
 
-모든 Apify 요금제에서 전달 행당 $0.00015입니다. 플랫폼 사용료는 별도입니다.
+모든 Apify 유료 요금제에서 전달 행당 $0.00015입니다. 플랫폼 사용료는 별도입니다.
 진단 행은 `resultType !== "diagnostic"`으로 제외하세요.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -365,13 +368,11 @@ Apify 계정과 token으로 Apify Console 또는 API에서 Actor를 실행하세
 | X Tweet Scraper | "Good one. thank you" | intense_broker, 2026-04-11. [출처](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Seems its the cheapest one and still better than all I used before" | furkkann1, 2026-04-11. [출처](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Amazing tools and pretty cheap" | citrine_owl, 2026-04-11. [출처](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
-| X Follower Scraper | "thanks. Surely I ll subscribe when free usage is ended" | personable_detail, 2026-04-23. [출처](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "thank you" | intense_broker, 2026-04-23. [출처](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "using for my job. recommended" | furkkann1, 2026-04-23. [출처](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "works well" | rural_washer, 2026-04-23. [출처](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Reply Scraper | "thank you. I got even more than I need :)" | Twittermartyr, 2026-07-31. [출처](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "I ve been using many of the scrapers, I got better results with this one." | darthraper, 2026-07-31. [출처](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
-| X Reply Scraper | "Recommended. Thank you for the free usage, working." | furkkann1, 2026-07-31. [출처](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "We are able to get much more replies comparing the other scrapers, thank you!" | Tovuk (Tovuk), 2026-07-31. [출처](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 
 Apify에서는 낮은 평점을 포함한 모든 후기를 볼 수 있습니다. [X Tweet Scraper](https://apify.com/xquik/x-tweet-scraper/reviews), [X Follower Scraper](https://apify.com/xquik/x-follower-scraper/reviews), [X Reply Scraper](https://apify.com/xquik/x-reply-scraper/reviews)의 전체 후기를 확인하세요.
@@ -409,7 +410,7 @@ AI 분석은 분석한 게시물마다 2크레딧입니다.
 작업을 만들기 전에 예상치를 확인하세요. 이 호출은 크레딧을 쓰지 않습니다.
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
+curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{
@@ -435,7 +436,7 @@ curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 범위를 제한한 검색어로 키워드 모니터를 만드세요.
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
+curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{

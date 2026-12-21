@@ -6,13 +6,17 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
+Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0 veri veya
+sonuç üretir.
+
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
 scraper hizmetidir. Xquik'in X Reply Scraper'ı yanıtları, yorumları &
 konuşmaların tamamını toplar. Diğer Apify Actor'larının çoğu, filtrelemeden veya
 tekilleştirmeden önce ücret alır. Xquik yalnızca **teslim edilen, benzersiz ve
 filtrene uyan sonuçlar** için ücret alır.
 
-Twitter yanıtlarını & yorumlarını her Apify planında **teslim edilen satır
+Twitter yanıtlarını & yorumlarını her ücretli Apify planında **teslim edilen satır
 başına $0.00015** fiyatla kazı & X hesabı olmadan oku. Gönderi URL'lerini,
 gönderi ID'lerini, profil URL'lerini veya kullanıcı adlarını yapıştır.
 Yanıtları, konuşmaları, yazarları, etkileşimi, entity verilerini & medya
@@ -186,12 +190,6 @@ türünü & şema sürümünü tutar. Alanların tam listesi için OpenAPI'ye ba
 
 ## Yanıtları kazımak için X Reply Scraper'ı nasıl kullanırım?
 
-Apify'da yeni misin? Önce
-[ücretsiz bir hesap oluştur](https://console.apify.com/sign-up?fpr=xquik).
-Ücretsiz plan kredi kartı istemez & her ay harcaman için $5 verir. Satır başına
-$0.00015 fiyatla $5, platform kullanımı hariç 33.000 satıra kadar yeter. Sonra
-buraya dön & Try for free düğmesine bas.
-
 1. Gönderi URL'lerini, gönderi ID'lerini, profil URL'lerini veya kullanıcı
    adlarını yapıştır.
 2. `maxItems`, `scope` & işinin gerektirdiği filtreleri ayarla.
@@ -288,11 +286,11 @@ veri kümesi görünümü var. Çalıştırmadan önce istediğin görevi düzen
 
 ## X yanıtlarını kazımak ne kadar tutar?
 
-Xquik'in X Reply Scraper'ı her Apify planında teslim edilen satır başına
+Xquik'in X Reply Scraper'ı her ücretli Apify planında teslim edilen satır başına
 $0.00015 tutar. Apify, platform kullanımını ayrıca faturalandırır.
 
 Daha fazla hacim için daha çok ön ödemeli kullanım içeren bir
-[Apify planı seç](https://apify.com/pricing?fpr=xquik).
+[Apify planı seç](https://apify.com/pricing).
 
 Xquik, teslim edilen her veri satırı için tek bir ücret alır. Filtrelerinin veya
 tekilleştirmenin çıkardığı yanıtlar ücretsizdir. `diagnostics` içindeki tanılama
@@ -724,7 +722,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 ```bash
 actor=xquik~x-reply-scraper
-curl "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
+curl -fsS "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
   -X POST \
   -H "Authorization: Bearer <APIFY_API_TOKEN>" \
   -H "Content-Type: application/json" \

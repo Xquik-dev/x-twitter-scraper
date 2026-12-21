@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X (Twitter) Brand Monitoring 追踪你的品牌提及，附带相关性、情感&客户体验答案。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付、不重复且符合过滤条件的结果收费。AI 费用已包含在每条帖子的价格中。你不需要 AI 账号、token 或密钥。
 
 监测 X（Twitter）上的品牌提及&追踪各次运行之间的情感变化。Xquik 的 **X (Twitter) Brand Monitoring with AI Analysis** 收集每条匹配的帖子。它用 AI 为每条帖子回答相关性、情感&客户体验问题。它会把这些答案与之前的数据集比较，让你看到哪些发生了变化。每行都保留原始帖子数据。导出、复核&后续分析都无需重新抓取。
@@ -108,8 +110,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ## 如何在 X 上监测品牌
 
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每条已分析帖子 $0.0003 计算，不算平台用量，$5 最多可支付 16,000 条已分析帖子。然后回到这里&点击 Try for free。
-
 1. 添加搜索词、个人资料用户名、帖子 URL 或帖子 ID。例如搜索 `(Sony OR "WH-1000XM5") headphones lang:en`。
 2. 设置 `maxItems` & 任务需要的提取过滤条件。例如日期范围、最少喜欢数&排除回复。
 3. 把品牌名称&别名放进 `analysis.targets` & 在 `analysis.context` 中描述这个品牌。
@@ -184,7 +184,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 Xquik 的 X (Twitter) Brand Monitoring 每条已分析帖子 $0.0003 起。它不收启动费。价格包含收集 & AI 费用。你不需要 AI 账号、token 或密钥。这个价格涵盖每条帖子最多 8 个问题 & 64,000 字节的上下文。每个问题定义最多可用 8,000 字节。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 提取过滤&去重在分析之前进行。你从不为被过滤掉的行或重复行付费。失败的分析、跳过的分析&诊断行不产生结果费用。Apify 会按你套餐的费率，另行收取计算、存储&传输的平台使用费。Pricing 标签页会显示这部分费用。
 

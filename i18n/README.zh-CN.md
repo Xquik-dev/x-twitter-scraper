@@ -63,16 +63,17 @@ lh skill list --source market
 
 ### Codex
 
-添加市场，安装并确认插件，然后登录。
+添加市场，安装并确认插件，然后使用 API 密钥添加 MCP 服务器。
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-codex mcp login xquik
+export XQUIK_API_KEY="xq_your_api_key_here"
+codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
-插件会以 `xquik` 名称添加托管的 MCP 服务器。`codex mcp login xquik` 会打开一次浏览器完成登录。在 Codex 应用中，请改为选择 Authenticate。要使用 API 密钥，请按照 [Codex API 密钥步骤](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)操作。
+插件会添加 Skills 并将 Codex 连接到 `https://xquik.com/mcp`。通过 `--bearer-token-env-var XQUIK_API_KEY`，Codex 可直接读取环境变量 `XQUIK_API_KEY` 完成认证，无需将密钥写入配置文件。详情请查看 [Codex API 密钥步骤](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)。
 
 ### Gemini CLI
 
@@ -96,7 +97,7 @@ gemini skills list
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
 
-curl --get 'https://xquik.com/api/v1/x/tweets/search' \
+curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
   --data-urlencode 'language=en' \
@@ -174,6 +175,7 @@ type SearchResponse = {
 按量付费信用点为每条推文、资料或关注者 $0.00015。
 首次按量充值为 $10，未使用的信用点长期保留。
 月付套餐起价 $20，Business 套餐低至每信用点 $0.00012。
+Xquik 与各应用市场均不提供免费套餐。
 Xquik 只对已交付、不重复且符合过滤条件的结果收费。
 服务端筛选在计费前去除无用推文。
 批量任务运行前，估算会显示预计用量。
@@ -308,7 +310,8 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 ### CLI
 
 ```bash
-go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.3'
+npm install --global x-twitter-scraper-cli
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \
@@ -333,9 +336,9 @@ x-twitter-scraper x:tweets search \
 }
 ```
 
-可在 Apify Console 或 Apify API 中运行 Actor。需要 Apify 账号和 token。
+可在 Apify Console 或 Apify API 中使用 Apify 付费套餐和 token 运行 Actor。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
 
-所有 Apify 方案均为每交付一行收费 $0.00015。平台使用费另计。请用
+所有 Apify 付费方案均为每交付一行收费 $0.00015。平台使用费另计。请用
 `resultType !== "diagnostic"` 排除诊断行。
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -358,13 +361,11 @@ x-twitter-scraper x:tweets search \
 | X Tweet Scraper | "Good one. thank you" | intense_broker, 2026-04-11. [来源](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Seems its the cheapest one and still better than all I used before" | furkkann1, 2026-04-11. [来源](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Amazing tools and pretty cheap" | citrine_owl, 2026-04-11. [来源](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
-| X Follower Scraper | "thanks. Surely I ll subscribe when free usage is ended" | personable_detail, 2026-04-23. [来源](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "thank you" | intense_broker, 2026-04-23. [来源](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "using for my job. recommended" | furkkann1, 2026-04-23. [来源](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "works well" | rural_washer, 2026-04-23. [来源](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Reply Scraper | "thank you. I got even more than I need :)" | Twittermartyr, 2026-07-31. [来源](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "I ve been using many of the scrapers, I got better results with this one." | darthraper, 2026-07-31. [来源](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
-| X Reply Scraper | "Recommended. Thank you for the free usage, working." | furkkann1, 2026-07-31. [来源](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "We are able to get much more replies comparing the other scrapers, thank you!" | Tovuk (Tovuk), 2026-07-31. [来源](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 
 Apify 展示全部评论，包括较低评分。查看 [X Tweet Scraper](https://apify.com/xquik/x-tweet-scraper/reviews)、[X Follower Scraper](https://apify.com/xquik/x-follower-scraper/reviews) 和 [X Reply Scraper](https://apify.com/xquik/x-reply-scraper/reviews) 的全部评论。
@@ -402,7 +403,7 @@ AI 分析按每条已分析帖子收取 2 个信用点。
 创建任务前先估算。此调用不消耗点数。
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
+curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{
@@ -428,7 +429,7 @@ curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 使用有限查询创建关键词监控。
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
+curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{

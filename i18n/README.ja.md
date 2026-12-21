@@ -63,16 +63,17 @@ lh skill list --source market
 
 ### Codex
 
-マーケットプレイスを追加し、プラグインをインストールして確認したら、サインインします。
+マーケットプレイスを追加し、プラグインをインストールして確認したら、API キーを使って MCP サーバーを登録します。
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-codex mcp login xquik
+export XQUIK_API_KEY="xq_your_api_key_here"
+codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
-プラグインはホスト型 MCP サーバーを `xquik` として追加します。`codex mcp login xquik` はブラウザーを一度開いてサインインします。Codex アプリでは代わりに Authenticate を選択します。API キーを使う場合は、[Codex の API キー手順](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)に従ってください。
+プラグインは Skills を追加し、Codex を `https://xquik.com/mcp` に接続します。`--bearer-token-env-var XQUIK_API_KEY` を指定すると、設定ファイルにキーを保存せずに `XQUIK_API_KEY` で認証できます。詳しくは [Codex の API キー手順](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)を確認してください。
 
 ### Gemini CLI
 
@@ -96,7 +97,7 @@ Xquik API キーだけを使います。
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
 
-curl --get 'https://xquik.com/api/v1/x/tweets/search' \
+curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
   --data-urlencode 'language=en' \
@@ -174,6 +175,7 @@ type SearchResponse = {
 従量課金クレジットは、ツイート・プロフィール・フォロワー 1 件あたり $0.00015 です。
 初回の従量課金チャージ額は $10 で、未使用クレジットは繰り越されます。
 月額プランは $20 から始まり、Business では 1 クレジットあたり $0.00012 まで下がります。
+Xquik とマーケットプレイスに無料プランはありません。
 Xquik が課金するのは、配信した結果のうち、重複がなくフィルター条件に合うものだけです。
 サーバー側のフィルターが、課金前に不要なツイートを除きます。
 大量取得の前に、見積もりで使用量を確認できます。
@@ -308,7 +310,8 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 ### CLI
 
 ```bash
-go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.3'
+npm install --global x-twitter-scraper-cli
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \
@@ -333,9 +336,9 @@ x-twitter-scraper x:tweets search \
 }
 ```
 
-Apify のアカウントと token を使い、Apify Console または API から Actor を実行します。
+Apify の有料プランと token を使い、Apify Console または API から Actor を実行します。無料プランでの実行では案内のみが返され、取得または生成されるアイテムは 0 件です。
 
-すべての Apify プランで、配信行ごとに $0.00015 です。
+すべての Apify 有料プランで、配信行ごとに $0.00015 です。
 プラットフォーム利用料は別です。診断行は `resultType !== "diagnostic"` で除外します。
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -359,13 +362,11 @@ Apify のアカウントと token を使い、Apify Console または API から
 | X Tweet Scraper | "Good one. thank you" | intense_broker, 2026-04-11. [出典](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Seems its the cheapest one and still better than all I used before" | furkkann1, 2026-04-11. [出典](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Amazing tools and pretty cheap" | citrine_owl, 2026-04-11. [出典](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
-| X Follower Scraper | "thanks. Surely I ll subscribe when free usage is ended" | personable_detail, 2026-04-23. [出典](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "thank you" | intense_broker, 2026-04-23. [出典](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "using for my job. recommended" | furkkann1, 2026-04-23. [出典](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "works well" | rural_washer, 2026-04-23. [出典](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Reply Scraper | "thank you. I got even more than I need :)" | Twittermartyr, 2026-07-31. [出典](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "I ve been using many of the scrapers, I got better results with this one." | darthraper, 2026-07-31. [出典](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
-| X Reply Scraper | "Recommended. Thank you for the free usage, working." | furkkann1, 2026-07-31. [出典](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "We are able to get much more replies comparing the other scrapers, thank you!" | Tovuk (Tovuk), 2026-07-31. [出典](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 
 Apify では低い評価を含むすべてのレビューを読めます。[X Tweet Scraper](https://apify.com/xquik/x-tweet-scraper/reviews)、[X Follower Scraper](https://apify.com/xquik/x-follower-scraper/reviews)、[X Reply Scraper](https://apify.com/xquik/x-reply-scraper/reviews) のレビュー一覧をご覧ください。
@@ -403,7 +404,7 @@ AI 分析は分析した投稿ごとに 2 クレジットです。
 作成前にジョブを見積もります。この呼び出しはクレジットを使いません。
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
+curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{
@@ -429,7 +430,7 @@ curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 範囲を絞ったクエリでキーワードモニターを作成します。
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
+curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{

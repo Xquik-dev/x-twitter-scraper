@@ -6,6 +6,10 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
+Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0 veri veya
+sonuç üretir.
+
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
 scraper hizmetidir. Xquik'in X Space Scraper'ı Sohbet Odalarını anahtar kelime,
 sunucu veya hashtag ile bulur & Sohbet Odalarını ve yayınları URL ya da ID ile
@@ -99,12 +103,6 @@ başına $0.00015** ödersin & Apify platform kullanımını ayrıca faturaland�
   sunucuyla birlikte.
 
 ## X Sohbet Odaları nasıl bulunur
-
-Apify'da yeni misin? Önce
-[ücretsiz bir hesap oluştur](https://console.apify.com/sign-up?fpr=xquik).
-Ücretsiz plan kredi kartı istemez & her ay harcaman için $5 verir. Sohbet Odası
-veya yayın başına $0.00015 fiyatla $5, platform kullanımı hariç bunlardan 33.000
-tanesine kadar yeter. Sonra buraya dön & Try for free düğmesine bas.
 
 1. Apify Console'da Xquik'in X Space Scraper'ını aç.
 2. Kelimeleri, hashtag'leri veya X arama operatörlerini `searchTerms` alanına
@@ -292,11 +290,11 @@ değiştirmezler.
 
 ## X Sohbet Odalarını kazımak ne kadar tutar?
 
-Her Apify planında teslim edilen Sohbet Odası veya yayın başına $0.00015
+Her ücretli Apify planında teslim edilen Sohbet Odası veya yayın başına $0.00015
 ödersin. Apify, platform kullanımını ayrıca faturalandırır.
 
 Daha fazla hacim için daha çok ön ödemeli kullanım içeren bir
-[Apify planı seç](https://apify.com/pricing?fpr=xquik).
+[Apify planı seç](https://apify.com/pricing).
 
 - Teslim edilen her veri satırı için tek bir ücret. Tanılamalar `diagnostics`
   içinde ücretsizdir.

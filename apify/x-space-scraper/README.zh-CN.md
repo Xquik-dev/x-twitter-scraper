@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X Space Scraper 按关键词、主持人或话题标签查找空间&按 URL 或 ID 读取空间&直播。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付且不重复的结果收费。
 
 查找任意话题的 Twitter 空间，无论是正在直播、已预定还是已结束。你不需要 X API 密钥或登录。费用为**每个已交付空间或直播 $0.00015** & Apify 另行收取平台使用费。
@@ -76,8 +78,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 - 按 URL 或 ID 读取的直播，包含标题、状态、时间、观看数&主持人。
 
 ## 如何查找 X 空间
-
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每个空间或直播 $0.00015 计算，不算平台用量，$5 最多可支付 33,000 个空间或直播。然后回到这里&点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X Space Scraper。
 2. 在 `searchTerms` 中输入词语、话题标签或 X 搜索运算符。
@@ -241,9 +241,9 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ## 抓取 X 空间要花多少钱？
 
-所有 Apify 套餐的价格都是每个已交付空间或直播 $0.00015。Apify 另行收取你的平台使用费。
+所有 Apify 付费套餐的价格都是每个已交付空间或直播 $0.00015。Apify 另行收取你的平台使用费。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 - 每个已交付的数据行收费 1 次。`diagnostics` 中的诊断信息免费。
 - 没有启动费、搜索费或翻页费。

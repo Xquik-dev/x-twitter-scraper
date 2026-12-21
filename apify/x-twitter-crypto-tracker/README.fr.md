@@ -6,6 +6,10 @@ avec Claude Code, Codex, Cursor & d'autres outils, à partir de 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · **Français** · [Italiano](README.it.md)
 
+Xquik nécessite un [plan Apify payant](https://apify.com/pricing). Les
+exécutions sur le plan gratuit renvoient uniquement un avis et 0 élément
+collecté ou généré.
+
 Xquik est le service de scraping X (Twitter) le plus rapide et le moins cher au
 monde. Ses données X sont les plus complètes. X (Twitter) Crypto Tracker de
 Xquik capte chaque nouveau tweet des comptes crypto et des KOL que vous
@@ -129,10 +133,6 @@ alertes sont gratuits, et Apify facture l'usage de la plateforme à part.
 - Chaque événement dans le dataset du run et dans 1 dataset d'historique.
 
 ## Comment suivre des comptes Twitter crypto
-
-La surveillance nécessite un plan Apify payant.
-[Choisissez un plan](https://apify.com/pricing?fpr=xquik), puis revenez ici et
-cliquez sur Try for free.
 
 1. Ouvrez X (Twitter) Crypto Tracker de Xquik dans Apify Console.
 2. Collez des comptes crypto et des KOL dans `twitterHandles`, et des cashtags,
@@ -261,10 +261,9 @@ Une planification horaire garde l'usage Apify faible par rapport aux heures
 qu'elle paie. Des runs toutes les quelques minutes ajoutent de l'usage et ne
 changent rien aux alertes, qui arrivent de toute façon entre les runs.
 
-La surveillance nécessite un
-[plan Apify payant](https://apify.com/pricing?fpr=xquik). Sur le plan gratuit,
-un run ne démarre aucun moniteur et ne facture rien. Il affiche à la place les 5
-derniers tweets de votre premier compte.
+La surveillance nécessite un [plan Apify payant](https://apify.com/pricing). Sur
+le plan gratuit, un run ne démarre aucun moniteur, ne facture rien et renvoie
+uniquement un avis avec 0 élément.
 
 ## Limites & reprise
 

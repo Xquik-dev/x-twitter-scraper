@@ -6,6 +6,10 @@ mit Claude Code, Codex, Cursor & mehr, ab Minute 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 **Deutsch** · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik erfordert einen [kostenpflichtigen Apify-Plan](https://apify.com/pricing).
+Läufe im kostenlosen Plan liefern nur einen Hinweis und 0 gescrapte oder
+generierte Einträge.
+
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
 liefert die vollständigsten X-Daten. X (Twitter) Stock & Crypto AI Trading
 Signals von Xquik macht aus Posts Haltungen. Jede Haltung ist bullisch, bärisch,
@@ -145,13 +149,6 @@ für etwas anderes nutzen.
 
 ## So analysierst du Marktsentiment auf X
 
-Neu bei Apify?
-[Erstelle zuerst einen kostenlosen Account](https://console.apify.com/sign-up?fpr=xquik).
-Der kostenlose Plan braucht keine Kreditkarte & gibt dir jeden Monat $5 zum
-Ausgeben. Bei $0.0003 pro analysiertem Post reichen $5 für bis zu 16.000
-analysierte Posts, vor Abzug der Plattformnutzung. Komm dann hierher zurück &
-klicke auf Try for free.
-
 1. Füge Suchbegriffe wie `$NVDA lang:en -filter:retweets`, Cashtag-Suchen,
    Nutzernamen von Profilen oder Post-IDs hinzu.
 2. Setze `maxItems` & Extraktionsfilter wie Datumsgrenzen oder eine Mindestzahl
@@ -218,7 +215,7 @@ Schlüssel. Der Preis deckt bis zu 8 Fragen & 64.000 Byte Kontext pro Post ab.
 Jede Frage-Definition darf bis zu 8.000 Byte nutzen.
 
 Brauchst du mehr Volumen, dann
-[wähle einen Apify-Plan](https://apify.com/pricing?fpr=xquik) mit mehr
+[wähle einen Apify-Plan](https://apify.com/pricing) mit mehr
 vorausbezahlter Nutzung.
 
 Extraktionsfilter & Deduplizierung laufen vor der Analyse. Herausgefilterte oder

@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X (Twitter) Stock & Crypto AI Trading Signals 把帖子转化为立场。每个立场按股票代码&币种分为看涨、看跌、中性或混合。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付、不重复且符合过滤条件的结果收费。AI 费用已包含在每条帖子的价格中。你不需要 AI 账号、token 或密钥。
 
 读懂 X（Twitter）上股票、加密货币&交易帖子背后的立场。Xquik 的 **X (Twitter) Stock & Crypto AI Trading Signals** 收集与你的资产有关的帖子。它用 AI 为每条帖子加上立场、内容类型、信心程度&资产相关性。把明确的判断与留有余地的说法区分开，&把分析与推广区分开。找出借用你的资产名称指代其他事物的帖子。
@@ -108,8 +110,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ## 如何分析 X 上的市场情绪
 
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每条已分析帖子 $0.0003 计算，不算平台用量，$5 最多可支付 16,000 条已分析帖子。然后回到这里&点击 Try for free。
-
 1. 添加搜索词，例如 `$NVDA lang:en -filter:retweets`，或添加 cashtag 查询、个人资料用户名或帖子 ID。
 2. 设置 `maxItems` & 提取过滤条件，例如日期范围或最少喜欢数。
 3. 把资产名称、股票代码&别名放进 `analysis.targets` & 在 `analysis.context` 中描述这项资产。
@@ -161,7 +161,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 Xquik 的 X (Twitter) Stock & Crypto AI Trading Signals 每条已分析帖子 $0.0003 起。它不收启动费。价格包含收集 & AI 费用。你不需要 AI 账号、token 或密钥。这个价格涵盖每条帖子最多 8 个问题 & 64,000 字节的上下文。每个问题定义最多可用 8,000 字节。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 提取过滤&去重在分析之前进行。你从不为被过滤掉的行或重复行付费。失败的分析、跳过的分析&诊断行不产生结果费用。Apify 会按你套餐的费率，另行收取计算、存储&传输的平台使用费。Pricing 标签页会显示这部分费用。
 
