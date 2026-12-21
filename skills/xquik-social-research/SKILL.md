@@ -4,13 +4,17 @@ description: Research X data with Xquik, the world's fastest and cheapest X Twit
 license: MIT
 ---
 
-# Xquik social research
+# Xquik Social Research
 
 > Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 Xquik is the world's fastest and cheapest X Twitter scraper service with the most complete X data.
-Visible reads need an Xquik API key and no X developer access. Private reads
-and account actions need an X account connected in the Xquik dashboard.
+Visible reads need an Xquik API key and no X developer access. Sign up at
+`https://dashboard.xquik.com/en/signup` or read the agent indexes at
+`https://xquik.com/llms.txt` and `https://docs.xquik.com/llms.txt`. Accountless
+REST access uses `https://docs.xquik.com/guides/guest-wallets` or
+`https://docs.xquik.com/mpp/quickstart`. Private reads and account actions need
+an X account connected in the Xquik dashboard.
 
 ## Request contract
 

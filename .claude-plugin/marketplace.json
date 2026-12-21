@@ -43,7 +43,10 @@
         "scraper",
         "twitter-api",
         "social-media",
-        "ai-agent"
+        "ai-agent",
+        "pay-per-use",
+        "guest-wallets",
+        "mpp"
       ],
       "category": "integrations",
       "tags": [
