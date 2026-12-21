@@ -6,6 +6,10 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
+Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0 veri veya
+sonuç üretir.
+
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
 scraper hizmetidir. Xquik'in X (Twitter) Crypto Tracker Actor'ı, seçtiğin kripto
 hesaplarının ve KOL'lerin her yeni tweet'ini yakalar. Her birini genellikle X
@@ -125,10 +129,6 @@ ulaşır. Ödediğin ücret **monitor-hour başına $0.0045**. Olaylar ve bildir
 - Her olay, çalıştırmanın veri kümesinde ve 1 geçmiş veri kümesinde.
 
 ## Kripto Twitter hesapları nasıl izlenir
-
-İzleme için ücretli bir Apify planı gerekir.
-[Bir plan seç](https://apify.com/pricing?fpr=xquik), sonra buraya dön ve Try for
-free düğmesine bas.
 
 1. Apify Console'da Xquik'in X (Twitter) Crypto Tracker Actor'ını aç.
 2. Kripto hesaplarını ve KOL'leri `twitterHandles` alanına, cashtag'leri, coin
@@ -250,9 +250,9 @@ Saatlik bir zamanlama, Apify kullanımını ödediği saatlere göre küçük tu
 Birkaç dakikada bir yapılan çalıştırmalar kullanımı artırır ve bildirimlerde
 hiçbir şeyi değiştirmez. Bildirimler zaten çalıştırmalar arasında gelir.
 
-İzleme için [ücretli bir Apify planı](https://apify.com/pricing?fpr=xquik)
-gerekir. Ücretsiz planda bir çalıştırma izleme başlatmaz ve ücret almaz. Bunun
-yerine ilk hesabının en son 5 tweet'ini gösterir.
+İzleme için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
+Ücretsiz planda çalıştırma izleme başlatmaz, ücret almaz ve yalnızca 0 sonuç
+içeren bir bildirim döndürür.
 
 ## Sınırlar & kurtarma
 

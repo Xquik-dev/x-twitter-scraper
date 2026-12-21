@@ -6,6 +6,10 @@ mit Claude Code, Codex, Cursor & mehr, ab Minute 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 **Deutsch** · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik erfordert einen [kostenpflichtigen Apify-Plan](https://apify.com/pricing).
+Läufe im kostenlosen Plan liefern nur einen Hinweis und 0 gescrapte oder
+generierte Einträge.
+
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
 liefert die vollständigsten X-Daten. X Community Scraper von Xquik sammelt
 Community-Infos, Posts, Medien, Suchergebnisse, Mitglieder & Moderatoren, &
@@ -166,13 +170,6 @@ veröffentlicht.
 
 ## Wie scrape ich Community-Daten mit X Community Scraper?
 
-Neu bei Apify?
-[Erstelle zuerst einen kostenlosen Account](https://console.apify.com/sign-up?fpr=xquik).
-Der kostenlose Plan braucht keine Kreditkarte & gibt dir jeden Monat $5 zum
-Ausgeben. Bei $0.00015 pro Datensatz reichen $5 für bis zu 33.000 Datensätze,
-vor Abzug der Plattformnutzung. Komm dann hierher zurück & klicke auf Try for
-free.
-
 Folge diesen Schritten in der Apify Console.
 
 1. Öffne ein [Task-Beispiel](#task-beispiele) oder den Tab Input.
@@ -297,13 +294,12 @@ passende Dataset-Ansicht. Passe einen Task an, bevor du ihn startest.
 
 ## Was kostet es, X-Communities zu scrapen?
 
-X Community Scraper von Xquik kostet $0.00015 pro geliefertem Datensatz auf
-jedem Apify-Plan. Apify berechnet deine Plattformnutzung separat. Xquik
+X Community Scraper von Xquik kostet $0.00015 pro geliefertem Datensatz auf jedem kostenpflichtigen Apify-Plan. Apify berechnet deine Plattformnutzung separat. Xquik
 berechnet 1 Gebühr pro geliefertem Datensatz. Diagnosen in der Ausgabe
 `diagnostics` sind kostenlos.
 
 Brauchst du mehr Volumen, dann
-[wähle einen Apify-Plan](https://apify.com/pricing?fpr=xquik) mit mehr
+[wähle einen Apify-Plan](https://apify.com/pricing) mit mehr
 vorausbezahlter Nutzung.
 
 - Du brauchst kein Xquik-Abonnement.

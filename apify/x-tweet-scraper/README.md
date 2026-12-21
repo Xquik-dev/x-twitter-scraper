@@ -1,7 +1,3 @@
-[![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
-[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
-with Claude Code, Codex, Cursor & more, from 6:07.
-
 **English** ·
 [Español](https://github.com/Xquik-dev/x-twitter-scraper/blob/master/apify/x-tweet-scraper/README.es.md)
 ·
@@ -19,27 +15,35 @@ with Claude Code, Codex, Cursor & more, from 6:07.
 ·
 [Italiano](https://github.com/Xquik-dev/x-twitter-scraper/blob/master/apify/x-tweet-scraper/README.it.md)
 
+Xquik requires a [paid Apify plan](https://apify.com/pricing). Free-plan runs
+return only a notice and 0 scraped or generated items.
+
+[![Framer connects Xquik MCP to coding agents](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
+with Claude Code, Codex, Cursor & more, from 6:07.
+
 Xquik is the world's fastest & cheapest X (Twitter) scraper service with the
-most complete X data. Xquik's X Tweet Scraper collects tweets, replies,
-profiles, lists & searches with 50+ filters. In public benchmarks, it searches
-13.6x faster than 4 other tweet Actors. It also costs the least per useful
-tweet. Its rows carry 1.3x the median Actor's fields, as the
+most complete X data. Xquik's X (Twitter) Tweet Scraper collects tweets,
+replies, profiles, lists & searches with 50+ filters. In public benchmarks, it
+searches 13.6x faster than 4 other tweet Actors. It also costs the least per
+useful tweet. Its rows carry 1.3x the median Actor's fields, as the
 [benchmark below](#benchmark) shows. Most other Apify Actors charge before
 filtering or deduplicating. Xquik charges only for delivered, unique,
 filter-matching results.
 
-Scrape Twitter tweets **from $0.00015 per delivered result on every Apify
-plan**, a Twitter API alternative. Apify bills platform usage separately. You
-need no X login, & you pay no start or query fee. Built by Xquik.
+Run this Twitter scraper & Twitter search scraper for Twitter scraping. Pay
+**from $0.00015 per delivered result**. Use this X (Twitter) API alternative for
+Twitter advanced search & tweet search. Apify bills platform usage separately.
+You need no X account, & you pay no start or query fee. Built by Xquik.
 
 > Xquik is an independent third-party service. Not affiliated with X Corp.
 > "Twitter" and "X" are trademarks of X Corp.
 
-## What does X Tweet Scraper do?
+## What does X (Twitter) Tweet Scraper do?
 
-Xquik's X Tweet Scraper returns tweets, engagement metrics, public author
-profiles & media. It accepts URLs, handles, List IDs, Tweet IDs & search queries
-with 50+ filters.
+Xquik's X (Twitter) Tweet Scraper returns tweets, engagement metrics, public
+author profiles & media. It accepts URLs, handles, List IDs, Tweet IDs & search
+queries with 50+ filters.
 
 ### Use cases
 
@@ -49,9 +53,9 @@ with 50+ filters.
 - Monitor competitor posts & industry terms.
 - Find prospects in public conversations.
 - Collect public datasets for research.
-- Find posts with high public engagement.
+- Find tweets with high public engagement.
 
-## Why use X Tweet Scraper?
+## Why use X (Twitter) Tweet Scraper?
 
 - **13.6x faster search.** Keyword search ran 13.6x faster than the fastest of 4
   other tweet Actors. Filtered search ran 4.3x faster, & a user timeline about
@@ -116,6 +120,7 @@ with 50+ filters.
 - One slow page doesn't hold up your run.
 - Searches stay fast on busy topics.
 - Each next page arrives fast.
+- Actors read many handles, posts & queries at once.
 - Reads finish the moment their rows arrive.
 - Stalled Actor calls recover on their own.
 
@@ -126,6 +131,7 @@ with 50+ filters.
 - Actors charge only for delivered, unique, matching rows.
 - A restarted run never charges twice.
 - Runs stay within your spend cap & still write their diagnostics.
+- Tweet, reply & follower run reports estimate what the run cost.
 - Small runs end with a tip that cuts cost.
 
 ### Reliability
@@ -147,12 +153,13 @@ with 50+ filters.
 
 - Actors accept input written for other Actors.
 - Output is ready for spreadsheets, with flat columns & engagement totals.
+- Scraper datasets describe every field.
 - Every run says why it ended & whether to retry.
 
 ### Rich data
 
-- Post rows carry note text, edits, Community Notes, reach labels & reply
-  controls.
+- Posts carry note text, edits, Community Notes, reach labels, reply controls &
+  live events.
 - Rows carry source apps, media counts & professional account data.
 - Media comes with variants, alt text, sizes & availability reasons.
 - You see when each account reposted a post.
@@ -163,7 +170,7 @@ with 50+ filters.
 - Every field X shows is served, left out on purpose or proven absent.
 - Xquik tests every read live against X.
 
-## What data can X Tweet Scraper extract?
+## What data can X (Twitter) Tweet Scraper extract?
 
 | Field                  | Description                                            |
 | ---------------------- | ------------------------------------------------------ |
@@ -196,6 +203,7 @@ with 50+ filters.
 | `contentDisclosure`    | Disclosure metadata when available                     |
 | `conversationControl`  | Reply policy and public conversation owner             |
 | `reactionContext`      | Public post and user referenced by a reaction          |
+| `liveEventContext`     | Live event the post belongs to, such as an election    |
 | `subscriberBadge`      | The creator the reply's author subscribes to           |
 | `limitedActions`       | Public interaction restrictions and prompts            |
 | `isLimitedReply`       | Whether replies are limited                            |
@@ -242,13 +250,7 @@ Rows never include viewer-only state. The Actor removes follow, block, mute,
 bookmark, like, repost, edit-permission & similar viewer flags. Raw output drops
 them too.
 
-## How do I use X Tweet Scraper to scrape tweet data?
-
-New to Apify?
-[Create a free account](https://console.apify.com/sign-up?fpr=xquik) first. The
-free plan needs no credit card & gives $5 to spend each month. At $0.00015 per
-row, $5 pays for up to 33,000 rows before platform usage. Then come back here &
-press Try for free.
+## How do I use X (Twitter) Tweet Scraper to scrape tweet data?
 
 Follow these steps in Apify Console.
 
@@ -294,6 +296,10 @@ before output & billing. You can add usernames with or without `@`. Handles &
 profile URLs keep reposts, even with dates or filters. Set
 `tweetTypes.excludeRetweets` to drop them.
 
+Each row's `input` holds the link or username you entered for it. Each input
+with no posts gets 1 free entry in the Input status output,
+[described below](#input-status).
+
 ### Search tweets
 
 Put 1 or more queries in the Search terms field.
@@ -316,9 +322,9 @@ Actor checks every returned tweet against `since:`, `until:` & Unix-time
 windows. Filtered searches keep reading until they find matches or X has no more
 results.
 
-A `from:` search term returns what X search returns, so it leaves out reposts.
-Add `include:nativeretweets` to keep them, or `filter:nativeretweets` for
-reposts only.
+A `from:` search term returns what Twitter search returns, so it leaves out
+reposts. Add `include:nativeretweets` to keep them, or `filter:nativeretweets`
+for reposts only.
 
 ### Look up tweets by ID
 
@@ -464,7 +470,7 @@ gives no row & no charge.
 
 `topMetric` is `likes`, `replies`, `quotes`, `bookmarks`, `shares` or `views`.
 It defaults to `likes`. `topWindow` is `day`, `week` or `month`, & defaults to
-`day`. X lists up to 100 tweets for each choice. Leave `topCountry` empty for
+`day`. X returns up to 100 tweets for each choice. Leave `topCountry` empty for
 all of X. Set `lang` to keep 1 language. With both set, you get that country's
 tweets in that language. Each row has `engagementMode: "topTweets"` & costs 1
 result, like any tweet.
@@ -504,11 +510,14 @@ names also stay unchanged to prevent data loss.
 
 Legacy diagnostics use `resultType`, `actorVersion` & `replyCoverage`. Rich &
 raw output apply `fieldStyle` at every nesting level. For example, snake case
-uses `result_type`, `actor_version` & `reply_coverage`. The Overview dataset
-view works with either style. Choose the Console view matching the run's
-`fieldStyle`. `camelCase fields` expects `camelCase`. `snake_case fields`
-expects `snake_case`. Views select columns only. They never rename stored or
-exported data.
+uses `result_type`, `actor_version` & `reply_coverage`. The **Overview** dataset
+view shows each tweet's text, link, author, ID, input and language, which every
+field style fills. **Details** adds the photo, date, counts and first media for
+Legacy and camelCase runs, and **snake_case** adds them for snake_case runs. A
+run of the other style leaves those columns empty, since Apify views can't
+rename keys. **Translations** and **Embeds** show the rows of the translation
+and embed modes. The Diagnostics output holds every diagnostic. Views select
+columns only. They never rename stored or exported data.
 
 ### Combine advanced filters
 
@@ -527,10 +536,11 @@ Combine user, date, location, media & engagement filters.
 }
 ```
 
-Set `queryType: "Latest + Top"` to run both X search modes in 1 run. The Actor
-removes duplicates before billing & fills your limit from either mode. `Top`
-sorts by relevance & does not return every match. Set `includeSearchTerms: true`
-to attach each matching query as a `searchTerm` field.
+Set `queryType: "Latest + Top"` to run both Twitter search modes in 1 run. The
+Actor removes duplicates before billing & fills your limit from either mode.
+`Top` sorts by relevance & does not return every match. Set
+`includeSearchTerms: true` to attach each matching query as a `searchTerm`
+field.
 
 When you set `lang`, the Actor verifies each returned tweet's language. It skips
 mismatches & keeps reading for matching tweets.
@@ -541,7 +551,7 @@ Choose from 50 public tasks. Each has a bounded input & a matching dataset view.
 Every task opens with a real search or target. Edit it before you run it.
 
 - [Fetch fresh X posts for AI agents](https://apify.com/xquik/x-tweet-scraper/examples/search-x-posts-for-ai-agents)
-- [Build an X dataset for RAG](https://apify.com/xquik/x-tweet-scraper/examples/build-x-rag-dataset)
+- [Build a Twitter dataset for RAG](https://apify.com/xquik/x-tweet-scraper/examples/build-x-rag-dataset)
 - [Extract an X article for RAG](https://apify.com/xquik/x-tweet-scraper/examples/extract-x-article-for-rag)
 - [Monitor AI search visibility on X](https://apify.com/xquik/x-tweet-scraper/examples/monitor-ai-search-visibility-on-x)
 - [Search Twitter by date](https://apify.com/xquik/x-tweet-scraper/examples/search-twitter-by-date)
@@ -555,12 +565,12 @@ Every task opens with a real search or target. Edit it before you run it.
 
 ## How much does it cost to scrape tweets?
 
-Xquik's X Tweet Scraper costs $0.00015 per delivered row on every Apify plan.
-Apify bills your platform usage separately. Xquik applies one charge per
-delivered data row. Diagnostics are free in the `diagnostics` output.
+Xquik's X (Twitter) Tweet Scraper costs $0.00015 per delivered row. Apify bills
+your platform usage separately. Xquik applies one charge per delivered data row.
+Diagnostics are free in the `diagnostics` output.
 
-For more volume, [pick an Apify plan](https://apify.com/pricing?fpr=xquik) with
-more prepaid usage.
+For more volume, [pick an Apify plan](https://apify.com/pricing) with more
+prepaid usage.
 
 - You need no Xquik subscription.
 - You pay no separate start or query fee. URLs & single Tweet lookups add no fee
@@ -585,8 +595,8 @@ To cap what a run can spend, see [Run options](#run-options).
 
 ## Benchmark
 
-Xquik's X Tweet Scraper ran 3 benchmarks against 4 other tweet Actors. It was
-the fastest in all 3. It also cost the least per useful tweet in all 3.
+Xquik's X (Twitter) Tweet Scraper ran 3 benchmarks against 4 other tweet Actors.
+It was the fastest in all 3. It also cost the least per useful tweet in all 3.
 
 ### Keyword search
 
@@ -597,28 +607,28 @@ unique English original post with 10+ likes. It falls in the date range.
 
 - `xquik/x-tweet-scraper` delivered 1,000 useful tweets at $0.000155 per useful
   tweet, 150.5 per second & 67 fields per row.
-  `km8s0cIJjtggX86Um`
+  [View run](https://console.apify.com/view/runs/km8s0cIJjtggX86Um)
 - `xquik/x-tweet-scraper` delivered 1,000 useful tweets at $0.000155 per useful
   tweet, 171.1 per second & 67 fields per row.
-  `blvgyrkWnFcPVMBRe`
+  [View run](https://console.apify.com/view/runs/blvgyrkWnFcPVMBRe)
 - `xquik/x-tweet-scraper` delivered 1,000 useful tweets at $0.000155 per useful
   tweet, 172.4 per second & 67 fields per row.
-  `LZJylnFyBIP2E9tPc`
+  [View run](https://console.apify.com/view/runs/LZJylnFyBIP2E9tPc)
 - `xquik/x-tweet-scraper` delivered 1,000 useful tweets at $0.000155 per useful
   tweet, 169.3 per second & 67 fields per row.
-  `X0uaFNfgQZlr6FTTU`
+  [View run](https://console.apify.com/view/runs/X0uaFNfgQZlr6FTTU)
 - `scrapesmith/twitter-x-scraper-tweets-profiles-replies` delivered 871 useful
   tweets at $0.000173 per useful tweet, 10.7 per second & 35 fields per row.
-  `BBDAikcjXaGHb6hTC`
+  [View run](https://console.apify.com/view/runs/BBDAikcjXaGHb6hTC)
 - `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest` delivered
   436 useful tweets at $0.000222 per useful tweet, 8.1 per second & 46 fields
-  per row. `rINRh514vU77bjCRV`
+  per row. [View run](https://console.apify.com/view/runs/rINRh514vU77bjCRV)
 - `apidojo/twitter-scraper-lite` delivered 326 useful tweets at $0.000434 per
   useful tweet, 9.3 per second & 54 fields per row.
-  `giM6ORTDaqcuTiWXd`
+  [View run](https://console.apify.com/view/runs/giM6ORTDaqcuTiWXd)
 - `apidojo/tweet-scraper` delivered 642 useful tweets at $0.000623 per useful
   tweet, 12.5 per second & 55 fields per row.
-  `mPhpJSQHvEcC8HdoK`
+  [View run](https://console.apify.com/view/runs/mPhpJSQHvEcC8HdoK)
 
 ### Filtered search
 
@@ -630,28 +640,28 @@ tweet.
 
 - `xquik/x-tweet-scraper` delivered 200 useful tweets at $0.000156 per useful
   tweet, 32.2 per second & 69 fields per row.
-  `YZ2xe6LhChMhTUau4`
+  [View run](https://console.apify.com/view/runs/YZ2xe6LhChMhTUau4)
 - `xquik/x-tweet-scraper` delivered 200 useful tweets at $0.000156 per useful
   tweet, 29.8 per second & 69 fields per row.
-  `sBufY1TuZlKX7iZwo`
+  [View run](https://console.apify.com/view/runs/sBufY1TuZlKX7iZwo)
 - `xquik/x-tweet-scraper` delivered 200 useful tweets at $0.000156 per useful
   tweet, 34.3 per second & 69 fields per row.
-  `xbcx6NaungO9hiuEw`
+  [View run](https://console.apify.com/view/runs/xbcx6NaungO9hiuEw)
 - `xquik/x-tweet-scraper` delivered 200 useful tweets at $0.000156 per useful
   tweet, 29.7 per second & 69 fields per row.
-  `QIc03AZAo6Ru34MiB`
+  [View run](https://console.apify.com/view/runs/QIc03AZAo6Ru34MiB)
 - `scrapesmith/twitter-x-scraper-tweets-profiles-replies` delivered 238 useful
   tweets at $0.000191 per useful tweet, 7.2 per second & 35 fields per row.
-  `0zgJlgm6gzp5xmfcr`
+  [View run](https://console.apify.com/view/runs/0zgJlgm6gzp5xmfcr)
 - `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest` delivered
   282 useful tweets at $0.000234 per useful tweet, 6.7 per second & 47 fields
-  per row. `JHsz1lGXBrYDxDGhj`
+  per row. [View run](https://console.apify.com/view/runs/JHsz1lGXBrYDxDGhj)
 - `apidojo/twitter-scraper-lite` delivered 295 useful tweets at $0.000391 per
   useful tweet, 2.7 per second & 56 fields per row.
-  `Rpq8QDcXtZbbRtSWp`
+  [View run](https://console.apify.com/view/runs/Rpq8QDcXtZbbRtSWp)
 - `apidojo/tweet-scraper` delivered 295 useful tweets at $0.000407 per useful
   tweet, 6.2 per second & 55 fields per row.
-  `72HVaNMQDhLebsyJY`
+  [View run](https://console.apify.com/view/runs/72HVaNMQDhLebsyJY)
 
 ### User timeline
 
@@ -661,42 +671,43 @@ post that isn't a repost.
 
 - `xquik/x-tweet-scraper` delivered 100 useful tweets at $0.000157 per useful
   tweet, 22.7 per second & 62 fields per row.
-  `5eqwTtfMKcfM9nQDA`
+  [View run](https://console.apify.com/view/runs/5eqwTtfMKcfM9nQDA)
 - `xquik/x-tweet-scraper` delivered 100 useful tweets at $0.000157 per useful
   tweet, 23.5 per second & 62 fields per row.
-  `ecDG3raO9YU4CDyQs`
+  [View run](https://console.apify.com/view/runs/ecDG3raO9YU4CDyQs)
 - `xquik/x-tweet-scraper` delivered 100 useful tweets at $0.000157 per useful
   tweet, 23.1 per second & 62 fields per row.
-  `mwnvFfqrJNOydoOME`
+  [View run](https://console.apify.com/view/runs/mwnvFfqrJNOydoOME)
 - `xquik/x-tweet-scraper` delivered 100 useful tweets at $0.000157 per useful
   tweet, 25.6 per second & 62 fields per row.
-  `6wo6rjnJEDhkg7Uik`
+  [View run](https://console.apify.com/view/runs/6wo6rjnJEDhkg7Uik)
 - `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest` delivered
   100 useful tweets at $0.000220 per useful tweet, 5.1 per second & 52 fields
-  per row. `p03W0TlijlZJeolJI`
+  per row. [View run](https://console.apify.com/view/runs/p03W0TlijlZJeolJI)
 - `scrapesmith/twitter-x-scraper-tweets-profiles-replies` delivered 65 useful
   tweets at $0.000238 per useful tweet, 7.9 per second & 37 fields per row.
-  `2Xct7qrufMKQO1xiX`
+  [View run](https://console.apify.com/view/runs/2Xct7qrufMKQO1xiX)
 - `scrapesmith/twitter-x-scraper-tweets-profiles-replies` delivered 65 useful
   tweets at $0.000238 per useful tweet, 7.3 per second & 37 fields per row.
-  `tGAhPPAiVGhx2faJ8`
+  [View run](https://console.apify.com/view/runs/tGAhPPAiVGhx2faJ8)
 - `apidojo/tweet-scraper` delivered 63 useful tweets at $0.000635 per useful
   tweet, 3.9 per second & 57 fields per row.
-  `w7RLe7k1Ye2rKEzOu`
+  [View run](https://console.apify.com/view/runs/w7RLe7k1Ye2rKEzOu)
 - `apidojo/twitter-scraper-lite` delivered 63 useful tweets at $0.000737 per
   useful tweet, 2.6 per second & 57 fields per row.
-  `HFrwZGnr1V0AHgye3`
+  [View run](https://console.apify.com/view/runs/HFrwZGnr1V0AHgye3)
 
 All runs took place on 2026-10-15 & 2026-10-16 on the Bronze tier. Cost is the
 customer's total spend per useful result. Ours includes the Apify usage our
 customers pay. Fields per row is the median count of non-empty fields. That
-count includes nested fields, & a list counts as 1. Each row lists the Apify run
-IDs from that test.
+count includes nested fields, & a list counts as 1. Open a run for its input,
+log & dataset.
 
 ## Empty, partial & stopped runs
 
-Xquik's X Tweet Scraper explains empty, partial & stopped runs for free. The run
-status says why the run stopped. It also counts charged results & targets read.
+Xquik's X (Twitter) Tweet Scraper explains empty, partial & stopped runs for
+free. The run status says why the run stopped. It also counts charged results &
+targets read.
 
 ### Empty results
 
@@ -730,48 +741,80 @@ The status text names every cause of the stop. A run with a missing account & a
 stalled search says both. `stopCauses` lists each cause with its own `message`,
 `retryable` & `nextAction`. The causes are `target_not_found`,
 `target_suspended`, `target_protected`, `search_unavailable`, `likes_hidden`,
-`target_failed`, `pagination_safety_limit`, `reply_reach` & `deadline_reached`.
-The run is `retryable` when any cause is.
+`timeline_hidden`, `target_failed`, `pagination_safety_limit`, `reply_reach` &
+`deadline_reached`. The run is `retryable` when any cause is.
 
 ### Missing & unavailable targets
 
-A missing or protected target is not a failure. X has nothing to read there. The
-run reads every other target to the end. It reports `outcome: "complete"`. Its
-completion reason comes from the targets it read, such as `source_exhausted`.
-`failedSubtargets` leaves those targets out. The status text & a free `complete`
-diagnostic count them. A run without other rows writes a `zero-output`
-diagnostic instead.
+A missing, protected or hidden target is not a failure. X has nothing to read
+there. A hidden target is an account whose timeline is hidden to everyone. Its
+empty page doesn't mean it posted nothing. The run reads every other target to
+the end. It reports `outcome: "complete"`. Its completion reason comes from the
+targets it read, such as `source_exhausted`. `failedSubtargets` leaves those
+targets out. The status text & a free `complete` diagnostic count them. A run
+without other rows writes a `zero-output` diagnostic instead.
 
-A search X cannot run counts as a failure. X shows "Something went wrong" for
-such a search. The run stops it at once without retries. Likes X hides also
-count as failures & stop at once. X shows who liked a post only to its author.
-It shows an account's liked posts only to that account.
+A search that X cannot run counts as a failure. X shows "Something went wrong"
+for such a search. The run stops it at once without retries. Hidden likes also
+count as failures & stop at once. X shows who liked a tweet only to its author.
+It shows an account's liked tweets only to that account.
 
 When all failures concern unavailable targets, diagnostics set
 `retryable: false`. Check target URLs or usernames & choose available public
-accounts. Narrow a search X cannot run or change its filters. Read retweeters,
-replies or posts instead of hidden likes. Other failures keep retry guidance for
-unfinished targets.
+accounts. Narrow any query that X cannot run or change its filters. Read
+retweeters, replies or tweets instead of hidden likes. Other failures keep retry
+guidance for unfinished targets.
 
 The diagnostic names those targets in `unavailableTargets`. Each entry has the
-`target` as you entered it, a `reason` & a `nextAction`. The reason is
-`not_found`, `list_not_found`, `suspended`, `protected`, `search_unavailable` or
-`likes_hidden`. `list_not_found` marks a list X did not find, which may be
-private. A search entry can also have a `fix`, such as the operator to remove.
-The list holds up to 100 entries. Remove those targets from your input.
+`target` as you entered it, a `reason` & a `nextAction`. The reasons are the
+codes listed under [Input status](#input-status), plus `list_not_found` and
+`timeline_hidden`. `list_not_found` marks a list X did not find, which may be
+private. `timeline_hidden` marks an account whose timeline is hidden to
+everyone. The run still reads every other target & writes this diagnostic. A
+search entry can also have a `fix`, such as the operator to remove. The list
+holds every such target that fits 1 diagnostic, about 15,000 links, &
+`unlistedTargets` counts any left out. Remove those targets from your input.
+
+### Input status
+
+Input status holds 1 entry at $0 per input that saved no tweets. Each entry has
+the `input` you entered, an `icon`, a short `label`, a `reason` and a `message`
+that says what happened and what to do. Open it as a JSON record on the
+Output tab.
+
+`not_found` means X has no such account or tweet, so check the username or link.
+`suspended` means the account is suspended, and `protected` means its tweets are
+private, so pick another account. `likes_hidden` means it hides its likes, so
+read its tweets or replies. `invalid_target` means the run skipped the input,
+such as a link to another site, so paste the profile or tweet link from X.
+`duplicate` means an earlier input names the same target.
+
+`no_results` means no tweets came back for the input, so widen any dates or
+filters you set. `read_failed` means X didn't answer, and `not_read` means the
+run stopped before it read the input, so run it again. `search_unavailable`
+means X couldn't run the search, so try it again later. `result_limit` means the
+run hit `maxItems` or its maximum cost before it saved rows for the input, so
+raise either one. `already_saved` means every tweet found for the input is
+already a row under another input.
+
+A `duplicate` entry names the earlier input whose rows cover it. A username has
+1 to 15 letters, numbers or underscores. A longer one is `invalid_target`.
+Status entries cost $0 and never count toward `maxItems`. Set `inputStatus` to
+false to skip them. Every row still names its input in `input`.
 
 ### Safety & time limits
 
-`completionReason: "pagination_safety_limit"` is not a read failure. The run
-kept its valid rows. It then ended a target that stopped returning new results.
+A `completionReason` of `pagination_safety_limit` is not a read failure. The run
+kept its valid rows. It then stopped a target before its last page of results.
 The run reports incomplete extraction. `failedSubtargets` stays `0`. You pay
-only for delivered rows.
+only for delivered rows.
 
 The default Apify timeout is `0`, so runs have no time limit. The Actor
 continues until it reaches your cap or runs out of eligible data. You can still
-set a finite Apify timeout. Then `completionReason: "deadline_reached"` means
-that limit is near. The Actor saves rows & the report, then exits cleanly before
-the limit. You pay once for each delivered row.
+set a finite Apify timeout. Then a `completionReason` of `deadline_reached`
+means that limit is near. The Actor tries to save the remaining rows & the
+report before the limit. The final status shows how many rows the Actor saved.
+Check Apify for the final charges. You pay once for each delivered row.
 
 ## Input
 
@@ -782,7 +825,7 @@ Their documented aliases work too. Every other field is optional.
 Each of these is enough for a run.
 
 - Paste a tweet URL into Start URLs.
-- Paste a profile URL, or add the username to X handles.
+- Paste a profile URL, or add the username to X (Twitter) handles.
 - Use `from:user since:YYYY-MM-DD until:YYYY-MM-DD` as a search term for account
   backfills.
 - Paste a List URL into Start URLs.
@@ -816,8 +859,8 @@ Each of these is enough for a run.
 
 X no longer searches `filter:vine`, `filter:consumer_video`, `filter:pro_video`,
 `filter:news` or `retweets_of:`. A search with one of them ends at once. A free
-diagnostic names the fix. Keep each query to 512 characters or fewer. X searches
-no more than that.
+diagnostic names the fix. Keep each query to 512 characters or fewer. Twitter
+searches no more than that.
 
 Date windows include the lower bound & exclude the upper bound. The Actor checks
 both bounds before it adds or charges for each tweet.
@@ -827,11 +870,11 @@ For the full operator list, see Xquik's
 
 ### Migrate from another tweet Actor
 
-Paste the input you already use. Xquik's X Tweet Scraper reads the field names
-other tweet Actors use. It maps them to its own fields. Canonical names stay the
-documented default. An alias never drops a field & never changes what you pay.
-The input form lists canonical fields only, so it stays short. Aliases work in
-JSON, API, SDK, automation & saved task inputs.
+Paste the input you already use. Xquik's X (Twitter) Tweet Scraper reads the
+field names other tweet Actors use. It maps them to its own fields. Canonical
+names stay the documented default. An alias never drops a field & never changes
+what you pay. The input form lists canonical fields only, so it stays short.
+Aliases work in JSON, API, SDK, automation & saved task inputs.
 
 Each line names the fields you already use, then the field they map to.
 
@@ -911,8 +954,9 @@ Each line names the fields you already use, then the field they map to.
 - `lookup_post_ids`, or `id` as one string map to `tweetIds`.
 - `tweets` as 1 comma list maps to `tweetIds`.
 
-Some fields have no field here. Each adds the X search operator it stands for to
-every search of the run. The run log lists the operators it added at the start.
+Some fields have no field here. Each adds the Twitter search operator it stands
+for to every search of the run. The run log lists the operators it added at the
+start.
 
 - `usersFromUsers`, `from_users`, `usersToUsers`, `to_users`, `usersListMembers`
   add `from:`, `to:` & `list:`. Several values run as alternatives, such as
@@ -1002,6 +1046,7 @@ Sample values are illustrative. Your runs return live data from X.
 
 ```json
 {
+  "input": "https://x.com/jack",
   "id": "20",
   "text": "just setting up my twttr",
   "createdAt": "Tue Mar 21 20:50:14 +0000 2006",
@@ -1019,12 +1064,6 @@ Sample values are illustrative. Your runs return live data from X.
     "name": "jack",
     "followers": 6000000,
     "verified": true
-  },
-  "media": [{ "type": "photo", "url": "https://..." }],
-  "entities": {
-    "hashtags": [{ "text": "AI" }],
-    "urls": [],
-    "user_mentions": []
   },
   "isNoteTweet": false,
   "isQuoteStatus": false,
@@ -1082,7 +1121,7 @@ when its divisor is missing or 0.
   one account's posts.
 - With many queries, set `includeSearchTerms: true` to tag each result with its
   search term.
-- Set `queryType: "Latest + Top"` to run both X search modes in one run.
+- Set `queryType: "Latest + Top"` to run both Twitter search modes in one run.
   Deduplication & result caps apply across both.
 - Use Xquik account or keyword monitors for 1-second checks & signed webhooks.
   Active monitors check every second.
@@ -1091,8 +1130,8 @@ when its divisor is missing or 0.
 
 Select `latest` for every run to get every published fix.
 
-If you pick no build, Apify runs Xquik's X Tweet Scraper on its `latest`
-default. Console runs & standard API examples inherit that default.
+If you pick no build, Apify runs Xquik's X (Twitter) Tweet Scraper on its
+`latest` default. Console runs & standard API examples inherit that default.
 
 Saved tasks can override the Actor default. Schedules & task integrations reuse
 that choice. Keep every override set to `latest`.
@@ -1108,68 +1147,68 @@ Read Apify's
 
 ## Related Xquik Actors
 
-Every Xquik Actor shares the same extraction engine, filter-first billing &
-diagnostics. Pick the one that matches the data you need.
+Choose the Actor that returns the data you need.
 
-- [X Profile Scraper](https://apify.com/xquik/x-profile-scraper) scrapes
-  profiles plus their posts, replies, media & followers from handles, IDs or
-  URLs. Use it when you start from accounts rather than searches. From $0.00015
-  per row.
-- [X Reply Scraper](https://apify.com/xquik/x-reply-scraper) scrapes replies,
-  comments & whole conversations under posts with 25+ filters. Use it when you
-  need the discussion beneath tweets. From $0.00015 per row.
-- [X Engagement Scraper](https://apify.com/xquik/x-engagement-scraper) scrapes
-  replies, quotes, retweeters & threads for post URLs or IDs in bulk. Use it
-  when you measure who engaged with posts. From $0.00015 per row.
-- [X Quote Tweets Scraper](https://apify.com/xquik/x-quote-tweets-scraper)
+- [X (Twitter) Profile Scraper](https://apify.com/xquik/x-profile-scraper)
+  scrapes profiles plus their posts, replies, media & followers from handles,
+  IDs or URLs. Use it when you start from accounts rather than searches. From
+  $0.00015 per row.
+- [X (Twitter) Reply Scraper](https://apify.com/xquik/x-reply-scraper) scrapes
+  replies, comments & whole conversations under posts with 25+ filters. Use it
+  when you need the discussion beneath tweets. From $0.00015 per row.
+- [X (Twitter) Engagement Scraper](https://apify.com/xquik/x-engagement-scraper)
+  scrapes replies, quotes, retweeters & threads for post URLs or IDs in bulk.
+  Use it when you measure who engaged with posts. From $0.00015 per row.
+- [X (Twitter) Quote Tweets Scraper](https://apify.com/xquik/x-quote-tweets-scraper)
   scrapes the quote tweets of posts with text, media, counts, authors & 11
   filters. Use it when you study who quoted posts & what they said. From
   $0.00015 per tweet.
-- [X Follower Scraper](https://apify.com/xquik/x-follower-scraper) scrapes
-  followers, following, List members, subscribers & Community members as profile
-  rows. Use it when you need audience or member lists. From $0.00015 per
+- [X (Twitter) Follower Scraper](https://apify.com/xquik/x-follower-scraper)
+  scrapes followers, following, List members, subscribers & Community members as
+  profile rows. Use it when you need audience or member lists. From $0.00015 per
   profile.
-- [X User Search Scraper](https://apify.com/xquik/x-user-search-scraper)
+- [X (Twitter) User Search Scraper](https://apify.com/xquik/x-user-search-scraper)
   searches users by handle, bio & location with follower, verification, age &
   location filters. Use it when you build account lists from search. From
   $0.00015 per profile.
-- [X Account Location Scraper](https://apify.com/xquik/x-account-location-scraper)
+- [X (Twitter) Account Location Scraper](https://apify.com/xquik/x-account-location-scraper)
   checks where accounts are based with X's "Account based in" label, "connected
   via" & username changes. Use it when you vet where accounts are based. From
   $0.00015 per account.
-- [X Email Scraper](https://apify.com/xquik/x-email-scraper) gets the emails,
-  phones & links accounts publish on their profiles, from handles, followers or
-  user searches. Use it when you need the emails profiles publish. From $0.00015
-  per profile.
-- [X List Scraper](https://apify.com/xquik/x-list-scraper) scrapes List posts,
-  members & followers from List URLs or IDs. Use it when a curated List defines
-  your sources. From $0.00015 per row.
-- [X Community Scraper](https://apify.com/xquik/x-community-scraper) scrapes
-  Community info, posts, searches, members & moderators. Use it when your
-  sources are X Communities. From $0.00015 per row.
-- [X Space Scraper](https://apify.com/xquik/x-space-scraper) finds Spaces by
-  keyword & reads their titles, states, times, listener counts, hosts &
-  speakers. It also reads broadcasts by URL or ID. Use it when you track live
+- [X (Twitter) Email Scraper](https://apify.com/xquik/x-email-scraper) gets the
+  emails, phones & links accounts publish on their profiles, from handles,
+  followers or user searches. Use it when you need the emails profiles publish.
+  From $0.00015 per profile.
+- [X (Twitter) List Scraper](https://apify.com/xquik/x-list-scraper) scrapes
+  List posts, members & followers from List URLs or IDs. Use it when a curated
+  List defines your sources. From $0.00015 per row.
+- [X (Twitter) Community Scraper](https://apify.com/xquik/x-community-scraper)
+  scrapes Community info, posts, searches, members & moderators. Use it when
+  your sources are X Communities. From $0.00015 per row.
+- [X (Twitter) Space Scraper](https://apify.com/xquik/x-space-scraper) finds
+  Spaces by keyword & reads their titles, states, times, listener counts, hosts
+  & speakers. It also reads broadcasts by URL or ID. Use it when you track live
   audio & video on X. From $0.00015 per Space or broadcast.
-- [X Trends Scraper](https://apify.com/xquik/x-trends-scraper) scrapes real-time
-  trends by location with rank, volume, query & WOEID. Use it when you track
-  what is trending where. From $0.00015 per trend.
-- [X Jobs Scraper](https://apify.com/xquik/x-job-scraper) scrapes X job listings
-  by keyword, place, workplace, seniority & company, with salaries & apply
-  links. Use it when you collect job openings posted on X. From $0.00015 per
-  job.
-- [X Article Scraper](https://apify.com/xquik/x-article-scraper) scrapes
-  long-form X Articles as Markdown & text with covers, authors, dates & metrics.
-  Use it when you need article bodies, not tweets. From $0.00015 per article.
-- [X Media Downloader](https://apify.com/xquik/x-media-downloader) extracts or
-  stores photos, videos & GIFs from posts or profiles with MP4 & metadata
-  options. Use it when you need the media files themselves. From $0.00015 per
-  media row.
+- [X (Twitter) Trends Scraper](https://apify.com/xquik/x-trends-scraper) scrapes
+  real-time trends by location with rank, volume, query & WOEID. Use it when you
+  track what is trending where. From $0.00015 per trend.
+- [X (Twitter) Jobs Scraper](https://apify.com/xquik/x-job-scraper) scrapes X
+  job listings by keyword, place, workplace, seniority & company, with salaries
+  & apply links. Use it when you collect job openings posted on X. From $0.00015
+  per job.
+- [X (Twitter) Article Scraper](https://apify.com/xquik/x-article-scraper)
+  scrapes long-form X Articles as Markdown & text with covers, authors, dates &
+  metrics. Use it when you need article bodies, not tweets. From $0.00015 per
+  article.
+- [X (Twitter) Media Downloader](https://apify.com/xquik/x-media-downloader)
+  extracts or stores photos, videos & GIFs from posts or profiles with MP4 &
+  metadata options. Use it when you need the media files themselves. From
+  $0.00015 per media row.
 - [X (Twitter) Brand Monitoring with AI Analysis](https://apify.com/xquik/x-twitter-brand-monitoring)
   tracks brand mentions with AI relevance, sentiment & customer-experience
   answers & compares runs. Use it when you watch a brand over time. From $0.0003
   per analyzed tweet.
-- [X Tweet Sentiment Analysis with AI](https://apify.com/xquik/x-tweet-sentiment-analysis)
+- [X (Twitter) Tweet Sentiment Analysis with AI](https://apify.com/xquik/x-tweet-sentiment-analysis)
   labels attitude, intensity & sarcasm probability for every tweet with AI. Use
   it when you need general sentiment on any topic. From $0.0003 per analyzed
   tweet.
@@ -1181,23 +1220,22 @@ diagnostics. Pick the one that matches the data you need.
   labels news posts by format, source attribution & topic relevance with AI. Use
   it when you separate reporting from commentary. From $0.0003 per analyzed
   tweet.
-- [X Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)
+- [X (Twitter) Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)
   answers your own category, score & yes/no questions for every tweet with AI.
   Use it when the preset analyses do not fit your labels. From $0.0003 per
   analyzed tweet.
-- [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
-  scores every tweet from 0 to 100. It pairs that Viral Score with a verdict
-  from 8 AI traits. Use it when you study why tweets spread or flop. From
-  $0.0003 per analyzed tweet.
+- [X (Twitter) Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
+  estimates a Viral Score from 0 to 100 & a verdict for every tweet from 8 AI
+  trait answers. Use it when you study why tweets spread or flop. From $0.0003
+  per analyzed tweet.
 - [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches every
-  new tweet, reply, quote, repost & profile change. It usually catches each one
-  in under a second after X shows it. It also tracks keyword tweets & follows.
-  Use it when you need alerts as soon as X shows a tweet. From $0.0045 per
-  monitor-hour.
+  new tweet, reply, quote tweet, repost & profile change, usually under a second
+  after X shows it, plus keyword tweets & follows. Use it when you need alerts
+  as soon as X shows a tweet. From $0.0045 per monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  sends new tweets, replies, quotes & reposts to Discord. It delivers through
-  your channel webhook with no bot to host. Use it when you want an account's
-  tweets in a Discord channel. From $0.0045 per monitor-hour.
+  sends every new tweet, reply, quote tweet & repost to a Discord channel via
+  webhook, with no bot to host. Use it when you want an account's tweets in a
+  Discord channel. From $0.0045 per monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   tracks the tweets, deleted tweets, profile changes & follows of crypto
   accounts & KOLs, plus cashtag tweets. Use it when you act on what crypto
@@ -1206,10 +1244,10 @@ diagnostics. Pick the one that matches the data you need.
   tracks the new & lost followers of an account, & whom it follows or unfollows,
   with each account's full profile. Use it when you read an account's followers
   or follows as a signal. From $0.0045 per monitor-hour.
-- [X (Twitter) Post Tracker](https://apify.com/xquik/x-twitter-post-tracker)
-  records views, likes, reposts, replies, quotes & bookmarks. Each run also
-  tracks changes since the previous run. Use it when you track how posts perform
-  over time. From $0.00015 per snapshot.
+- [X (Twitter) Tweet Tracker](https://apify.com/xquik/x-twitter-post-tracker)
+  records the views, likes, reposts, replies, quotes & bookmarks of chosen posts
+  on each run, with the change since the last run. Use it when you track how
+  posts perform over time. From $0.00015 per snapshot.
 
 ## FAQ
 
@@ -1217,7 +1255,7 @@ Answers to common questions, then where to get help.
 
 ### Do I need an X API key?
 
-No. You need no X API key, login or credentials.
+No. You need no X account or X API key.
 
 ### What limits a run?
 
@@ -1226,9 +1264,9 @@ limits still apply.
 
 ### How fast is it?
 
-Xquik's X Tweet Scraper delivered 150.5 to 172.4 useful tweets per second. That
-was in the keyword search [benchmark](#benchmark). Runtime depends on your
-input, the result count & X availability.
+Xquik's X (Twitter) Tweet Scraper delivered 150.5 to 172.4 useful tweets per
+second. That was in the keyword search [benchmark](#benchmark). Runtime depends
+on your input, the result count & X availability.
 
 ### Do searches return every matching post?
 
@@ -1237,8 +1275,8 @@ that match your query. You pay for each post once.
 
 ### Which search operators work?
 
-X advanced search supports authors, recipients, mentions, dates, engagement,
-media & location. See
+Twitter advanced search supports authors, recipients, mentions, dates,
+engagement, media & location. See
 [Top supported search operators](#top-supported-search-operators) for examples.
 
 ### Can I use the Apify API to run this?
@@ -1249,8 +1287,8 @@ JavaScript & cURL examples.
 ### Can I schedule recurring scrapes?
 
 Yes. Use Apify's built-in
-[scheduling](https://docs.apify.com/platform/schedules) to run Xquik's X Tweet
-Scraper on a cron.
+[scheduling](https://docs.apify.com/platform/schedules) to run Xquik's X
+(Twitter) Tweet Scraper on a cron.
 
 ### Can I get a custom solution?
 
@@ -1259,11 +1297,11 @@ Yes. Describe what you need in the
 a dashboard, a REST API, an MCP server & webhooks. Find Xquik's website on its
 [Apify profile](https://apify.com/xquik).
 
-### Is it legal to scrape X data?
+### Is it legal to scrape Twitter data?
 
-Xquik's X Tweet Scraper requests public X fields. Results can contain personal
-data. Confirm a lawful purpose & follow the privacy rules that apply to you. Ask
-qualified counsel when unsure.
+Xquik's X (Twitter) Tweet Scraper requests public X fields. Results can contain
+personal data. Confirm a lawful purpose & follow the privacy rules that apply to
+you. Ask qualified counsel when unsure.
 
 ### Where do I get help?
 

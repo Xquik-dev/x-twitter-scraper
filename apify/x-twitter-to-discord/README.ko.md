@@ -6,6 +6,9 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X (Twitter) to Discord Bot은 고른 계정의
 모든 새 트윗, 답글, 인용 & 재게시를 Discord 채널로 보냅니다. 보통 X에 표시된 뒤
@@ -107,10 +110,6 @@ Discord 웹훅 URL과 감시할 계정을 붙여 넣고 Start를 클릭하세요
   남는 모든 이벤트.
 
 ## 트윗을 Discord로 보내는 방법
-
-모니터링에는 Apify 유료 요금제가 필요합니다.
-[요금제를 고른](https://apify.com/pricing?fpr=xquik) 뒤 여기로 돌아와 Try for
-free를 누르세요.
 
 1. Discord에서 채널 설정을 연 다음 연동, 웹후크 순서로 여세요.
 2. 웹후크를 만들고 그 URL을 복사하세요.
@@ -230,9 +229,7 @@ free를 누르세요.
 분마다 실행하면 사용량만 늘고 알림에는 아무 변화가 없습니다. 알림은 어차피 실행
 사이에 도착합니다.
 
-모니터링에는 [Apify 유료 요금제](https://apify.com/pricing?fpr=xquik)가
-필요합니다. 무료 요금제에서는 실행이 모니터를 시작하지 않고 요금도 청구하지
-않습니다. 대신 첫 번째 계정의 최신 트윗 5개를 보여 줍니다.
+모니터링에는 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다. 무료 요금제에서는 실행이 모니터를 시작하지 않고 요금도 청구하지 않으며, 안내 문구만 반환합니다(수집 항목 0개).
 
 ## 제한 & 복구
 

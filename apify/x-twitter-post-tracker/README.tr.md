@@ -6,6 +6,10 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
+Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0 veri veya
+sonuç üretir.
+
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
 scraper hizmetidir. Xquik'in X (Twitter) Post Tracker Actor'ı, seçtiğin
 gönderilerin herkese açık sayılarını kaydeder. X girişi istemez. Sonra yeniden
@@ -110,12 +114,6 @@ ayrıca faturalandırır.
 - Apify veri kümeleri üzerinden JSON, CSV, Excel, XML ve RSS dışa aktarımı.
 
 ## X gönderi metrikleri zaman içinde nasıl takip edilir
-
-Apify'da yeni misin? Önce
-[ücretsiz bir hesap oluştur](https://console.apify.com/sign-up?fpr=xquik).
-Ücretsiz plan kredi kartı istemez ve her ay harcaman için $5 verir. Anlık
-görüntü başına $0.00015 ile $5, platform kullanımından önce 33.000 anlık
-görüntüye kadar yeter. Sonra buraya dön ve Try for free'ye bas.
 
 1. Apify Console'da Xquik'in X (Twitter) Post Tracker Actor'ını aç.
 2. Gönderi URL'lerini veya Tweet ID'lerini `tweetIds` alanına yapıştır.
@@ -280,11 +278,11 @@ Sonraki bir çalıştırmaya kadar 2 değişim alanı da `null` kalır.
 
 ## X gönderilerini takip etmek ne kadar tutar?
 
-Her Apify planında teslim edilen anlık görüntü başına $0.00015 ödersin. Apify,
+Her ücretli Apify planında teslim edilen anlık görüntü başına $0.00015 ödersin. Apify,
 platform kullanımını ayrıca faturalandırır.
 
 Daha fazla hacim için daha fazla ön ödemeli kullanım sunan bir
-[Apify planı seç](https://apify.com/pricing?fpr=xquik).
+[Apify planı seç](https://apify.com/pricing).
 
 - Teslim edilen her anlık görüntü satırı için 1 ücret. `diagnostics` içindeki
   tanılamalar ücretsizdir.

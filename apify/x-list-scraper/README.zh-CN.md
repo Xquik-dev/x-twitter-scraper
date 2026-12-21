@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X List Scraper 收集列表详情、帖子、成员&关注者，&按关键词查找列表。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付、不重复且符合过滤条件的结果收费。
 
 从 X 列表 URL 或数字列表 ID 抓取详情、帖子、成员&关注者，或用搜索词查找公开列表。费用为**每个已交付行 $0.00015** & Apify 另行收取平台使用费。你不需要 X API 密钥或登录。
@@ -86,8 +88,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 - 通过用户名或个人资料 URL，获取某个账号创建或被加入的公开列表。
 
 ## 如何抓取 X 列表
-
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每行 $0.00015 计算，不算平台用量，$5 最多可支付 33,000 行。然后回到这里&点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X List Scraper。
 2. 把列表 URL 粘贴到 `startUrls`，或把数字列表 ID 粘贴到 `listIds`。要查找列表，改为把关键词添加到 `searchTerms`。
@@ -224,9 +224,9 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ## 抓取 X 列表要花多少钱？
 
-所有 Apify 套餐的价格都是每个已交付行 $0.00015。Apify 另行收取你的平台使用费。
+所有 Apify 付费套餐的价格都是每个已交付行 $0.00015。Apify 另行收取你的平台使用费。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 - 每个已交付的数据行收费 1 次。`diagnostics` 中的诊断信息免费。
 - 没有启动费、列表费或资源费。

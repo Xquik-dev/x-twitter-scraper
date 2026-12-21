@@ -6,6 +6,9 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X (Twitter) Monitor는 고른 계정 & 키워드에
 대한 Twitter 알림을 보냅니다. 감시하는 계정의 모든 새 트윗, 답글, 인용, 재게시 &
@@ -115,10 +118,6 @@ Actor에서는 모니터가 감시한 시간에만 요금을 받습니다.
   남는 모든 이벤트.
 
 ## Twitter 키워드 알림 설정 방법
-
-모니터링에는 Apify 유료 요금제가 필요합니다.
-[요금제를 고른](https://apify.com/pricing?fpr=xquik) 뒤 여기로 돌아와 Try for
-free를 누르세요.
 
 1. Apify Console에서 Xquik의 X (Twitter) Monitor를 여세요.
 2. `twitterHandles`에 사용자 아이디를, 또는 `searchTerms`에 X 검색어를 붙여
@@ -295,10 +294,7 @@ Actor는 `handles` & `usernames`처럼 에이전트가 추측하는 이름도 �
 분마다 실행하면 사용량만 늘고 알림에는 아무 변화가 없습니다. 알림은 어차피 실행
 사이에 도착합니다.
 
-모니터링에는 [Apify 유료 요금제](https://apify.com/pricing?fpr=xquik)가
-필요합니다. 무료 요금제에서는 실행이 모니터를 시작하지 않고 요금도 청구하지
-않습니다. 대신 첫 번째 계정의 최신 트윗 5개를 보여 주므로, 알림에 어떤 내용이
-담길지 확인할 수 있습니다.
+모니터링에는 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다. 무료 요금제에서는 실행이 모니터를 시작하지 않고 요금도 청구하지 않으며, 안내 문구만 반환합니다(수집 항목 0개).
 
 ## 제한 & 복구
 

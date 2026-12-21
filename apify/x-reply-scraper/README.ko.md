@@ -6,13 +6,16 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X Reply Scraper는 답글, 댓글 & 대화 전체를
 수집합니다. 다른 Apify Actor는 대부분 필터링이나 중복 제거 전에 요금을
 부과합니다. Xquik은 **필터에 맞고 중복되지 않은 결과를 전달했을 때만** 요금을
 받습니다.
 
-모든 Apify 요금제에서 **전달된 행 1개당 $0.00015**로 Twitter 답글 & 댓글을
+모든 Apify 유료 요금제에서 **전달된 행 1개당 $0.00015**로 Twitter 답글 & 댓글을
 스크랩하고, X 계정 없이 읽으세요. 게시물 URL, 게시물 ID, 프로필 URL 또는 사용자
 아이디를 붙여넣으세요. 답글, 대화, 작성자, 참여 지표, 엔티티 & 미디어 URL을
 내보낼 수 있습니다. Apify 플랫폼 사용료는 Apify가 따로 청구합니다. X 로그인은
@@ -162,12 +165,6 @@ full 행에는 제공되는 원본 메타데이터도 남습니다.
 
 ## X Reply Scraper로 답글을 스크랩하려면 어떻게 하나요?
 
-Apify가 처음인가요? 먼저
-[무료 계정을 만드세요](https://console.apify.com/sign-up?fpr=xquik). 무료
-요금제는 신용카드가 필요 없고 매달 쓸 수 있는 $5를 줍니다. 행 1개당
-$0.00015이므로 $5면 플랫폼 사용료를 빼고 최대 33,000행을 받을 수 있습니다. 그런
-다음 여기로 돌아와 Try for free를 누르세요.
-
 1. 게시물 URL, 게시물 ID, 프로필 URL 또는 사용자 아이디를 붙여넣으세요.
 2. `maxItems`, `scope` & 작업에 필요한 필터를 설정하세요.
 3. Xquik의 X Reply Scraper를 실행하고 데이터셋을 여세요.
@@ -263,11 +260,11 @@ $0.00015이므로 $5면 플랫폼 사용료를 빼고 최대 33,000행을 받을
 
 ## X 답글 스크랩 비용은 얼마인가요?
 
-Xquik의 X Reply Scraper는 모든 Apify 요금제에서 전달된 행 1개당 $0.00015입니다.
+Xquik의 X Reply Scraper는 모든 Apify 유료 요금제에서 전달된 행 1개당 $0.00015입니다.
 Apify 플랫폼 사용료는 Apify가 따로 청구합니다.
 
 더 많이 수집하려면 선불 사용량이 더 많은
-[Apify 요금제를 고르세요](https://apify.com/pricing?fpr=xquik).
+[Apify 요금제를 고르세요](https://apify.com/pricing).
 
 Xquik은 전달된 데이터 행 1개마다 한 번 과금합니다. 필터나 중복 제거로 빠진
 답글에는 비용이 없습니다. `diagnostics`의 진단 레코드는 무료입니다. 시작, URL,
@@ -686,7 +683,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 ```bash
 actor=xquik~x-reply-scraper
-curl "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
+curl -fsS "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
   -X POST \
   -H "Authorization: Bearer <APIFY_API_TOKEN>" \
   -H "Content-Type: application/json" \

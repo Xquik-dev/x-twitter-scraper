@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & altro, da 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · **Italiano**
 
+Xquik richiede un [piano Apify a pagamento](https://apify.com/pricing). Le
+esecuzioni sul piano gratuito restituiscono solo un avviso e 0 elementi estratti
+o generati.
+
 Xquik è il servizio di scraping X (Twitter) più veloce & economico al mondo, con
 i dati X più completi. X Quote Tweets Scraper di Xquik raccoglie i post che
 citano post pubblici di X, senza login di X. La maggior parte degli altri Actor
@@ -120,12 +124,6 @@ consegnata**, & Apify fattura a parte l'uso della piattaforma.
   della sua consegna.
 
 ## Come estrarre le citazioni dei post
-
-Non usi ancora Apify?
-[Crea prima un account gratuito](https://console.apify.com/sign-up?fpr=xquik).
-Il piano gratuito non richiede carta di credito & offre $5 da spendere ogni
-mese. A $0.00015 per post, $5 coprono fino a 33.000 post, senza contare l'uso
-della piattaforma. Poi torna qui & premi Try for free.
 
 1. Apri X Quote Tweets Scraper di Xquik in Apify Console.
 2. Incolla URL di post in `startUrls` o ID di post in `tweetIds`.
@@ -284,11 +282,11 @@ chiaro.
 
 ## Quanto costa estrarre le citazioni dei post?
 
-Su ogni piano Apify paghi $0.00015 per riga consegnata. Apify fattura a parte il
+Su ogni piano Apify a pagamento paghi $0.00015 per riga consegnata. Apify fattura a parte il
 tuo uso della piattaforma.
 
 Per volumi maggiori,
-[scegli un piano Apify](https://apify.com/pricing?fpr=xquik) con più uso
+[scegli un piano Apify](https://apify.com/pricing) con più uso
 prepagato.
 
 - Un addebito per ogni riga di dati consegnata. La diagnostica in `diagnostics`

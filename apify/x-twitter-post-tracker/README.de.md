@@ -6,6 +6,10 @@ mit Claude Code, Codex, Cursor & mehr, ab Minute 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 **Deutsch** · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik erfordert einen [kostenpflichtigen Apify-Plan](https://apify.com/pricing).
+Läufe im kostenlosen Plan liefern nur einen Hinweis und 0 gescrapte oder
+generierte Einträge.
+
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
 liefert die vollständigsten X-Daten. X (Twitter) Post Tracker von Xquik
 speichert die öffentlichen Zahlen der Posts, die du auswählst. Er braucht keinen
@@ -104,12 +108,6 @@ Snapshot**, & Apify berechnet die Plattformnutzung separat.
 - Exporte als JSON, CSV, Excel, XML & RSS über Apify-Datasets.
 
 ## So verfolgst du X-Post-Metriken über die Zeit
-
-Neu bei Apify?
-[Erstelle zuerst ein kostenloses Konto](https://console.apify.com/sign-up?fpr=xquik).
-Der kostenlose Plan braucht keine Kreditkarte & gibt dir jeden Monat $5 zum
-Ausgeben. Bei $0.00015 pro Snapshot reichen $5 für bis zu 33.000 Snapshots vor
-der Plattformnutzung. Komm dann hierher zurück & klicke auf Try for free.
 
 1. Öffne X (Twitter) Post Tracker von Xquik in der Apify Console.
 2. Füge Post-URLs oder Tweet-IDs in `tweetIds` ein.
@@ -273,10 +271,10 @@ Code aus & ändern keinen Preis.
 
 ## Was kostet das Verfolgen von X-Posts?
 
-In jedem Apify-Plan kostet ein gelieferter Snapshot $0.00015. Apify berechnet
+In jedem kostenpflichtigen Apify-Plan kostet ein gelieferter Snapshot $0.00015. Apify berechnet
 deine Plattformnutzung separat.
 
-Für mehr Volumen [wähle einen Apify-Plan](https://apify.com/pricing?fpr=xquik)
+Für mehr Volumen [wähle einen Apify-Plan](https://apify.com/pricing)
 mit mehr vorausbezahlter Nutzung.
 
 - 1 Abrechnung pro gelieferter Snapshot-Zeile. Diagnosen sind in `diagnostics`

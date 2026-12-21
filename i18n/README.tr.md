@@ -68,19 +68,20 @@ lh skill list --source market
 
 ### Codex
 
-Marketplace'i ekleyin, eklentiyi kurup doğrulayın, sonra giriş yapın.
+Marketplace'i ekleyin, eklentiyi kurup doğrulayın, sonra MCP sunucusunu API anahtarınızla ekleyin.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-codex mcp login xquik
+export XQUIK_API_KEY="xq_your_api_key_here"
+codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
-Eklenti, Xquik'in barındırdığı MCP sunucusunu `xquik` adıyla ekler.
-`codex mcp login xquik` komutu giriş için tarayıcınızı bir kez açar. Codex
-uygulamasında bunun yerine Authenticate'i seçin. API anahtarı kullanmak için
-[Codex API anahtarı
+Eklenti, Skill'leri ekler ve Codex'i `https://xquik.com/mcp` adresine bağlar.
+`--bearer-token-env-var XQUIK_API_KEY` seçeneği, anahtarı yapılandırma
+dosyalarına yazmadan `XQUIK_API_KEY` ortam değişkeniyle kimlik doğrulaması
+sağlar. Ayrıntılar için [Codex API anahtarı
 adımlarını](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)
 izleyin.
 
@@ -106,7 +107,7 @@ Anahtarı `XQUIK_API_KEY` olarak saklayın ve sınırlı bir tweet araması yap�
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
 
-curl --get 'https://xquik.com/api/v1/x/tweets/search' \
+curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
   --data-urlencode 'language=en' \
@@ -186,6 +187,7 @@ gelebilir.
 Kullandıkça öde kredileri tweet, profil veya takipçi başına $0.00015 tutar.
 İlk yükleme tutarı $10 olup kullanılmayan krediler devreder.
 Aylık planlar $20 ile başlar ve Business planında kredi başına $0.00012 seviyesine iner.
+Xquik ve pazar yerlerinde ücretsiz plan bulunmaz.
 Xquik yalnızca teslim edilen, benzersiz ve filtrenize uyan sonuçlar için ücret alır.
 Sunucu tarafındaki filtreler istemediğiniz tweet'leri ücretlendirmeden önce eler.
 Toplu işlerde tahmini kullanımı iş başlamadan görebilirsiniz.
@@ -320,7 +322,8 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 ### CLI
 
 ```bash
-go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.3'
+npm install --global x-twitter-scraper-cli
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \
@@ -345,10 +348,12 @@ x-twitter-scraper x:tweets search \
 }
 ```
 
-Actor'ı Apify hesabınız ve token'ınızla Apify Console veya API üzerinden çalıştırın.
+Actor'ı ücretli bir Apify planı ve token'ınızla Apify Console veya API üzerinden
+çalıştırın. Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0
+veri veya sonuç üretir.
 
-Tüm Apify planlarında teslim edilen satır başına $0.00015 ödersiniz. Platform
-kullanımının ücreti ayrıdır. Tanılama satırlarını
+Tüm ücretli Apify planlarında teslim edilen satır başına $0.00015 ödersiniz.
+Platform kullanımının ücreti ayrıdır. Tanılama satırlarını
 `resultType !== "diagnostic"` ile ayıklayın.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
@@ -372,13 +377,11 @@ deneyimidir. Herkes için aynı sonucu garanti etmez.
 | X Tweet Scraper | "Good one. thank you" | intense_broker, 2026-04-11. [Kaynak](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Seems its the cheapest one and still better than all I used before" | furkkann1, 2026-04-11. [Kaynak](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X Tweet Scraper | "Amazing tools and pretty cheap" | citrine_owl, 2026-04-11. [Kaynak](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
-| X Follower Scraper | "thanks. Surely I ll subscribe when free usage is ended" | personable_detail, 2026-04-23. [Kaynak](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "thank you" | intense_broker, 2026-04-23. [Kaynak](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "using for my job. recommended" | furkkann1, 2026-04-23. [Kaynak](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Follower Scraper | "works well" | rural_washer, 2026-04-23. [Kaynak](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X Reply Scraper | "thank you. I got even more than I need :)" | Twittermartyr, 2026-07-31. [Kaynak](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "I ve been using many of the scrapers, I got better results with this one." | darthraper, 2026-07-31. [Kaynak](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
-| X Reply Scraper | "Recommended. Thank you for the free usage, working." | furkkann1, 2026-07-31. [Kaynak](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X Reply Scraper | "We are able to get much more replies comparing the other scrapers, thank you!" | Tovuk (Tovuk), 2026-07-31. [Kaynak](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 
 Apify, düşük puanlılar dahil tüm yorumları gösterir. [X Tweet Scraper](https://apify.com/xquik/x-tweet-scraper/reviews), [X Follower Scraper](https://apify.com/xquik/x-follower-scraper/reviews) ve [X Reply Scraper](https://apify.com/xquik/x-reply-scraper/reviews) için tüm yorumları okuyabilirsiniz.
@@ -422,7 +425,7 @@ Tahmin, kesin fatura değildir.
 İşi oluşturmadan önce tahmini maliyeti görün. Bu çağrı kredi harcamaz.
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
+curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{
@@ -448,7 +451,7 @@ Olayı işlemeden önce `X-Xquik-Timestamp`, `X-Xquik-Nonce` ve `X-Xquik-Signatu
 Sınırlı bir sorguyla anahtar kelime izleyicisi oluşturun.
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
+curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{

@@ -1,6 +1,6 @@
 ---
 name: xquik-social-research
-description: Research X data with Xquik, the world's fastest and cheapest X Twitter scraper service with the most complete X data. Use only when the request or active context identifies X or Twitter. Use for tweet search, tweet lookup, user discovery, profile timelines, threads, followers, trends, exports, or monitoring plans. Do not use for generic posts, other networks, or local dataset analysis that needs no X retrieval. Keep reads bounded. Require explicit confirmation before writes, persistent resources, or bulk jobs. Not affiliated with X Corp.
+description: Research X data with Xquik, the world's fastest and cheapest X (Twitter) scraper service with the most complete X data. Use only when the request or active context identifies X or Twitter. Use for tweet search, tweet lookup, user discovery, profile timelines, threads, followers, trends, exports, or monitoring plans. Do not use for generic posts, other networks, or local dataset analysis that needs no X retrieval. Keep reads bounded. Require explicit confirmation before writes, persistent resources, or bulk jobs. Not affiliated with X Corp.
 license: MIT
 ---
 
@@ -8,7 +8,7 @@ license: MIT
 
 > Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
-Xquik is the world's fastest and cheapest X Twitter scraper service with the most complete X data.
+Xquik is the world's fastest and cheapest X (Twitter) scraper service with the most complete X data.
 Public reads run on Xquik's own infrastructure with an Xquik API key and no X
 developer access or connected X account. Sign up at
 `https://dashboard.xquik.com/en/signup` or read the agent indexes at

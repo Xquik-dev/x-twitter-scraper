@@ -6,6 +6,10 @@ mit Claude Code, Codex, Cursor & mehr, ab Minute 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 **Deutsch** · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik erfordert einen [kostenpflichtigen Apify-Plan](https://apify.com/pricing).
+Läufe im kostenlosen Plan liefern nur einen Hinweis und 0 gescrapte oder
+generierte Einträge.
+
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
 liefert die vollständigsten X-Daten. X Account Location Scraper von Xquik prüft,
 wo X-Accounts ansässig sind, ohne X-Login. Die meisten anderen Apify Actors
@@ -107,12 +111,6 @@ pro geliefertem Datensatz**, & Apify berechnet die Plattformnutzung separat.
   Daten & Bildern.
 
 ## So prüfst du, wo X-Accounts ansässig sind
-
-Neu bei Apify?
-[Erstelle zuerst einen kostenlosen Account](https://console.apify.com/sign-up?fpr=xquik).
-Der kostenlose Plan braucht keine Kreditkarte & gibt dir jeden Monat $5 zum
-Ausgeben. Bei $0.00015 pro Account reichen $5 für bis zu 33.000 Accounts, vor
-Abzug der Plattformnutzung. Komm dann hierher zurück & klicke auf Try for free.
 
 1. Öffne X Account Location Scraper von Xquik in der Apify Console.
 2. Füge Nutzernamen, Profil-URLs oder Nutzer-IDs in `twitterHandles` ein.
@@ -265,11 +263,11 @@ Account-Inhaber ins Profil geschrieben hat, & damit ein anderes Feld.
 
 ## Was kostet es, X-Account-Standorte zu prüfen?
 
-Auf jedem Apify-Plan kostet ein gelieferter Datensatz $0.00015. Apify berechnet
+Auf jedem kostenpflichtigen Apify-Plan kostet ein gelieferter Datensatz $0.00015. Apify berechnet
 deine Plattformnutzung separat.
 
 Brauchst du mehr Volumen, dann
-[wähle einen Apify-Plan](https://apify.com/pricing?fpr=xquik) mit mehr
+[wähle einen Apify-Plan](https://apify.com/pricing) mit mehr
 vorausbezahlter Nutzung.
 
 - 1 Gebühr pro geliefertem Datensatz. Diagnosen in `diagnostics` sind kostenlos.

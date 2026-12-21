@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquikの利用には[Apifyの有料プラン](https://apify.com/pricing)が必要です。無料プランでの実行では案内のみが返され、取得または生成されるアイテムは0件です。
+
 Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービスで、最も網羅的なXデータを提供します。XquikのX Quote Tweets Scraperは、Xのログインなしで、Xの公開ポストを引用したポストを収集します。他のApify Actorの多くは、フィルタリングや重複排除の前に課金します。Xquikが課金するのは、配信した結果のうち、重複がなくフィルター条件に合うものだけです。
 
 ポストのURLかポストIDを貼り付けると、1回の実行で、各ポストについてXが返すすべての引用ポストを取得できます。各行には、引用ポスト、その著者の公開プロフィールの全体&引用元のポストが入ります。料金は**配信された行1件につき$0.00015**で、プラットフォームの利用料はApifyが別途請求します。
@@ -93,8 +95,6 @@ Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービス�
 - 実行内での行の順番を示す `position` & 配信時刻を示す `scrapedAt`。
 
 ## 引用ポストをスクレイピングする方法
-
-Apifyを初めて使いますか？まず[無料アカウントを作成してください](https://console.apify.com/sign-up?fpr=xquik)。無料プランはクレジットカード不要&毎月$5分を使えます。1ポストあたり$0.00015なので、プラットフォーム利用料を別にすると、$5で最大33,000件のポストをまかなえます。その後、このページに戻ってTry for freeを押してください。
 
 1. Apify ConsoleでXquikのX Quote Tweets Scraperを開きます。
 2. ポストのURLを `startUrls` に、またはポストIDを `tweetIds` に貼り付けます。
@@ -221,9 +221,9 @@ Apifyを初めて使いますか？まず[無料アカウントを作成して�
 
 ## 引用ポストのスクレイピングにはいくらかかりますか？
 
-どのApifyプランでも、配信された行1件につき$0.00015です。プラットフォームの利用料は、Apifyが別途請求します。
+すべてのApify有料プランで、配信された行1件につき$0.00015です。プラットフォームの利用料は、Apifyが別途請求します。
 
-より多くの量が必要なら、前払いの利用枠が多い[Apifyプランを選んでください](https://apify.com/pricing?fpr=xquik)。
+より多くの量が必要なら、前払いの利用枠が多い[Apifyプランを選んでください](https://apify.com/pricing)。
 
 - 課金は配信したデータ行1件につき1回です。`diagnostics` の診断情報は無料です。
 - 開始料金はかかりません。

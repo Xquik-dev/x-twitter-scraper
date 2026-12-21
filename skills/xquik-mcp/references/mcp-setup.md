@@ -83,26 +83,22 @@ Check your plan & workspace controls before setup.
 
 ### Codex CLI
 
-Use a current Codex CLI release. Run these commands.
+Use a current Codex CLI release and authenticate with an Xquik API key from `XQUIK_API_KEY`.
 
 ```bash
-codex mcp add xquik --url https://xquik.com/mcp
-codex mcp login xquik
+export XQUIK_API_KEY="xq_your_api_key_here"
+codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 codex mcp list
 ```
 
-If an older release reports
-`Authorization server response missing required issuer: expected https://xquik.com`,
-update Codex. If an update is unavailable, use the API-key fallback below. Follow the
-[Xquik troubleshooting guide](https://docs.xquik.com/guides/troubleshooting#codex-oauth-issuer-validation-error).
+See the [Codex API key authentication guide](https://docs.xquik.com/mcp/overview#codex-api-key-authentication) for details.
 
 ### Codex Desktop
 
-Open **Settings > MCP servers**. Add `https://xquik.com/mcp` as Streamable HTTP,
-select **Authenticate**, then restart. Use the shared `config.toml` fallback
-below only when OAuth shows the issuer error.
+Open **Settings > MCP servers**, add `https://xquik.com/mcp` as Streamable HTTP,
+or configure `bearer_token_env_var = "XQUIK_API_KEY"` in `config.toml` below.
 
-### API-key fallback for older Codex releases
+### Codex `config.toml` configuration
 
 In Codex Settings, follow [API key fallback](#api-key-fallback) & add this block.
 
@@ -112,11 +108,8 @@ url = "https://xquik.com/mcp"
 bearer_token_env_var = "XQUIK_API_KEY"
 ```
 
-Restart Codex, then run `codex mcp list`. Do not run `codex mcp login xquik`
-while using the API-key configuration.
-
-After updating Codex, remove `bearer_token_env_var`. Leave only
-the MCP URL, then run `codex mcp login xquik`.
+Restart Codex, then run `codex mcp list`. The configured environment variable
+authenticates requests directly.
 
 ### OpenAI Agents SDK
 

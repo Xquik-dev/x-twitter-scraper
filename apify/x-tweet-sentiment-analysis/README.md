@@ -1,7 +1,3 @@
-[![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
-[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
-with Claude Code, Codex, Cursor & more, from 6:07.
-
 **English** ·
 [Español](https://github.com/Xquik-dev/x-twitter-scraper/blob/master/apify/x-tweet-sentiment-analysis/README.es.md)
 ·
@@ -19,23 +15,31 @@ with Claude Code, Codex, Cursor & more, from 6:07.
 ·
 [Italiano](https://github.com/Xquik-dev/x-twitter-scraper/blob/master/apify/x-tweet-sentiment-analysis/README.it.md)
 
+Xquik requires a [paid Apify plan](https://apify.com/pricing). Free-plan runs
+return only a notice and 0 scraped or generated items.
+
+[![Framer connects Xquik MCP to coding agents](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
+with Claude Code, Codex, Cursor & more, from 6:07.
+
 Xquik is the world's fastest & cheapest X (Twitter) scraper service with the
 most complete X data. Xquik's X Tweet Sentiment Analysis adds attitude,
-intensity & sarcasm to every tweet. Most other Apify Actors charge before
-filtering or deduplicating. Xquik charges only for delivered, unique,
+intensity, sarcasm & emotion to every tweet. Most other Apify Actors charge
+before filtering or deduplicating. Xquik charges only for delivered, unique,
 filter-matching results. AI costs are included in the per-tweet price. You need
 no AI account, tokens or key.
 
-Measure the attitude behind X (Twitter) posts & keep the original tweet data.
-Xquik's **X Tweet Sentiment Analysis with AI** collects matching tweets. It adds
-an AI-powered sentiment category, intensity level & sarcasm probability to every
-post. Track reactions to a launch, a campaign, an episode or a public figure.
-Separate loud reactions from passing mentions.
+Run Twitter sentiment analysis on X (Twitter) posts & keep the original tweet
+data. Xquik's **X (Twitter) Tweet Sentiment Analysis with AI** collects matching
+tweets. It adds an AI-powered sentiment category, intensity level, sarcasm
+probability & main emotion to every post. Track reactions to a launch, a
+campaign, an episode or a public figure. Separate loud reactions from passing
+mentions.
 
 > Xquik is an independent third-party service. Not affiliated with X Corp.
 > "Twitter" and "X" are trademarks of X Corp.
 
-## Why use X Tweet Sentiment Analysis with AI?
+## Why use X (Twitter) Tweet Sentiment Analysis with AI?
 
 - **Sentiment toward your brand.** Add a brand, product or person to
   `analysis.targets`. Answers then judge the attitude toward it.
@@ -51,7 +55,7 @@ Separate loud reactions from passing mentions.
 - **Ask your own questions.** Replace the defaults with up to 8 questions in
   `analysis.questions`.
 - **No accounts or keys.** The price includes AI-powered analysis. You need no
-  AI key, X API key or login.
+  AI key, X account or X API key.
 
 ### Complete results
 
@@ -120,19 +124,21 @@ Separate loud reactions from passing mentions.
 
 ### Rich data
 
-- Post rows carry note text, edits, Community Notes, reach labels & reply
-  controls.
+- Posts carry note text, edits, Community Notes, reach labels, reply controls &
+  live events.
 - Rows carry source apps, media counts & professional account data.
 - Media comes with variants, alt text, sizes & availability reasons.
 - AI answers carry probabilities, confidence & a question version.
+- AI analysis reads each post's images with its text, at no extra cost.
 - Changes across analysis runs don't flip on noise.
+- Sentiment analysis names each post's main emotion, such as joy or anger.
 
 ### Quality checks
 
 - Every field X shows is served, left out on purpose or proven absent.
 - Xquik tests every read live against X.
 
-## What data does X Tweet Sentiment Analysis with AI return?
+## What data does X (Twitter) Tweet Sentiment Analysis with AI return?
 
 - **Sentiment per post.** Each tweet gets its own category, so you can audit
   every answer.
@@ -142,12 +148,6 @@ Separate loud reactions from passing mentions.
 - **Complete source records.** Every row keeps every field the tweet exposes.
 
 ## How to analyze tweet sentiment
-
-New to Apify?
-[Create a free account](https://console.apify.com/sign-up?fpr=xquik) first. The
-free plan needs no credit card & gives $5 to spend each month. At $0.0003 per
-analyzed tweet, $5 pays for up to 16,000 analyzed tweets before platform usage.
-Then come back here & press Try for free.
 
 1. Add search terms, profile handles, tweet URLs or tweet IDs.
 2. Set `maxItems` & the extraction filters your task needs.
@@ -259,8 +259,8 @@ charges no start fee. The price includes collection & AI costs. You need no AI
 account, tokens or key. The price covers up to 8 questions & 64,000 bytes of
 context per tweet. Each question definition may use up to 8,000 bytes.
 
-For more volume, [pick an Apify plan](https://apify.com/pricing?fpr=xquik) with
-more prepaid usage.
+For more volume, [pick an Apify plan](https://apify.com/pricing) with more
+prepaid usage.
 
 Extraction filters & deduplication run before analysis. You never pay for
 filtered-out or duplicate rows. Failed analyses, skipped analyses & diagnostic
@@ -289,7 +289,13 @@ The input above is copy-ready. An abbreviated output row looks like this.
         "value": 2,
         "confidence": 0.8
       },
-      { "questionId": "sarcasm", "type": "probability", "probability": 0.04 }
+      { "questionId": "sarcasm", "type": "probability", "probability": 0.04 },
+      {
+        "questionId": "emotion",
+        "type": "choice",
+        "value": "joy",
+        "confidence": 0.86
+      }
     ]
   }
 }
@@ -365,10 +371,10 @@ Most tasks use small caps. The 2 dated searches request 50 posts. Open a task to
 use its saved input. The copy-ready inputs & observed yields below help you
 choose settings.
 
-Every successful row returns sentiment, intensity & sarcasm probability. Each
-keeps its original post or supplied text beside the answers. These examples use
-English inputs & language filters. A language label can still miss
-other-language text within a post or quote.
+Every successful row returns sentiment, intensity, sarcasm probability & the
+main emotion. Each keeps its original post or supplied text beside the answers.
+These examples use English inputs & language filters. A language label can still
+miss other-language text within a post or quote.
 
 Without targets, an answer describes the post's main subject. A keyword mention
 can concern something else. With several targets, the sentiment answer describes
@@ -388,7 +394,8 @@ fields before starting.
 [Apify explains task inputs](https://docs.apify.com/actors/running/tasks).
 
 Test dates use UTC. Yields describe the recorded run, not a guaranteed supply.
-The dated 50-post examples show why unique IDs differ from independent opinions.
+The dated 50-tweet examples show why unique IDs differ from independent
+opinions.
 
 #### Finale review drafts
 
@@ -418,8 +425,8 @@ reviews, not live show reactions.
 
 [Electric car experience posts](https://apify.com/xquik/x-tweet-sentiment-analysis/examples/sentiment-toward-new-electric-car)
 
-Find posts about driving or choosing an electric car. Observed 5 unique posts on
-2026-10-01. The cap was 5. Personal phrases can match jokes or secondhand
+Find tweets about driving or choosing an electric car. Observed 5 unique posts
+on 2026-10-01. The cap was 5. Personal phrases can match jokes or secondhand
 accounts.
 
 #### Movie discussion
@@ -799,67 +806,67 @@ an image or video. Missing quote or reply context can make an answer uncertain.
 
 ## Related Xquik Actors
 
-Every Xquik Actor shares the same extraction engine, filter-first billing &
-diagnostics. Pick the one that matches the data you need.
+Choose the Actor that returns the data you need.
 
-- [X Tweet Scraper](https://apify.com/xquik/x-tweet-scraper) scrapes tweets from
-  searches, profile timelines, Lists & tweet IDs with 50+ filters & flat
-  exports. Use it when you need tweet data without analysis. From $0.00015 per
-  row.
-- [X Profile Scraper](https://apify.com/xquik/x-profile-scraper) scrapes
-  profiles plus their posts, replies, media & followers from handles, IDs or
-  URLs. Use it when you start from accounts rather than searches. From $0.00015
+- [X (Twitter) Tweet Scraper](https://apify.com/xquik/x-tweet-scraper) scrapes
+  tweets from searches, profile timelines, Lists & tweet IDs with 50+ filters &
+  flat exports. Use it when you need tweet data without analysis. From $0.00015
   per row.
-- [X Reply Scraper](https://apify.com/xquik/x-reply-scraper) scrapes replies,
-  comments & whole conversations under posts with 25+ filters. Use it when you
-  need the discussion beneath tweets. From $0.00015 per row.
-- [X Engagement Scraper](https://apify.com/xquik/x-engagement-scraper) scrapes
-  replies, quotes, retweeters & threads for post URLs or IDs in bulk. Use it
-  when you measure who engaged with posts. From $0.00015 per row.
-- [X Quote Tweets Scraper](https://apify.com/xquik/x-quote-tweets-scraper)
+- [X (Twitter) Profile Scraper](https://apify.com/xquik/x-profile-scraper)
+  scrapes profiles plus their posts, replies, media & followers from handles,
+  IDs or URLs. Use it when you start from accounts rather than searches. From
+  $0.00015 per row.
+- [X (Twitter) Reply Scraper](https://apify.com/xquik/x-reply-scraper) scrapes
+  replies, comments & whole conversations under posts with 25+ filters. Use it
+  when you need the discussion beneath tweets. From $0.00015 per row.
+- [X (Twitter) Engagement Scraper](https://apify.com/xquik/x-engagement-scraper)
+  scrapes replies, quotes, retweeters & threads for post URLs or IDs in bulk.
+  Use it when you measure who engaged with posts. From $0.00015 per row.
+- [X (Twitter) Quote Tweets Scraper](https://apify.com/xquik/x-quote-tweets-scraper)
   scrapes the quote tweets of posts with text, media, counts, authors & 11
   filters. Use it when you study who quoted posts & what they said. From
   $0.00015 per tweet.
-- [X Follower Scraper](https://apify.com/xquik/x-follower-scraper) scrapes
-  followers, following, List members, subscribers & Community members as profile
-  rows. Use it when you need audience or member lists. From $0.00015 per
+- [X (Twitter) Follower Scraper](https://apify.com/xquik/x-follower-scraper)
+  scrapes followers, following, List members, subscribers & Community members as
+  profile rows. Use it when you need audience or member lists. From $0.00015 per
   profile.
-- [X User Search Scraper](https://apify.com/xquik/x-user-search-scraper)
+- [X (Twitter) User Search Scraper](https://apify.com/xquik/x-user-search-scraper)
   searches users by handle, bio & location with follower, verification, age &
   location filters. Use it when you build account lists from search. From
   $0.00015 per profile.
-- [X Account Location Scraper](https://apify.com/xquik/x-account-location-scraper)
+- [X (Twitter) Account Location Scraper](https://apify.com/xquik/x-account-location-scraper)
   checks where accounts are based with X's "Account based in" label, "connected
   via" & username changes. Use it when you vet where accounts are based. From
   $0.00015 per account.
-- [X Email Scraper](https://apify.com/xquik/x-email-scraper) gets the emails,
-  phones & links accounts publish on their profiles, from handles, followers or
-  user searches. Use it when you need the emails profiles publish. From $0.00015
-  per profile.
-- [X List Scraper](https://apify.com/xquik/x-list-scraper) scrapes List posts,
-  members & followers from List URLs or IDs. Use it when a curated List defines
-  your sources. From $0.00015 per row.
-- [X Community Scraper](https://apify.com/xquik/x-community-scraper) scrapes
-  Community info, posts, searches, members & moderators. Use it when your
-  sources are X Communities. From $0.00015 per row.
-- [X Space Scraper](https://apify.com/xquik/x-space-scraper) finds Spaces by
-  keyword & reads their titles, states, times, listener counts, hosts &
-  speakers. It also reads broadcasts by URL or ID. Use it when you track live
+- [X (Twitter) Email Scraper](https://apify.com/xquik/x-email-scraper) gets the
+  emails, phones & links accounts publish on their profiles, from handles,
+  followers or user searches. Use it when you need the emails profiles publish.
+  From $0.00015 per profile.
+- [X (Twitter) List Scraper](https://apify.com/xquik/x-list-scraper) scrapes
+  List posts, members & followers from List URLs or IDs. Use it when a curated
+  List defines your sources. From $0.00015 per row.
+- [X (Twitter) Community Scraper](https://apify.com/xquik/x-community-scraper)
+  scrapes Community info, posts, searches, members & moderators. Use it when
+  your sources are X Communities. From $0.00015 per row.
+- [X (Twitter) Space Scraper](https://apify.com/xquik/x-space-scraper) finds
+  Spaces by keyword & reads their titles, states, times, listener counts, hosts
+  & speakers. It also reads broadcasts by URL or ID. Use it when you track live
   audio & video on X. From $0.00015 per Space or broadcast.
-- [X Trends Scraper](https://apify.com/xquik/x-trends-scraper) scrapes real-time
-  trends by location with rank, volume, query & WOEID. Use it when you track
-  what is trending where. From $0.00015 per trend.
-- [X Jobs Scraper](https://apify.com/xquik/x-job-scraper) scrapes X job listings
-  by keyword, place, workplace, seniority & company, with salaries & apply
-  links. Use it when you collect job openings posted on X. From $0.00015 per
-  job.
-- [X Article Scraper](https://apify.com/xquik/x-article-scraper) scrapes
-  long-form X Articles as Markdown & text with covers, authors, dates & metrics.
-  Use it when you need article bodies, not tweets. From $0.00015 per article.
-- [X Media Downloader](https://apify.com/xquik/x-media-downloader) extracts or
-  stores photos, videos & GIFs from posts or profiles with MP4 & metadata
-  options. Use it when you need the media files themselves. From $0.00015 per
-  media row.
+- [X (Twitter) Trends Scraper](https://apify.com/xquik/x-trends-scraper) scrapes
+  real-time trends by location with rank, volume, query & WOEID. Use it when you
+  track what is trending where. From $0.00015 per trend.
+- [X (Twitter) Jobs Scraper](https://apify.com/xquik/x-job-scraper) scrapes X
+  job listings by keyword, place, workplace, seniority & company, with salaries
+  & apply links. Use it when you collect job openings posted on X. From $0.00015
+  per job.
+- [X (Twitter) Article Scraper](https://apify.com/xquik/x-article-scraper)
+  scrapes long-form X Articles as Markdown & text with covers, authors, dates &
+  metrics. Use it when you need article bodies, not tweets. From $0.00015 per
+  article.
+- [X (Twitter) Media Downloader](https://apify.com/xquik/x-media-downloader)
+  extracts or stores photos, videos & GIFs from posts or profiles with MP4 &
+  metadata options. Use it when you need the media files themselves. From
+  $0.00015 per media row.
 - [X (Twitter) Brand Monitoring with AI Analysis](https://apify.com/xquik/x-twitter-brand-monitoring)
   tracks brand mentions with AI relevance, sentiment & customer-experience
   answers & compares runs. Use it when you watch a brand over time. From $0.0003
@@ -872,22 +879,22 @@ diagnostics. Pick the one that matches the data you need.
   labels news posts by format, source attribution & topic relevance with AI. Use
   it when you separate reporting from commentary. From $0.0003 per analyzed
   tweet.
-- [X Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)
+- [X (Twitter) Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)
   answers your own category, score & yes/no questions for every tweet with AI.
   Use it when the preset analyses do not fit your labels. From $0.0003 per
   analyzed tweet.
-- [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
+- [X (Twitter) Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
   estimates a Viral Score from 0 to 100 & a verdict for every tweet from 8 AI
   trait answers. Use it when you study why tweets spread or flop. From $0.0003
   per analyzed tweet.
 - [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches every
-  new tweet, reply, quote, repost & profile change of accounts, usually in under
-  a second after X shows it, plus keyword tweets & follows. Use it when you need
-  alerts as soon as X shows a tweet. From $0.0045 per monitor-hour.
+  new tweet, reply, quote tweet, repost & profile change, usually under a second
+  after X shows it, plus keyword tweets & follows. Use it when you need alerts
+  as soon as X shows a tweet. From $0.0045 per monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  sends every new tweet, reply, quote & repost of accounts to a Discord channel
-  through its webhook, with no bot to host. Use it when you want an account's
-  tweets in a Discord channel. From $0.0045 per monitor-hour.
+  sends every new tweet, reply, quote tweet & repost to a Discord channel via
+  webhook, with no bot to host. Use it when you want an account's tweets in a
+  Discord channel. From $0.0045 per monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   tracks the tweets, deleted tweets, profile changes & follows of crypto
   accounts & KOLs, plus cashtag tweets. Use it when you act on what crypto
@@ -896,7 +903,7 @@ diagnostics. Pick the one that matches the data you need.
   tracks the new & lost followers of an account, & whom it follows or unfollows,
   with each account's full profile. Use it when you read an account's followers
   or follows as a signal. From $0.0045 per monitor-hour.
-- [X (Twitter) Post Tracker](https://apify.com/xquik/x-twitter-post-tracker)
+- [X (Twitter) Tweet Tracker](https://apify.com/xquik/x-twitter-post-tracker)
   records the views, likes, reposts, replies, quotes & bookmarks of chosen posts
   on each run, with the change since the last run. Use it when you track how
   posts perform over time. From $0.00015 per snapshot.
@@ -905,10 +912,10 @@ diagnostics. Pick the one that matches the data you need.
 
 Answers to common questions, then where to get help.
 
-### Do I need an AI account, X API key or login?
+### Do I need an AI account, X account or X API key?
 
 No. Xquik's X Tweet Sentiment Analysis includes AI costs in its price. You need
-no AI account, tokens or key. You also need no X API key, login or credentials.
+no AI account, tokens or key. You also need no X account or X API key.
 
 ### Can I use my own questions?
 
@@ -936,12 +943,30 @@ No. Answers describe what the post expresses & how the post frames it.
 Probabilities express AI confidence, not truth. Review important classifications
 against the original tweet, which every row keeps.
 
+### Does the AI read the images in a tweet?
+
+Yes. The AI reads up to 4 images per tweet, at no extra cost. It finds a brand
+shown only as a logo or storefront. Images of tweets X marks sensitive stay
+unread. Set `analysis.images` to `false` to analyze the text alone.
+`analysis.contextAvailability.media` is `images` when the AI read them.
+
 ### Which languages work?
 
 Extraction supports every language X serves. We validate analysis on English
 customer scenarios first. Other supported languages return answers with the same
 structure. `unclear` categories & probabilities show uncertainty in every
 language.
+
+### Can I keep only tweets about a topic or with a kind of photo?
+
+Yes. Set `topic`, such as `"the Rust programming language"`, to keep only the
+tweets about it. Or set `imageShows` to `charts`, `screenshots`,
+`product_photos`, `memes`, `people` or your own words, such as `"a rocket"`, to
+keep only the tweets whose photos show it. Only photos X doesn't mark sensitive
+are checked. The AI checks each collected tweet first, and only matching tweets
+are analyzed, saved & charged. Each saved tweet carries `tweet.topicScore` or
+`tweet.imageScore`. A run whose tweets rarely match stops early, and its status
+says why. Set 1 of them, not both.
 
 ### How do I limit cost?
 
@@ -950,7 +975,7 @@ unique, filter-matching tweets. Use precise search operators, date bounds &
 engagement floors. Start with a small `maxItems` to check answer quality before
 a large run.
 
-### Is it legal to analyze X data?
+### Is it legal to analyze X (Twitter) data?
 
 The Actor requests public X fields. Results can contain personal data. Confirm a
 lawful purpose & follow applicable privacy rules. Ask qualified counsel when

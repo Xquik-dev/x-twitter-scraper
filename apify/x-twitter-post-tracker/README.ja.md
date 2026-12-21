@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquikの利用には[Apifyの有料プラン](https://apify.com/pricing)が必要です。無料プランでの実行では案内のみが返され、取得または生成されるアイテムは0件です。
+
 Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービスで、最も網羅的なXデータを提供します。XquikのX (Twitter) Post Trackerは、選んだポストの公開カウントを記録します。Xのログインは必要ありません。後でもう一度実行すると、各行に変化が表示されます。他のApify Actorの多くは、フィルタリングや重複排除の前に課金します。Xquikが課金するのは、配信した重複のない結果だけです。
 
 ポストのURLまたはツイートIDを貼り付けます。各実行は、ポストごとに1行のスナップショットを保存します。1行には、その時点の表示回数、いいね、リポスト、返信、引用、ブックマークが入ります。前回のスナップショットからの変化と、最初のスナップショットからの変化も入ります。料金は**配信されたスナップショット1件につき$0.00015**で、Apifyのプラットフォーム利用料は別途かかります。
@@ -87,8 +89,6 @@ Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービス�
 - ApifyのデータセットによるJSON、CSV、Excel、XML、RSSのエクスポート。
 
 ## Xのポストの指標を継続して追跡する方法
-
-Apifyは初めてですか？まず[無料アカウントを作成](https://console.apify.com/sign-up?fpr=xquik)してください。無料プランはクレジットカード不要で、毎月$5分を使えます。スナップショット1件$0.00015なら、プラットフォーム利用料を除いて、$5で最大33,000件のスナップショットをまかなえます。その後ここに戻り、Try for freeを押してください。
 
 1. Apify ConsoleでXquikのX (Twitter) Post Trackerを開きます。
 2. ポストのURLまたはツイートIDを `tweetIds` に貼り付けます。
@@ -230,9 +230,9 @@ Apifyの[スケジュール](https://docs.apify.com/platform/schedules)は、1�
 
 ## Xのポストの追跡にかかる費用は？
 
-すべてのApifyプランで、配信されたスナップショット1件につき$0.00015です。Apifyのプラットフォーム利用料は別途かかります。
+すべてのApify有料プランで、配信されたスナップショット1件につき$0.00015です。Apifyのプラットフォーム利用料は別途かかります。
 
-より多く使う場合は、前払いの利用枠が大きい[Apifyプランを選んでください](https://apify.com/pricing?fpr=xquik)。
+より多く使う場合は、前払いの利用枠が大きい[Apifyプランを選んでください](https://apify.com/pricing)。
 
 - 課金は配信したスナップショット行1件につき1回です。`diagnostics` の診断情報は無料です。
 - 開始料金も、以前のデータセットを読み取る料金もかかりません。

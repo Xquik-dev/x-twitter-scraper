@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X Profile Scraper 可以为任意用户名收集个人资料、帖子、回复、媒体&关注者。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付、不重复且符合过滤条件的结果收费。
 
 批量查找 Twitter 账号&无需 X 账号即可阅读个人资料。用用户名、ID 或 URL 抓取 X 个人资料、帖子、回复、媒体&关注者。费用为**每个已交付行 $0.00015** & Apify 另行收取平台使用费。你不需要 X API 密钥或登录。
@@ -157,8 +159,6 @@ Xquik 的 X Profile Scraper 根据用户名、数字用户 ID 或个人资料 UR
 
 ## 如何使用 X Profile Scraper 抓取个人资料数据？
 
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每行 $0.00015 计算，不算平台用量，$5 最多可支付 33,000 行。然后回到这里&点击 Try for free。
-
 在 Apify Console 中按以下步骤操作。
 
 1. 打开[任务示例](#任务示例)或 Input 标签页。
@@ -268,9 +268,9 @@ Xquik 的 X Profile Scraper 根据用户名、数字用户 ID 或个人资料 UR
 
 ## 抓取 X 个人资料要花多少钱？
 
-Xquik 的 X Profile Scraper 在所有 Apify 套餐上都按每个已交付行 $0.00015 收费。Apify 另行收取你的平台使用费。Xquik 对每个已交付的数据行收费 1 次。`diagnostics` 输出中的诊断信息免费。
+Xquik 的 X Profile Scraper 在所有 Apify 付费套餐上都按每个已交付行 $0.00015 收费。Apify 另行收取你的平台使用费。Xquik 对每个已交付的数据行收费 1 次。`diagnostics` 输出中的诊断信息免费。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 - 你不需要订阅 Xquik。
 - 你无需支付单独的启动费、个人资料费或查询费。

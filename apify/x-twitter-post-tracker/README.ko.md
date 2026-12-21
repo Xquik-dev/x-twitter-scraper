@@ -6,6 +6,9 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X (Twitter) Post Tracker는 고른 게시물의
 공개 수치를 기록합니다. X 로그인이 필요 없습니다. 나중에 다시 실행하면 각
@@ -104,12 +107,6 @@ Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서�
 - Apify 데이터셋을 통한 JSON, CSV, Excel, XML & RSS 내보내기.
 
 ## X 게시물 지표를 시간에 따라 추적하는 방법
-
-Apify가 처음인가요? 먼저
-[무료 계정을 만드세요](https://console.apify.com/sign-up?fpr=xquik). 무료
-요금제는 신용카드가 필요 없고 매달 $5를 쓸 수 있습니다. 스냅샷당 $0.00015이므로,
-플랫폼 사용료를 빼고 $5로 최대 33,000개의 스냅샷을 받을 수 있습니다. 그다음
-여기로 돌아와 Try for free를 누르세요.
 
 1. Apify Console에서 Xquik의 X (Twitter) Post Tracker를 여세요.
 2. 게시물 URL이나 트윗 ID를 `tweetIds`에 붙여 넣으세요.
@@ -269,11 +266,11 @@ cron 일정으로 Actor를 시작합니다.
 
 ## X 게시물 추적 비용은 얼마인가요?
 
-모든 Apify 요금제에서 전달된 스냅샷당 $0.00015입니다. Apify 플랫폼 사용료는
+모든 Apify 유료 요금제에서 전달된 스냅샷당 $0.00015입니다. Apify 플랫폼 사용료는
 Apify가 따로 청구합니다.
 
 더 많은 사용량이 필요하면 선불 사용량이 더 많은
-[Apify 요금제를 고르세요](https://apify.com/pricing?fpr=xquik).
+[Apify 요금제를 고르세요](https://apify.com/pricing).
 
 - 전달된 스냅샷 행마다 1번 청구합니다. `diagnostics`의 진단은 무료입니다.
 - 시작 요금도, 이전 데이터셋을 읽는 요금도 없습니다.

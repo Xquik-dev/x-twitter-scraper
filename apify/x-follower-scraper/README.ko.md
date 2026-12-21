@@ -6,6 +6,9 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X Follower Scraper는 팔로워, 팔로잉,
 리스트 멤버, 구독자 & 커뮤니티 멤버를 수집합니다. 공개 벤치마크가 입증하듯
@@ -15,8 +18,7 @@ full 행의 필드 수도 Actor 중앙값의 2.5배입니다. 다른 Apify Actor
 결과를 전달했을 때만 요금을 받습니다.
 
 Twitter 팔로워 목록을 팔로잉, 인증된 팔로워, 리스트 멤버, 리스트 구독자 &
-커뮤니티 멤버와 함께 내보내세요. Xquik의 X Follower Scraper는 **모든 Apify
-요금제에서 전달된 프로필 1개당 $0.00015부터**입니다. Apify 플랫폼 사용료는
+커뮤니티 멤버와 함께 내보내세요. Xquik의 X Follower Scraper는 **모든 Apify 유료 요금제에서 전달된 프로필 1개당 $0.00015부터**입니다. Apify 플랫폼 사용료는
 Apify가 따로 청구합니다. X 로그인은 필요 없고, Xquik은 시작 요금이나 쿼리 요금을
 받지 않습니다.
 
@@ -161,12 +163,6 @@ Xquik의 X Follower Scraper는 팔로워, 팔로잉, 리스트 & 커뮤니티의
 뮤트, DM, 알림 & 비슷한 뷰어 플래그를 제거합니다. raw 출력에서도 제거합니다.
 
 ## X Follower Scraper로 팔로워 데이터를 스크랩하려면 어떻게 하나요?
-
-Apify가 처음인가요? 먼저
-[무료 계정을 만드세요](https://console.apify.com/sign-up?fpr=xquik). 무료
-요금제는 신용카드가 필요 없고 매달 쓸 수 있는 $5를 줍니다. 프로필 1개당
-$0.00015이므로 $5면 플랫폼 사용료를 빼고 프로필을 최대 33,000개 받을 수
-있습니다. 그런 다음 여기로 돌아와 Try for free를 누르세요.
 
 1. Apify Console에서 Xquik의 X Follower Scraper를 여세요.
 2. 프로필, 리스트 또는 커뮤니티 URL이나 X 사용자 아이디 또는 숫자 ID를
@@ -379,14 +375,14 @@ X가 어떤 계정과 비슷하다고 보여 주는 계정을 받으려면 `simi
 
 ## X 팔로워 스크랩 비용은 얼마인가요?
 
-Xquik의 X Follower Scraper는 모든 Apify 요금제에서 전달된 프로필 1개당
+Xquik의 X Follower Scraper는 모든 Apify 유료 요금제에서 전달된 프로필 1개당
 $0.00015입니다. Apify 플랫폼 사용료는 Apify가 따로 청구합니다. Xquik은 전달된
 데이터 행 1개마다 한 번 과금합니다. 별도의 Xquik 구독은 필요 없고, Xquik은 시작
 요금을 받지 않습니다. 시작, 대상 & 관계 선택에도 별도의 쿼리 요금이 붙지
 않습니다. 팔로우 확인 1번은 같은 가격의 행 1개입니다.
 
 더 많이 수집하려면 선불 사용량이 더 많은
-[Apify 요금제를 고르세요](https://apify.com/pricing?fpr=xquik).
+[Apify 요금제를 고르세요](https://apify.com/pricing).
 
 실행 1개로 여러 대상을 읽을 수 있습니다. 필터링 & 중복 제거는 과금 전에
 실행됩니다. 상한, 중복 제거 & 과금은 모든 대상에서 정확하게 유지됩니다.

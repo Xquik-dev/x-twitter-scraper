@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & más, desde el minuto 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik requiere un [plan de pago de Apify](https://apify.com/pricing). Las
+ejecuciones en el plan gratuito solo devuelven un aviso y 0 resultados extraídos
+o generados.
+
 Xquik es el servicio de scraping de X (Twitter) más rápido y económico del
 mundo, con los datos de X más completos. X Trends Scraper de Xquik recopila
 tendencias en tiempo real por ubicación con posición, volumen & consulta. La
@@ -106,12 +110,6 @@ iniciar sesión.
   posts.
 
 ## Cómo extraer tendencias de X
-
-¿Recién llegas a Apify? Primero
-[crea una cuenta gratis](https://console.apify.com/sign-up?fpr=xquik). El plan
-gratuito no pide tarjeta de crédito & te da $5 para gastar cada mes. A $0.00015
-por tendencia, $5 alcanzan para hasta 33,000 tendencias, sin contar el uso de la
-plataforma. Luego vuelve aquí & haz clic en Try for free.
 
 1. Abre X Trends Scraper de Xquik en Apify Console.
 2. Escribe nombres de ubicación en `locations` o WOEIDs numéricos en `woeids`.
@@ -341,10 +339,10 @@ ejecutan código & no cambian el precio.
 
 ## ¿Cuánto cuesta extraer tendencias de X?
 
-En todos los planes de Apify, cada fila entregada cuesta $0.00015. Apify factura
+En todos los planes de pago de Apify, cada fila entregada cuesta $0.00015. Apify factura
 aparte tu uso de la plataforma.
 
-Para más volumen, [elige un plan de Apify](https://apify.com/pricing?fpr=xquik)
+Para más volumen, [elige un plan de Apify](https://apify.com/pricing)
 con más uso prepagado.
 
 - Un cobro por cada fila de datos entregada. Los diagnósticos son gratis en

@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X Article Scraper 把长篇 X 文章转换为 Markdown & 纯文本。它还会附上封面、作者、日期&指标。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付、不重复且符合过滤条件的结果收费。
 
 从帖子 URL 或数字帖子 ID 提取长篇 X 文章。费用为**每篇已交付文章 $0.00015** & Apify 另行收取平台使用费。你不需要 X API 密钥或登录。
@@ -73,8 +75,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 Xquik 的 X Article Scraper 从不猜测链接元数据。Apify 会把 Markdown 显示为纯文本。
 
 ## 如何抓取 X 文章
-
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每篇文章 $0.00015 计算，不算平台用量，$5 最多可支付 33,000 篇文章。然后回到这里&点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X Article Scraper。
 2. 把文章的帖子 URL 粘贴到 `startUrls`，或把帖子 ID 粘贴到 `tweetIds`。要列出某个账号的文章，把它的用户名添加到 `twitterHandles`。
@@ -163,9 +163,9 @@ Output 标签页会打开 `Articles`。`Results` 链接到数据行。`Run Repor
 
 ## 抓取 X 文章要花多少钱？
 
-所有 Apify 套餐的价格都是每篇已交付文章 $0.00015。Apify 另行收取你的平台使用费。
+所有 Apify 付费套餐的价格都是每篇已交付文章 $0.00015。Apify 另行收取你的平台使用费。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 - 每个已交付的数据行收费 1 次。`diagnostics` 中的诊断信息免费。
 - 没有启动费。

@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & más, desde el minuto 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik requiere un [plan de pago de Apify](https://apify.com/pricing). Las
+ejecuciones en el plan gratuito solo devuelven un aviso y 0 resultados extraídos
+o generados.
+
 Xquik es el servicio de scraping de X (Twitter) más rápido y económico del
 mundo, con los datos de X más completos. X User Search Scraper de Xquik
 encuentra usuarios por nombre de usuario, biografía & ubicación. La mayoría de
@@ -94,12 +98,6 @@ entregado**, & Apify factura aparte el uso de la plataforma.
   cashtags que X sugiere para cada término de búsqueda.
 
 ## Cómo buscar usuarios de X
-
-¿Recién llegas a Apify? Primero
-[crea una cuenta gratis](https://console.apify.com/sign-up?fpr=xquik). El plan
-gratuito no pide tarjeta de crédito & te da $5 para gastar cada mes. A $0.00015
-por perfil, $5 alcanzan para hasta 33,000 perfiles, sin contar el uso de la
-plataforma. Luego vuelve aquí & haz clic en Try for free.
 
 1. Abre X User Search Scraper de Xquik en Apify Console.
 2. Escribe nombres, temas, biografías o ubicaciones en `searchTerms`.
@@ -230,11 +228,11 @@ ejecutan código & no cambian el precio.
 
 ## ¿Cuánto cuesta buscar usuarios de X?
 
-En todos los planes de Apify, cada perfil entregado cuesta $0.00015. Una
+En todos los planes de pago de Apify, cada perfil entregado cuesta $0.00015. Una
 sugerencia de autocompletado cuesta lo mismo por fila entregada. Apify factura
 aparte tu uso de la plataforma.
 
-Para más volumen, [elige un plan de Apify](https://apify.com/pricing?fpr=xquik)
+Para más volumen, [elige un plan de Apify](https://apify.com/pricing)
 con más uso prepagado.
 
 - Un cobro por cada fila de datos entregada. Los diagnósticos son gratis en

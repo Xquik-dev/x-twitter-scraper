@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & más, desde el minuto 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik requiere un [plan de pago de Apify](https://apify.com/pricing). Las
+ejecuciones en el plan gratuito solo devuelven un aviso y 0 resultados extraídos
+o generados.
+
 Xquik es el servicio de scraping de X (Twitter) más rápido y económico del
 mundo, con los datos de X más completos. X (Twitter) Post Tracker de Xquik
 registra los conteos públicos de los posts que elijas. No necesita inicio de
@@ -107,12 +111,6 @@ entregada**, y Apify factura aparte el uso de la plataforma.
 - Exportación en JSON, CSV, Excel, XML y RSS con los datasets de Apify.
 
 ## Cómo seguir las métricas de posts de X a lo largo del tiempo
-
-¿Eres nuevo en Apify? Primero
-[crea una cuenta gratis](https://console.apify.com/sign-up?fpr=xquik). El plan
-gratuito no pide tarjeta de crédito y te da $5 para gastar cada mes. A $0.00015
-por captura, $5 alcanzan para hasta 33,000 capturas antes del uso de la
-plataforma. Luego vuelve aquí y presiona Try for free.
 
 1. Abre X (Twitter) Post Tracker de Xquik en Apify Console.
 2. Pega URLs de posts o IDs de tweets en `tweetIds`.
@@ -277,10 +275,10 @@ código ni cambian el precio.
 
 ## ¿Cuánto cuesta seguir posts de X?
 
-En todos los planes de Apify, cada captura entregada cuesta $0.00015. Apify
+En todos los planes de pago de Apify, cada captura entregada cuesta $0.00015. Apify
 factura aparte tu uso de la plataforma.
 
-Para más volumen, [elige un plan de Apify](https://apify.com/pricing?fpr=xquik)
+Para más volumen, [elige un plan de Apify](https://apify.com/pricing)
 con más uso prepagado.
 
 - Un cobro por cada fila de captura entregada. Los diagnósticos son gratis en

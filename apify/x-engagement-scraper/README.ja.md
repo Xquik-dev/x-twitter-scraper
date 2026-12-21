@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquikの利用には[Apifyの有料プラン](https://apify.com/pricing)が必要です。無料プランでの実行では案内のみが返され、取得または生成されるアイテムは0件です。
+
 Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービスで、最も網羅的なXデータを提供します。XquikのX Engagement Scraperは、任意のポストについて、返信、引用ポスト、リポストしたユーザー&スレッドを収集します。他のApify Actorの多くは、フィルタリングや重複排除の前に課金します。Xquikが課金するのは、配信した結果のうち、重複がなくフィルター条件に合うものだけです。
 
 1件以上のXのポストについて、Twitterの返信、引用ポスト、リポストしたユーザー&スレッドの文脈を収集します。料金は**配信された行1件につき$0.00015**で、プラットフォームの利用料はApifyが別途請求します。X APIキーもログインも不要です。
@@ -93,8 +95,6 @@ Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービス�
 - 元のポスト&エンゲージメントの種類の帰属情報。
 
 ## Xのポストのエンゲージメントをスクレイピングする方法
-
-Apifyを初めて使いますか？まず[無料アカウントを作成してください](https://console.apify.com/sign-up?fpr=xquik)。無料プランはクレジットカード不要&毎月$5分を使えます。1行あたり$0.00015なので、プラットフォーム利用料を別にすると、$5で最大33,000行分をまかなえます。その後、このページに戻ってTry for freeを押してください。
 
 1. Apify ConsoleでXquikのX Engagement Scraperを開きます。
 2. ポストのURLを `startUrls` に、または数値のポストIDを `tweetIds` に貼り付けます。
@@ -219,9 +219,9 @@ XquikのX Engagement Scraperは、Xにそのリポストがまだ表示されて
 
 ## Xのポストのエンゲージメントのスクレイピングにはいくらかかりますか？
 
-どのApifyプランでも、配信された行1件につき$0.00015です。プラットフォームの利用料は、Apifyが別途請求します。
+すべてのApify有料プランで、配信された行1件につき$0.00015です。プラットフォームの利用料は、Apifyが別途請求します。
 
-より多くの量が必要なら、前払いの利用枠が多い[Apifyプランを選んでください](https://apify.com/pricing?fpr=xquik)。
+より多くの量が必要なら、前払いの利用枠が多い[Apifyプランを選んでください](https://apify.com/pricing)。
 
 - 課金は配信したデータ行1件につき1回です。`diagnostics` の診断情報は無料です。
 - 開始、ポスト、エンゲージメントの種類、ページの料金はかかりません。

@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & altro, da 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · **Italiano**
 
+Xquik richiede un [piano Apify a pagamento](https://apify.com/pricing). Le
+esecuzioni sul piano gratuito restituiscono solo un avviso e 0 elementi estratti
+o generati.
+
 Xquik è il servizio di scraping X (Twitter) più veloce & economico al mondo, con
 i dati X più completi. X (Twitter) Tweet Classifier di Xquik risponde alle tue
 domande su ogni post. Chiedi etichette, punteggi o risposte sì/no. La maggior
@@ -137,12 +141,6 @@ sentiment & sentiment di mercato. Le domande personalizzate li sostituiscono.
 
 ## Come classificare i tweet con domande personalizzate
 
-Non usi ancora Apify?
-[Crea prima un account gratuito](https://console.apify.com/sign-up?fpr=xquik).
-Il piano gratuito non richiede carta di credito & offre $5 da spendere ogni
-mese. A $0.0003 per post analizzato, $5 coprono fino a 16.000 post analizzati,
-senza contare l'uso della piattaforma. Poi torna qui & premi Try for free.
-
 1. Aggiungi URL dei post, termini di ricerca, nomi utente dei profili o ID dei
    post.
 2. Imposta `maxItems` & i filtri di estrazione che servono al tuo task.
@@ -218,7 +216,7 @@ token o chiavi. Il prezzo copre fino a 8 domande & 64.000 byte di contesto per
 post. Ogni definizione di domanda può usare fino a 8.000 byte.
 
 Per volumi maggiori,
-[scegli un piano Apify](https://apify.com/pricing?fpr=xquik) con più uso
+[scegli un piano Apify](https://apify.com/pricing) con più uso
 prepagato.
 
 I filtri di estrazione & la deduplicazione agiscono prima dell'analisi. Non

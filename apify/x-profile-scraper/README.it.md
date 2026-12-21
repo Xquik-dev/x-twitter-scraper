@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & altro, da 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · **Italiano**
 
+Xquik richiede un [piano Apify a pagamento](https://apify.com/pricing). Le
+esecuzioni sul piano gratuito restituiscono solo un avviso e 0 elementi estratti
+o generati.
+
 Xquik è il servizio di scraping X (Twitter) più veloce & economico al mondo, con
 i dati X più completi. X Profile Scraper di Xquik raccoglie profili, post,
 risposte, media & follower di qualsiasi nome utente. La maggior parte degli
@@ -189,12 +193,6 @@ o blocchi un account.
 
 ## Come uso X Profile Scraper per estrarre i dati dei profili?
 
-Non usi ancora Apify?
-[Crea prima un account gratuito](https://console.apify.com/sign-up?fpr=xquik).
-Il piano gratuito non richiede carta di credito & offre $5 da spendere ogni
-mese. A $0.00015 per riga, $5 coprono fino a 33.000 righe, senza contare l'uso
-della piattaforma. Poi torna qui & premi Try for free.
-
 Segui questi passaggi in Apify Console.
 
 1. Apri un [esempio di task](#esempi-di-task) o la scheda Input.
@@ -317,13 +315,12 @@ corrispondente. Modifica un task prima di avviarlo.
 
 ## Quanto costa estrarre i profili di X?
 
-X Profile Scraper di Xquik costa $0.00015 per riga consegnata su ogni piano
-Apify. Apify fattura a parte il tuo uso della piattaforma. Xquik applica un
+X Profile Scraper di Xquik costa $0.00015 per riga consegnata su ogni piano Apify a pagamento. Apify fattura a parte il tuo uso della piattaforma. Xquik applica un
 addebito per ogni riga di dati consegnata. La diagnostica nell'output
 `diagnostics` è gratuita.
 
 Per volumi maggiori,
-[scegli un piano Apify](https://apify.com/pricing?fpr=xquik) con più uso
+[scegli un piano Apify](https://apify.com/pricing) con più uso
 prepagato.
 
 - Non ti serve un abbonamento Xquik.

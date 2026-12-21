@@ -6,6 +6,9 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X Tweet Scraper는 50개 이상의 필터로
 게시물, 답글, 프로필, 리스트 & 검색 결과를 수집합니다. 공개 벤치마크가 입증하듯
@@ -14,7 +17,7 @@ Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서�
 필터링이나 중복 제거 전에 요금을 부과합니다. Xquik은 필터에 맞고 중복되지 않은
 결과를 전달했을 때만 요금을 받습니다.
 
-Twitter API 대신 Twitter 트윗을 **모든 Apify 요금제에서 전달된 결과 1개당
+Twitter API 대신 Twitter 트윗을 **모든 Apify 유료 요금제에서 전달된 결과 1개당
 $0.00015부터** 스크랩하세요. Apify 플랫폼 사용료는 Apify가 따로 청구합니다. X
 로그인은 필요 없고, 시작 요금이나 쿼리 요금도 없습니다. Xquik이 만들었습니다.
 
@@ -216,12 +219,6 @@ Xquik의 X Tweet Scraper는 게시물, 참여 지표, 공개 작성자 프로필
 제거합니다. raw 출력에서도 제거합니다.
 
 ## X Tweet Scraper로 게시물 데이터를 스크랩하려면 어떻게 하나요?
-
-Apify가 처음인가요? 먼저
-[무료 계정을 만드세요](https://console.apify.com/sign-up?fpr=xquik). 무료
-요금제는 신용카드가 필요 없고 매달 쓸 수 있는 $5를 줍니다. 행 1개당
-$0.00015이므로 $5면 플랫폼 사용료를 빼고 최대 33,000행을 받을 수 있습니다. 그런
-다음 여기로 돌아와 Try for free를 누르세요.
 
 Apify Console에서 다음 단계를 따르세요.
 
@@ -539,12 +536,12 @@ raw 출력은 모든 중첩 단계에 `fieldStyle`을 적용합니다. 예를 �
 
 ## 게시물 스크랩 비용은 얼마인가요?
 
-Xquik의 X Tweet Scraper는 모든 Apify 요금제에서 전달된 행 1개당 $0.00015입니다.
+Xquik의 X Tweet Scraper는 모든 Apify 유료 요금제에서 전달된 행 1개당 $0.00015입니다.
 Apify 플랫폼 사용료는 Apify가 따로 청구합니다. Xquik은 전달된 데이터 행 1개마다
 한 번 과금합니다. 진단은 `diagnostics` 출력에서 무료로 제공합니다.
 
 더 많이 수집하려면 선불 사용량이 더 많은
-[Apify 요금제를 고르세요](https://apify.com/pricing?fpr=xquik).
+[Apify 요금제를 고르세요](https://apify.com/pricing).
 
 - Xquik 구독은 필요 없습니다.
 - 별도의 시작 요금이나 쿼리 요금이 없습니다. URL & 단건 게시물 조회에도 요금이

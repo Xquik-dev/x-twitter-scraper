@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X Account Location Scraper 查询 X 账号的所在地，不需要 X 登录。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付、不重复且符合过滤条件的结果收费。
 
 粘贴用户名、个人资料 URL 或用户 ID，1 次运行即可拿到每个账号在 X 上的“账号所在地”标签。这个标签是 X 尽力为账号给出的国家或地区。它不是国籍、居住地或确切位置。你需支付**每个已交付行 $0.00015**，Apify 另行收取平台使用费。
@@ -85,8 +87,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 - 完整的公开个人资料，包含名称、简介、各项计数、认证状态、日期&图片。
 
 ## 如何查询 X 账号的所在地
-
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每个账号 $0.00015 计算，不算平台用量，$5 最多可支付 33,000 个账号。然后回到这里&点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X Account Location Scraper。
 2. 把用户名、个人资料 URL 或用户 ID 粘贴到 `twitterHandles` 中。
@@ -198,9 +198,9 @@ X 根据汇总的账号访问 IP 推断 `accountBasedIn`。这个标签不代表
 
 ## 查询 X 账号所在地要花多少钱？
 
-所有 Apify 套餐的价格都是每个已交付行 $0.00015。Apify 另行收取你的平台使用费。
+所有 Apify 付费套餐的价格都是每个已交付行 $0.00015。Apify 另行收取你的平台使用费。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 - 每个已交付的数据行收费 1 次。`diagnostics` 中的诊断信息免费。
 - 没有启动费或查询费。

@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquikの利用には[Apifyの有料プラン](https://apify.com/pricing)が必要です。無料プランでの実行では案内のみが返され、取得または生成されるアイテムは0件です。
+
 Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービスで、最も網羅的なXデータを提供します。XquikのX Profile Scraperは、任意のユーザー名について、プロフィール、ポスト、返信、メディア&フォロワーを収集します。他のApify Actorの多くは、フィルタリングや重複排除の前に課金します。Xquikが課金するのは、配信した結果のうち、重複がなくフィルター条件に合うものだけです。
 
 Twitterアカウントをまとめて調べ、Xアカウントなしでプロフィールを読めます。ユーザー名、ID、URLから、Xのプロフィール、ポスト、返信、メディア&フォロワーをスクレイピングします。料金は**配信された行1件につき$0.00015**で、プラットフォームの利用料はApifyが別途請求します。X APIキーもログインも不要です。
@@ -157,8 +159,6 @@ XquikのX Profile Scraperは、ユーザー名、数値のユーザーID、プ�
 
 ## X Profile Scraperでプロフィールデータをスクレイピングするには？
 
-Apifyを初めて使いますか？まず[無料アカウントを作成してください](https://console.apify.com/sign-up?fpr=xquik)。無料プランはクレジットカード不要&毎月$5分を使えます。1行あたり$0.00015なので、プラットフォーム利用料を別にすると、$5で最大33,000行分をまかなえます。その後、このページに戻ってTry for freeを押してください。
-
 Apify Consoleで次の手順に従ってください。
 
 1. [タスクの例](#タスクの例)かInputタブを開きます。
@@ -268,9 +268,9 @@ Apify Consoleで次の手順に従ってください。
 
 ## Xのプロフィールのスクレイピングにはいくらかかりますか？
 
-XquikのX Profile Scraperは、どのApifyプランでも配信された行1件につき$0.00015です。プラットフォームの利用料は、Apifyが別途請求します。Xquikの課金は、配信したデータ行1件につき1回です。`diagnostics` 出力の診断情報は無料です。
+XquikのX Profile Scraperは、すべてのApify有料プランで配信された行1件につき$0.00015です。プラットフォームの利用料は、Apifyが別途請求します。Xquikの課金は、配信したデータ行1件につき1回です。`diagnostics` 出力の診断情報は無料です。
 
-より多くの量が必要なら、前払いの利用枠が多い[Apifyプランを選んでください](https://apify.com/pricing?fpr=xquik)。
+より多くの量が必要なら、前払いの利用枠が多い[Apifyプランを選んでください](https://apify.com/pricing)。
 
 - Xquikのサブスクリプションは不要です。
 - 開始、プロフィール、クエリの料金は別途かかりません。

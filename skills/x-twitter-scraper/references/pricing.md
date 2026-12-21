@@ -61,6 +61,7 @@ searches, failed calls, and filtered-out or duplicate rows cost 0 credits.
 
 ## Apify Actors
 
-Each Actor costs $0.00015 per delivered result on every Apify
+Each Actor costs $0.00015 per delivered result on every paid Apify
 plan. Monitor Actors cost $0.0045 per monitor hour.
-Apify bills platform use separately.
+Apify bills platform use separately. Free-plan runs return only a notice and 0
+scraped or generated items.

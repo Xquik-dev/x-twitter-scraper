@@ -6,6 +6,9 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik을 사용하려면 [Apify 유료 요금제](https://apify.com/pricing)가 필요합니다.
+무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
+
 Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서비스이며, 가장
 완전한 X 데이터를 제공합니다. Xquik의 X Jobs Scraper는 X에 올라온 채용 공고를
 급여, 지원 링크 & 전체 설명과 함께 수집합니다. 다른 Apify Actor는 대부분
@@ -82,12 +85,6 @@ Xquik은 세계에서 가장 빠르고 저렴한 X(Twitter) 스크레이퍼 서�
 - 모든 행에 검색 정보 표시.
 
 ## X 채용 공고 스크랩 방법
-
-Apify가 처음인가요? 먼저
-[무료 계정을 만드세요](https://console.apify.com/sign-up?fpr=xquik). 무료
-요금제는 신용카드가 필요 없고 매달 쓸 수 있는 $5를 줍니다. 공고 1개당
-$0.00015이므로 $5면 플랫폼 사용료를 빼고 공고를 최대 33,000개 받을 수 있습니다.
-그런 다음 여기로 돌아와 Try for free를 누르세요.
 
 1. Apify Console에서 Xquik의 X Jobs Scraper를 여세요.
 2. `searchTerms`에 직무명이나 기술을, 또는 `startUrls`에 채용 공고 URL을
@@ -221,11 +218,11 @@ Xquik의 X Jobs Scraper는 값을 지어내지 않습니다.
 
 ## X 채용 공고 스크랩 비용은 얼마인가요?
 
-모든 Apify 요금제에서 전달된 행 1개당 $0.00015입니다. Apify 플랫폼 사용료는
+모든 Apify 유료 요금제에서 전달된 행 1개당 $0.00015입니다. Apify 플랫폼 사용료는
 Apify가 따로 청구합니다.
 
 더 많이 수집하려면 선불 사용량이 더 많은
-[Apify 요금제를 고르세요](https://apify.com/pricing?fpr=xquik).
+[Apify 요금제를 고르세요](https://apify.com/pricing).
 
 - 전달된 데이터 행 1개마다 한 번 과금합니다. 진단은 `diagnostics`에서 무료로
   제공합니다.

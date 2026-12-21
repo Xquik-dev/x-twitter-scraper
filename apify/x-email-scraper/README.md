@@ -1,7 +1,3 @@
-[![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
-[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
-with Claude Code, Codex, Cursor & more, from 6:07.
-
 **English** ·
 [Español](https://github.com/Xquik-dev/x-twitter-scraper/blob/master/apify/x-email-scraper/README.es.md)
 ·
@@ -19,21 +15,28 @@ with Claude Code, Codex, Cursor & more, from 6:07.
 ·
 [Italiano](https://github.com/Xquik-dev/x-twitter-scraper/blob/master/apify/x-email-scraper/README.it.md)
 
-Xquik is the world's fastest & cheapest X (Twitter) scraper service with the
-most complete X data. Xquik's X Email Scraper gets the emails accounts publish
-on their own X profiles, with no X login. Most other Apify Actors charge before
-filtering or deduplicating. Xquik charges only for delivered, unique,
-filter-matching results.
+Xquik requires a [paid Apify plan](https://apify.com/pricing). Free-plan runs
+return only a notice and 0 scraped or generated items.
 
-Paste usernames, scan an account's followers or search X users, & get every
-profile that publishes an email, with the email first. A profile without an
-email is not delivered & costs nothing. You pay **$0.00015 per delivered row**,
-& Apify bills platform usage separately.
+[![Framer connects Xquik MCP to coding agents](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367)
+with Claude Code, Codex, Cursor & more, from 6:07.
+
+Xquik is the world's fastest & cheapest X (Twitter) scraper service with the
+most complete X data. Xquik's X (Twitter) Email Scraper gets emails accounts
+publish on X (Twitter) profiles. You need no X account. Most other Apify Actors
+charge before filtering or deduplicating. Xquik charges only for delivered,
+unique, filter-matching results.
+
+Use this X (Twitter) email finder & Twitter email scraper for Twitter lead
+generation. Paste usernames, scan followers or search Twitter users for profiles
+with public emails. Profiles without an email cost nothing. You pay **$0.00015
+per delivered row**, & Apify bills platform usage separately.
 
 > Xquik is an independent third-party service. Not affiliated with X Corp.
 > "Twitter" and "X" are trademarks of X Corp.
 
-## Why use X Email Scraper?
+## Why use X (Twitter) Email Scraper?
 
 - **Emails from whole audiences.** Scan an account's followers or following &
   keep profiles with an email. `maxScan` sets how many profiles each scan reads.
@@ -101,7 +104,7 @@ email is not delivered & costs nothing. You pay **$0.00015 per delivered row**,
 - Every field X shows is served, left out on purpose or proven absent.
 - Xquik tests every read live against X.
 
-## What data can X Email Scraper extract?
+## What data can X (Twitter) Email Scraper extract?
 
 - The first email the profile publishes, lowercased.
 - That email's domain & the profile field that holds it, which is the bio, name
@@ -113,22 +116,16 @@ email is not delivered & costs nothing. You pay **$0.00015 per delivered row**,
   GitHub or Telegram.
 - The full public profile, with name, bio, counts, verification, dates & images.
 
-## How to get emails from X profiles
+## How to get emails with this Twitter email finder
 
-New to Apify?
-[Create a free account](https://console.apify.com/sign-up?fpr=xquik) first. The
-free plan needs no credit card & gives $5 to spend each month. At $0.00015 per
-profile, $5 pays for up to 33,000 profiles before platform usage. Then come back
-here & press Try for free.
-
-1. Open Xquik's X Email Scraper in Apify Console.
+1. Open Xquik's X (Twitter) Email Scraper in Apify Console.
 2. Paste usernames, profile URLs or user IDs into `twitterHandles`, or add
    `searchTerms`.
 3. Turn on `expandFollowers` to scan each account's followers instead.
 4. Set `maxItems` to cap delivered rows, then click Start.
 5. Download the dataset as JSON, CSV or Excel, or use the Apify API.
 
-You enter no X login or API key at any step.
+You need no X account or API key at any step.
 
 ## Input
 
@@ -156,8 +153,8 @@ email. `expansionRelation` picks `Followers` or `Following`.
 }
 ```
 
-`searchTerms` searches X users by name, username or bio words. Each term is 1
-search.
+`searchTerms` searches X (Twitter) users by name, username or bio words. Each
+term is 1 search.
 
 ```json
 {
@@ -187,8 +184,9 @@ every run.
 
 ### Migrate from another email Actor
 
-Paste the input you already use. Xquik's X Email Scraper reads these field names
-of other Actors. Each line names their fields, then the field they map to.
+Paste the input you already use. Xquik's X (Twitter) Email Scraper reads these
+field names of other Actors. Each line names their fields, then the field they
+map to.
 
 - `requireEmail` needs no field. Every delivered profile publishes an email.
 - `requireWebsite` maps to `hasWebsite`. It keeps a profile with any link in its
@@ -213,7 +211,8 @@ Each profile that publishes an email is 1 dataset row. The contact details come
 first, in `email`, `emailDomain`, `emailSource` & `contactInfo`. The full public
 profile follows, with `id`, `username`, `name`, `description`, `followers`,
 `following`, `verified`, `verifiedType`, `createdAt`, `profilePicture` & more.
-Missing source fields stay absent. Xquik's X Email Scraper invents no values.
+Missing source fields stay absent. Xquik's X (Twitter) Email Scraper invents no
+values.
 
 Examples use sample values. Results reflect live data. A row looks like this.
 
@@ -275,13 +274,12 @@ A phone number appears only when the profile writes it in a form that can be
 nothing else. A WhatsApp link or a number that starts with + qualifies. A year,
 a count or a price is never read as a phone number.
 
-## How much does it cost to get emails from X profiles?
+## How much does it cost to get emails from Twitter profiles?
 
-Every Apify plan costs $0.00015 per delivered row. Apify bills your platform
-usage separately.
+You pay $0.00015 per delivered row. Apify bills your platform usage separately.
 
-For more volume, [pick an Apify plan](https://apify.com/pricing?fpr=xquik) with
-more prepaid usage.
+For more volume, [pick an Apify plan](https://apify.com/pricing) with more
+prepaid usage.
 
 - One charge per delivered data row. Diagnostics are free in `diagnostics`.
 - No start or lookup fee.
@@ -295,15 +293,15 @@ bounds that time.
 
 ## Limits & recovery
 
-Xquik's X Email Scraper reads many accounts, lists & searches in 1 run.
-Delivered rows & progress survive an Apify restart. The Actor adds no time limit
-of its own. It respects any Apify timeout you set.
+Xquik's X (Twitter) Email Scraper reads many accounts, lists & searches in 1
+run. Delivered rows & progress survive an Apify restart. The Actor adds no time
+limit of its own. It respects any Apify timeout you set.
 
-The run status names the accounts X has no match for & says to check the handle,
-ID or URL. It also names suspended accounts. Interrupted extraction writes a
-free `partial` diagnostic. Available results stay intact. Read
-`availableResults`, `failedTargets`, `retryable` & `nextAction` before you
-retry. A successful Actor exit confirms delivery, not complete extraction.
+The run status names missing accounts & says to check the handle, ID or URL. It
+also names suspended accounts. Interrupted extraction writes a free `partial`
+diagnostic. Available results stay intact. Read `availableResults`,
+`failedTargets`, `retryable` & `nextAction` before you retry. A successful Actor
+exit confirms delivery, not complete extraction.
 
 The run status names every cause of an early stop. `stopCauses` lists each cause
 with its own `message`, `retryable` & `nextAction`. The causes are `scan_limit`,
@@ -318,68 +316,68 @@ lists in `scanLimitedTargets`.
 
 ## Related Xquik Actors
 
-Every Xquik Actor shares the same extraction engine, filter-first billing &
-diagnostics. Pick the one that matches the data you need.
+Choose the Actor that returns the data you need.
 
-- [X Tweet Scraper](https://apify.com/xquik/x-tweet-scraper) scrapes tweets from
-  searches, profile timelines, Lists & tweet IDs with 50+ filters & flat
-  exports. Use it when you need tweet data without analysis. From $0.00015 per
-  row.
-- [X Profile Scraper](https://apify.com/xquik/x-profile-scraper) scrapes
-  profiles plus their posts, replies, media & followers from handles, IDs or
-  URLs. Use it when you start from accounts rather than searches. From $0.00015
+- [X (Twitter) Tweet Scraper](https://apify.com/xquik/x-tweet-scraper) scrapes
+  tweets from searches, profile timelines, Lists & tweet IDs with 50+ filters &
+  flat exports. Use it when you need tweet data without analysis. From $0.00015
   per row.
-- [X Reply Scraper](https://apify.com/xquik/x-reply-scraper) scrapes replies,
-  comments & whole conversations under posts with 25+ filters. Use it when you
-  need the discussion beneath tweets. From $0.00015 per row.
-- [X Engagement Scraper](https://apify.com/xquik/x-engagement-scraper) scrapes
-  replies, quotes, retweeters & threads for post URLs or IDs in bulk. Use it
-  when you measure who engaged with posts. From $0.00015 per row.
-- [X Quote Tweets Scraper](https://apify.com/xquik/x-quote-tweets-scraper)
+- [X (Twitter) Profile Scraper](https://apify.com/xquik/x-profile-scraper)
+  scrapes profiles plus their posts, replies, media & followers from handles,
+  IDs or URLs. Use it when you start from accounts rather than searches. From
+  $0.00015 per row.
+- [X (Twitter) Reply Scraper](https://apify.com/xquik/x-reply-scraper) scrapes
+  replies, comments & whole conversations under posts with 25+ filters. Use it
+  when you need the discussion beneath tweets. From $0.00015 per row.
+- [X (Twitter) Engagement Scraper](https://apify.com/xquik/x-engagement-scraper)
+  scrapes replies, quotes, retweeters & threads for post URLs or IDs in bulk.
+  Use it when you measure who engaged with posts. From $0.00015 per row.
+- [X (Twitter) Quote Tweets Scraper](https://apify.com/xquik/x-quote-tweets-scraper)
   scrapes the quote tweets of posts with text, media, counts, authors & 11
   filters. Use it when you study who quoted posts & what they said. From
   $0.00015 per tweet.
-- [X Follower Scraper](https://apify.com/xquik/x-follower-scraper) scrapes
-  followers, following, List members, subscribers & Community members as profile
-  rows. Use it when you need audience or member lists. From $0.00015 per
+- [X (Twitter) Follower Scraper](https://apify.com/xquik/x-follower-scraper)
+  scrapes followers, following, List members, subscribers & Community members as
+  profile rows. Use it when you need audience or member lists. From $0.00015 per
   profile.
-- [X User Search Scraper](https://apify.com/xquik/x-user-search-scraper)
+- [X (Twitter) User Search Scraper](https://apify.com/xquik/x-user-search-scraper)
   searches users by handle, bio & location with follower, verification, age &
   location filters. Use it when you build account lists from search. From
   $0.00015 per profile.
-- [X Account Location Scraper](https://apify.com/xquik/x-account-location-scraper)
+- [X (Twitter) Account Location Scraper](https://apify.com/xquik/x-account-location-scraper)
   checks where accounts are based with X's "Account based in" label, "connected
   via" & username changes. Use it when you vet where accounts are based. From
   $0.00015 per account.
-- [X List Scraper](https://apify.com/xquik/x-list-scraper) scrapes List posts,
-  members & followers from List URLs or IDs. Use it when a curated List defines
-  your sources. From $0.00015 per row.
-- [X Community Scraper](https://apify.com/xquik/x-community-scraper) scrapes
-  Community info, posts, searches, members & moderators. Use it when your
-  sources are X Communities. From $0.00015 per row.
-- [X Space Scraper](https://apify.com/xquik/x-space-scraper) finds Spaces by
-  keyword & reads their titles, states, times, listener counts, hosts &
-  speakers. It also reads broadcasts by URL or ID. Use it when you track live
+- [X (Twitter) List Scraper](https://apify.com/xquik/x-list-scraper) scrapes
+  List posts, members & followers from List URLs or IDs. Use it when a curated
+  List defines your sources. From $0.00015 per row.
+- [X (Twitter) Community Scraper](https://apify.com/xquik/x-community-scraper)
+  scrapes Community info, posts, searches, members & moderators. Use it when
+  your sources are X Communities. From $0.00015 per row.
+- [X (Twitter) Space Scraper](https://apify.com/xquik/x-space-scraper) finds
+  Spaces by keyword & reads their titles, states, times, listener counts, hosts
+  & speakers. It also reads broadcasts by URL or ID. Use it when you track live
   audio & video on X. From $0.00015 per Space or broadcast.
-- [X Trends Scraper](https://apify.com/xquik/x-trends-scraper) scrapes real-time
-  trends by location with rank, volume, query & WOEID. Use it when you track
-  what is trending where. From $0.00015 per trend.
-- [X Jobs Scraper](https://apify.com/xquik/x-job-scraper) scrapes X job listings
-  by keyword, place, workplace, seniority & company, with salaries & apply
-  links. Use it when you collect job openings posted on X. From $0.00015 per
-  job.
-- [X Article Scraper](https://apify.com/xquik/x-article-scraper) scrapes
-  long-form X Articles as Markdown & text with covers, authors, dates & metrics.
-  Use it when you need article bodies, not tweets. From $0.00015 per article.
-- [X Media Downloader](https://apify.com/xquik/x-media-downloader) extracts or
-  stores photos, videos & GIFs from posts or profiles with MP4 & metadata
-  options. Use it when you need the media files themselves. From $0.00015 per
-  media row.
+- [X (Twitter) Trends Scraper](https://apify.com/xquik/x-trends-scraper) scrapes
+  real-time trends by location with rank, volume, query & WOEID. Use it when you
+  track what is trending where. From $0.00015 per trend.
+- [X (Twitter) Jobs Scraper](https://apify.com/xquik/x-job-scraper) scrapes X
+  job listings by keyword, place, workplace, seniority & company, with salaries
+  & apply links. Use it when you collect job openings posted on X. From $0.00015
+  per job.
+- [X (Twitter) Article Scraper](https://apify.com/xquik/x-article-scraper)
+  scrapes long-form X Articles as Markdown & text with covers, authors, dates &
+  metrics. Use it when you need article bodies, not tweets. From $0.00015 per
+  article.
+- [X (Twitter) Media Downloader](https://apify.com/xquik/x-media-downloader)
+  extracts or stores photos, videos & GIFs from posts or profiles with MP4 &
+  metadata options. Use it when you need the media files themselves. From
+  $0.00015 per media row.
 - [X (Twitter) Brand Monitoring with AI Analysis](https://apify.com/xquik/x-twitter-brand-monitoring)
   tracks brand mentions with AI relevance, sentiment & customer-experience
   answers & compares runs. Use it when you watch a brand over time. From $0.0003
   per analyzed tweet.
-- [X Tweet Sentiment Analysis with AI](https://apify.com/xquik/x-tweet-sentiment-analysis)
+- [X (Twitter) Tweet Sentiment Analysis with AI](https://apify.com/xquik/x-tweet-sentiment-analysis)
   labels attitude, intensity & sarcasm probability for every tweet with AI. Use
   it when you need general sentiment on any topic. From $0.0003 per analyzed
   tweet.
@@ -391,22 +389,22 @@ diagnostics. Pick the one that matches the data you need.
   labels news posts by format, source attribution & topic relevance with AI. Use
   it when you separate reporting from commentary. From $0.0003 per analyzed
   tweet.
-- [X Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)
+- [X (Twitter) Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)
   answers your own category, score & yes/no questions for every tweet with AI.
   Use it when the preset analyses do not fit your labels. From $0.0003 per
   analyzed tweet.
-- [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
+- [X (Twitter) Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)
   estimates a Viral Score from 0 to 100 & a verdict for every tweet from 8 AI
   trait answers. Use it when you study why tweets spread or flop. From $0.0003
   per analyzed tweet.
 - [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches every
-  new tweet, reply, quote, repost & profile change of accounts, usually in under
-  a second after X shows it, plus keyword tweets & follows. Use it when you need
-  alerts as soon as X shows a tweet. From $0.0045 per monitor-hour.
+  new tweet, reply, quote tweet, repost & profile change, usually under a second
+  after X shows it, plus keyword tweets & follows. Use it when you need alerts
+  as soon as X shows a tweet. From $0.0045 per monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  sends every new tweet, reply, quote & repost of accounts to a Discord channel
-  through its webhook, with no bot to host. Use it when you want an account's
-  tweets in a Discord channel. From $0.0045 per monitor-hour.
+  sends every new tweet, reply, quote tweet & repost to a Discord channel via
+  webhook, with no bot to host. Use it when you want an account's tweets in a
+  Discord channel. From $0.0045 per monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   tracks the tweets, deleted tweets, profile changes & follows of crypto
   accounts & KOLs, plus cashtag tweets. Use it when you act on what crypto
@@ -415,7 +413,7 @@ diagnostics. Pick the one that matches the data you need.
   tracks the new & lost followers of an account, & whom it follows or unfollows,
   with each account's full profile. Use it when you read an account's followers
   or follows as a signal. From $0.0045 per monitor-hour.
-- [X (Twitter) Post Tracker](https://apify.com/xquik/x-twitter-post-tracker)
+- [X (Twitter) Tweet Tracker](https://apify.com/xquik/x-twitter-post-tracker)
   records the views, likes, reposts, replies, quotes & bookmarks of chosen posts
   on each run, with the change since the last run. Use it when you track how
   posts perform over time. From $0.00015 per snapshot.
@@ -424,9 +422,9 @@ diagnostics. Pick the one that matches the data you need.
 
 Answers to common questions, then where to get help.
 
-### Do I need an X login or an API key?
+### Do I need an X account or an API key?
 
-No. Xquik's X Email Scraper needs no X login, API key or credentials. Every read
+No. Xquik's X (Twitter) Email Scraper needs no X account or API key. Every read
 runs on Xquik's infrastructure.
 
 ### Where do the emails come from?
@@ -451,11 +449,11 @@ with words such as booking, which keep far more rows.
 As many as you paste. A run can return 100,000 rows & more. Raise `maxItems`
 above the 1,000 the form starts with for a larger list.
 
-### Is it legal to collect emails from X profiles?
+### Is it legal to collect emails from Twitter profiles?
 
-Xquik's X Email Scraper requests public X fields. Results contain personal data.
-Confirm a lawful purpose, follow the privacy & email rules that apply to you &
-honor opt-outs. Ask qualified counsel when uncertain.
+Xquik's X (Twitter) Email Scraper requests public X fields. Results contain
+personal data. Confirm a lawful purpose, follow the privacy & email rules that
+apply to you & honor opt-outs. Ask qualified counsel when uncertain.
 
 ### Why did my run return no results?
 
@@ -469,7 +467,7 @@ The free `diagnostics` output appears when something needs attention. Its
 Yes. Use the Apify API or the Xquik REST API. The
 [API tab](https://apify.com/xquik/x-email-scraper/api) has Python, JavaScript &
 cURL examples. Apify [schedules](https://docs.apify.com/platform/schedules) run
-Xquik's X Email Scraper on a cron. Agents use
+Xquik's X (Twitter) Email Scraper on a cron. Agents use
 [Apify MCP](https://docs.apify.com/platform/integrations/mcp). Use `latest`
 unless you need an older build.
 

@@ -71,19 +71,21 @@ lh skill list --source market
 
 ### Codex
 
-Add the marketplace, install & confirm the plugin, then sign in.
+Add the marketplace, install & confirm the plugin, then add the MCP server with your API key.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-codex mcp login xquik
+export XQUIK_API_KEY="xq_your_api_key_here"
+codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
-The plugin adds the hosted MCP server as `xquik`. `codex mcp login xquik` opens
-your browser once to sign in. In the Codex app, select Authenticate instead. To
-use an API key, follow the [Codex API key
-steps](https://docs.xquik.com/mcp/overview#codex-api-key-authentication).
+The plugin adds the Skills and points Codex at `https://xquik.com/mcp`. Passing
+`--bearer-token-env-var XQUIK_API_KEY` lets Codex authenticate with your API key
+from `XQUIK_API_KEY` without storing the key in config files. Follow the [Codex
+API key steps](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)
+for details.
 
 ### Gemini CLI
 
@@ -117,7 +119,7 @@ Send that X (Twitter) API key in the `x-api-key` header. Then run this request.
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
 
-curl --get 'https://xquik.com/api/v1/x/tweets/search' \
+curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
   --data-urlencode 'language=en' \
@@ -177,7 +179,7 @@ Create a hosted checkout after explicit confirmation with a cryptographically ra
 
 ```bash
 idempotency_key=$(uuidgen | tr '[:upper:]' '[:lower:]')
-response=$(curl -sS -X POST https://xquik.com/api/v1/guest-wallets \
+response=$(curl -fsS -X POST https://xquik.com/api/v1/guest-wallets \
   -H "Content-Type: application/json" \
   -H "Idempotency-Key: $idempotency_key" \
   -d '{"amount_minor": 1000, "currency": "usd"}')
@@ -190,7 +192,7 @@ Share only `checkout_url` to complete payment, then poll `GET https://xquik.com/
 Once active, call `GET /api/v1/x/tweets/search`, timelines, and other eligible paid-read routes through the Bearer flow.
 
 ```bash
-curl --get 'https://xquik.com/api/v1/x/tweets/search' \
+curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "Authorization: Bearer ${XQUIK_GUEST_KEY}" \
   --data-urlencode 'q=machine learning' \
   --data-urlencode 'limit=10'
@@ -397,7 +399,8 @@ attachments. Read the [MCP setup guide](skills/xquik-mcp/references/mcp-setup.md
 ### CLI
 
 ```bash
-go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.3'
+npm install --global x-twitter-scraper-cli
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \
@@ -426,10 +429,11 @@ The [Xquik Actor](https://apify.com/xquik/x-tweet-scraper) accepts this input.
 }
 ```
 
-Run it in Apify Console or its API with an Apify account and token.
+Run it in Apify Console or its API with a paid Apify plan and token. Free-plan
+runs return only a notice and 0 scraped or generated items.
 
-Every Apify plan costs $0.00015 per delivered row. Platform use is separate.
-Filter diagnostic rows with `resultType !== "diagnostic"`.
+Every paid Apify plan costs $0.00015 per delivered row. Platform use is
+separate. Filter diagnostic rows with `resultType !== "diagnostic"`.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
 
@@ -451,13 +455,11 @@ reports 1 user's experience. It does not prove the same result for everyone.
 | X (Twitter) Tweet Scraper | "Good one. thank you" | intense_broker, 2026-04-11. [Source](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X (Twitter) Tweet Scraper | "Seems its the cheapest one and still better than all I used before" | furkkann1, 2026-04-11. [Source](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
 | X (Twitter) Tweet Scraper | "Amazing tools and pretty cheap" | citrine_owl, 2026-04-11. [Source](https://apify.com/xquik/x-tweet-scraper/reviews) | 5/5 |
-| X (Twitter) Followers Scraper | "thanks. Surely I ll subscribe when free usage is ended" | personable_detail, 2026-04-23. [Source](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X (Twitter) Followers Scraper | "thank you" | intense_broker, 2026-04-23. [Source](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X (Twitter) Followers Scraper | "using for my job. recommended" | furkkann1, 2026-04-23. [Source](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X (Twitter) Followers Scraper | "works well" | rural_washer, 2026-04-23. [Source](https://apify.com/xquik/x-follower-scraper/reviews) | 5/5 |
 | X (Twitter) Replies Scraper | "thank you. I got even more than I need :)" | Twittermartyr, 2026-07-31. [Source](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X (Twitter) Replies Scraper | "I ve been using many of the scrapers, I got better results with this one." | darthraper, 2026-07-31. [Source](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
-| X (Twitter) Replies Scraper | "Recommended. Thank you for the free usage, working." | furkkann1, 2026-07-31. [Source](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 | X (Twitter) Replies Scraper | "We are able to get much more replies comparing the other scrapers, thank you!" | Tovuk (Tovuk), 2026-07-31. [Source](https://apify.com/xquik/x-reply-scraper/reviews) | 5/5 |
 
 Apify lists every review, including lower ratings. Read all reviews of the X (Twitter) [Tweet](https://apify.com/xquik/x-tweet-scraper/reviews), [Followers](https://apify.com/xquik/x-follower-scraper/reviews) & [Replies](https://apify.com/xquik/x-reply-scraper/reviews) Scrapers.
@@ -470,7 +472,7 @@ Use direct reads for small pages. Use extractions for bounded datasets and file
 exports. Estimate the exact request before creating it.
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
+curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{
@@ -528,7 +530,7 @@ Active monitors check every second & cost 30 credits per hour.
 That price includes stored events & X (Twitter) webhook deliveries.
 
 ```bash
-curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
+curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --header 'content-type: application/json' \
   --data '{
@@ -648,7 +650,7 @@ Get qualified advice for regulated, sensitive, or unclear work.
 | [X (Twitter) API Kotlin SDK](https://github.com/Xquik-dev/x-twitter-scraper-kotlin) | `com.xquik.api:x-twitter-scraper-kotlin` |
 | [X (Twitter) API C# SDK for .NET](https://github.com/Xquik-dev/x-twitter-scraper-csharp) | `dotnet add package XTwitterScraper` |
 | [X (Twitter) API PHP SDK](https://github.com/Xquik-dev/x-twitter-scraper-php) | `composer require xquik/x-twitter-scraper` |
-| [X (Twitter) CLI](https://github.com/Xquik-dev/x-twitter-scraper-cli) | `go install github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@latest` |
+| [X (Twitter) CLI](https://github.com/Xquik-dev/x-twitter-scraper-cli) | `npm install --global x-twitter-scraper-cli` |
 | [Terraform provider for X API monitors](https://github.com/Xquik-dev/terraform-provider-x-twitter-scraper) | [Terraform Registry](https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper/latest) |
 | [TweetClaw, the OpenClaw Twitter plugin](https://github.com/Xquik-dev/tweetclaw) | `openclaw plugins install clawhub:@xquik/tweetclaw` |
 | [Hermes Agent Twitter plugin](https://github.com/Xquik-dev/hermes-tweet) | `hermes plugins install Xquik-dev/hermes-tweet --enable` |

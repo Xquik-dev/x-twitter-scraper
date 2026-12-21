@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X (Twitter) Follower Tracker 会显示你选择的账号新增和失去的关注者，以及它们关注或取消关注了谁。每条提醒都包含另一个账号的完整资料。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付且不重复的结果收费，在这里也只对监控运行的小时数收费。
 
 粘贴要追踪的账号，然后点击 Start。提醒会在运行之间送达。费用为**每个 monitor-hour $0.0045**。事件和提醒免费，Apify 另行收取平台使用费。
@@ -77,8 +79,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 - 每个事件都会写入本次运行的数据集和 1 个历史数据集。
 
 ## 如何追踪 Twitter 关注者
-
-监控需要 Apify 付费套餐。[选择套餐](https://apify.com/pricing?fpr=xquik)，然后回到这里点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X (Twitter) Follower Tracker。
 2. 把用户名粘贴到 `twitterHandles`。
@@ -166,7 +166,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 与它支付的监控小时数相比，每小时运行一次的定时调度产生的 Apify 用量很小。每隔几分钟运行一次会增加用量，但对提醒没有任何影响，因为提醒本来就在运行之间送达。
 
-监控需要 [Apify 付费套餐](https://apify.com/pricing?fpr=xquik)。在免费套餐中，运行不会启动监控，也不收费。它会改为显示你第一个账号最新的 5 条推文。
+监控需要 [Apify 付费套餐](https://apify.com/pricing)。在免费套餐中，运行不会启动监控，也不收费，仅返回一条提示（0 条数据）。
 
 ## 限制&恢复
 

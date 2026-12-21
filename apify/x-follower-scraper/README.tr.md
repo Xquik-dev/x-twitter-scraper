@@ -6,6 +6,10 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
+Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0 veri veya
+sonuç üretir.
+
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
 scraper hizmetidir. Xquik'in X Follower Scraper'ı takipçileri, takip edilenleri,
 liste üyelerini, aboneleri & topluluk üyelerini toplar. Herkese açık
@@ -18,7 +22,7 @@ edilen, benzersiz ve filtrene uyan sonuçlar için ücret alır.
 
 Twitter takipçi listesini takip edilenler, onaylı takipçiler, Liste üyeleri,
 Liste aboneleri & Topluluk üyeleriyle birlikte dışa aktar. Xquik'in X Follower
-Scraper'ı **her Apify planında teslim edilen profil başına $0.00015'ten
+Scraper'ı **her ücretli Apify planında teslim edilen profil başına $0.00015'ten
 başlar**. Apify, platform kullanımını ayrıca faturalandırır. X girişi gerekmez &
 Xquik başlatma veya sorgu ücreti de eklemez.
 
@@ -183,12 +187,6 @@ sessize alma, DM, bildirim & benzeri görüntüleyen bayraklarını kaldırır. 
 çıktı da bunları atar.
 
 ## X Follower Scraper ile takipçi verisini nasıl kazırım?
-
-Apify'da yeni misin? Önce
-[ücretsiz bir hesap oluştur](https://console.apify.com/sign-up?fpr=xquik).
-Ücretsiz plan kredi kartı istemez & her ay harcaman için $5 verir. Profil başına
-$0.00015 fiyatla $5, platform kullanımı hariç 33.000 profile kadar yeter. Sonra
-buraya dön & Try for free düğmesine bas.
 
 1. Apify Console'da Xquik'in X Follower Scraper'ını aç.
 2. Profil, Liste veya Topluluk URL'leri, X kullanıcı adları ya da sayısal ID'ler
@@ -405,14 +403,14 @@ veri kümesi görünümü var. Her görev gerçek bir kitle veya filtreyle açı
 
 ## X takipçilerini kazımak ne kadar tutar?
 
-Xquik'in X Follower Scraper'ı her Apify planında teslim edilen profil başına
+Xquik'in X Follower Scraper'ı her ücretli Apify planında teslim edilen profil başına
 $0.00015 tutar. Apify, platform kullanımını ayrıca faturalandırır. Xquik, teslim
 edilen her veri satırı için 1 kez ücret alır. Ayrı bir Xquik aboneliği gerekmez
 & Xquik başlatma ücreti eklemez. Başlatmalar, hedefler & ilişki seçimi ayrı bir
 sorgu ücreti eklemez. Bir takip kontrolü aynı fiyatla 1 satırdır.
 
 Daha fazla hacim için daha çok ön ödemeli kullanım içeren bir
-[Apify planı seç](https://apify.com/pricing?fpr=xquik).
+[Apify planı seç](https://apify.com/pricing).
 
 Tek bir çalıştırma birçok hedefi okuyabilir. Filtreler & tekilleştirme
 faturalamadan önce çalışır. Sınırlar, tekilleştirme & faturalama tüm hedeflerde

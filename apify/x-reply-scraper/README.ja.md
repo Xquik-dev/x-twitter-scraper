@@ -3,9 +3,11 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquikの利用には[Apifyの有料プラン](https://apify.com/pricing)が必要です。無料プランでの実行では案内のみが返され、取得または生成されるアイテムは0件です。
+
 Xquikは世界最速かつ最安値のX(Twitter)スクレイパーサービスで、最も網羅的なXデータを提供します。XquikのX Reply Scraperは、返信、コメント&会話全体を収集します。他のApify Actorの多くは、フィルタリングや重複排除の前に課金します。Xquikが課金するのは、**配信した結果のうち、重複がなくフィルター条件に合うもの**だけです。
 
-Twitterの返信&コメントを、どのApifyプランでも**配信された行1件につき$0.00015**でスクレイピングし、Xアカウントなしで読めます。ポストのURL、ポストID、プロフィールのURL、ユーザー名のいずれかを貼り付けてください。返信、会話、著者、エンゲージメント、エンティティ&メディアのURLをエクスポートできます。プラットフォームの利用料は、Apifyが別途請求します。Xへのログインは不要です。フィルターはデータセットへの書き込み前に適用されるので、支払うのは配信された行の分だけです。
+Twitterの返信&コメントを、すべてのApify有料プランで**配信された行1件につき$0.00015**でスクレイピングし、Xアカウントなしで読めます。ポストのURL、ポストID、プロフィールのURL、ユーザー名のいずれかを貼り付けてください。返信、会話、著者、エンゲージメント、エンティティ&メディアのURLをエクスポートできます。プラットフォームの利用料は、Apifyが別途請求します。Xへのログインは不要です。フィルターはデータセットへの書き込み前に適用されるので、支払うのは配信された行の分だけです。
 
 > Xquikは独立したサードパーティサービスです。X Corpとは提携していません。
 > 「Twitter」および「X」はX Corpの商標です。
@@ -140,8 +142,6 @@ XquikのX Reply Scraperは、公開の返信&コメントの会話を収集し�
 
 ## X Reply Scraperで返信をスクレイピングするには？
 
-Apifyを初めて使いますか？まず[無料アカウントを作成してください](https://console.apify.com/sign-up?fpr=xquik)。無料プランはクレジットカード不要&毎月$5分を使えます。1行あたり$0.00015なので、プラットフォーム利用料を別にすると、$5で最大33,000行分をまかなえます。その後、このページに戻ってTry for freeを押してください。
-
 1. ポストのURL、ポストID、プロフィールのURL、ユーザー名のいずれかを貼り付けます。
 2. `maxItems`、`scope` & ジョブに必要なフィルターを設定します。
 3. XquikのX Reply Scraperを実行し、データセットを開きます。
@@ -234,9 +234,9 @@ Apifyを初めて使いますか？まず[無料アカウントを作成して�
 
 ## Xの返信のスクレイピングにはいくらかかりますか？
 
-XquikのX Reply Scraperは、どのApifyプランでも配信された行1件につき$0.00015です。プラットフォームの利用料は、Apifyが別途請求します。
+XquikのX Reply Scraperは、すべてのApify有料プランで配信された行1件につき$0.00015です。プラットフォームの利用料は、Apifyが別途請求します。
 
-より多くの量が必要なら、前払いの利用枠が多い[Apifyプランを選んでください](https://apify.com/pricing?fpr=xquik)。
+より多くの量が必要なら、前払いの利用枠が多い[Apifyプランを選んでください](https://apify.com/pricing)。
 
 Xquikの課金は、配信したデータ行1件につき1回です。フィルターや重複排除で除いた返信には料金がかかりません。`diagnostics` の診断レコードは無料です。開始、URL、クエリ、ページ送り、フィルターの料金はかかりません。
 
@@ -573,7 +573,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 ```bash
 actor=xquik~x-reply-scraper
-curl "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
+curl -fsS "https://api.apify.com/v2/acts/$actor/run-sync-get-dataset-items" \
   -X POST \
   -H "Authorization: Bearer <APIFY_API_TOKEN>" \
   -H "Content-Type: application/json" \

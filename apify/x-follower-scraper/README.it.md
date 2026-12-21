@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & altro, da 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · **Italiano**
 
+Xquik richiede un [piano Apify a pagamento](https://apify.com/pricing). Le
+esecuzioni sul piano gratuito restituiscono solo un avviso e 0 elementi estratti
+o generati.
+
 Xquik è il servizio di scraping X (Twitter) più veloce & economico al mondo, con
 i dati X più completi. X Follower Scraper di Xquik raccoglie follower,
 following, membri delle liste, abbonati & membri delle community. I benchmark
@@ -17,8 +21,7 @@ consegnati, unici e conformi ai filtri.
 
 Esporta una lista di follower di Twitter con following, follower verificati,
 membri delle liste, abbonati alle liste & membri delle community. X Follower
-Scraper di Xquik costa **da $0.00015 per profilo consegnato su ogni piano
-Apify**. Apify fattura a parte l'uso della piattaforma. Non ti serve il login a
+Scraper di Xquik costa **da $0.00015 per profilo consegnato su ogni piano Apify a pagamento**. Apify fattura a parte l'uso della piattaforma. Non ti serve il login a
 X & Xquik non aggiunge costi di avvio o per query.
 
 > Xquik è un servizio di terze parti indipendente. Non è affiliato a X Corp.
@@ -182,12 +185,6 @@ indicatori di chi guarda per follow, blocco, silenziamento, DM, notifiche &
 simili. Anche l'output raw li elimina.
 
 ## Come uso X Follower Scraper per estrarre i dati dei follower?
-
-Non usi ancora Apify?
-[Crea prima un account gratuito](https://console.apify.com/sign-up?fpr=xquik).
-Il piano gratuito non richiede carta di credito & offre $5 da spendere ogni
-mese. A $0.00015 per profilo, $5 coprono fino a 33.000 profili, senza contare
-l'uso della piattaforma. Poi torna qui & premi Try for free.
 
 1. Apri X Follower Scraper di Xquik in Apify Console.
 2. Aggiungi URL di profili, liste o community, nomi utente di X o ID numerici.
@@ -405,15 +402,14 @@ avviarlo.
 
 ## Quanto costa estrarre i follower di X?
 
-X Follower Scraper di Xquik costa $0.00015 per profilo consegnato su ogni piano
-Apify. Apify fattura a parte il tuo uso della piattaforma. Xquik applica un
+X Follower Scraper di Xquik costa $0.00015 per profilo consegnato su ogni piano Apify a pagamento. Apify fattura a parte il tuo uso della piattaforma. Xquik applica un
 addebito per ogni riga di dati consegnata. Non ti serve un abbonamento Xquik
 separato & Xquik non aggiunge costi di avvio. Avvii, target & scelta della
 relazione non aggiungono costi di query separati. Un controllo dei follow è 1
 riga allo stesso prezzo.
 
 Per volumi maggiori,
-[scegli un piano Apify](https://apify.com/pricing?fpr=xquik) con più uso
+[scegli un piano Apify](https://apify.com/pricing) con più uso
 prepagato.
 
 Un'esecuzione può leggere molti target. Filtri & rimozione dei duplicati

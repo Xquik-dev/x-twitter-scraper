@@ -6,6 +6,10 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
+Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0 veri veya
+sonuç üretir.
+
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
 scraper hizmetidir. Xquik'in X Tweet Viral Score Analyzer'ı her gönderiyi
 puanlar. Her birine bir Viral Score tahmini & bir karar ekler. Diğer Apify
@@ -147,12 +151,6 @@ görüntülenme öngörmez. X'in gönderileri nasıl sıraladığını da yenide
   tutar.
 
 ## Bir tweet'in viral puanı nasıl kontrol edilir
-
-Apify'da yeni misin? Önce
-[ücretsiz bir hesap oluştur](https://console.apify.com/sign-up?fpr=xquik).
-Ücretsiz plan kredi kartı istemez & her ay harcaman için $5 verir. Analiz edilen
-gönderi başına $0.0003 fiyatla $5, platform kullanımı hariç analiz edilen 16.000
-gönderiye kadar yeter. Sonra buraya dön & Try for free düğmesine bas.
 
 1. Arama terimleri, profil kullanıcı adları, gönderi URL'leri veya gönderi
    ID'leri ekle.
@@ -341,7 +339,7 @@ başına en fazla 8 soruyu & 64.000 bayt bağlamı kapsar. Her soru tanımı en 
 8.000 bayt olabilir.
 
 Daha fazla hacim için daha çok ön ödemeli kullanım içeren bir
-[Apify planı seç](https://apify.com/pricing?fpr=xquik).
+[Apify planı seç](https://apify.com/pricing).
 
 Veri çekme filtreleri & tekilleştirme analizden önce çalışır. Filtrelenen veya
 tekrarlanan satırlar için asla ödemezsin. Başarısız analizlerin, atlanan

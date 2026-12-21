@@ -3,6 +3,8 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X (Twitter) Post Tracker 会记录你所选帖子的公开计数。它不需要 X 登录。之后再运行一次，每一行都会显示变化。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付且不重复的结果收费。
 
 粘贴帖子 URL 或推文 ID。每次运行为每条帖子保存 1 行快照。一行包含当时的浏览量、点赞、转帖、回复、引用和书签数。它还包含自上一次快照以来和自第一次快照以来的变化。费用为**每个已交付快照 $0.00015**，Apify 另行收取平台使用费。
@@ -87,8 +89,6 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 - 通过 Apify 数据集导出 JSON、CSV、Excel、XML 和 RSS。
 
 ## 如何长期追踪 X 帖子数据
-
-第一次使用 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐无需信用卡，每月提供 $5 额度。按每个快照 $0.00015 计算，不含平台使用费，$5 最多可支付 33,000 个快照。然后回到这里，点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X (Twitter) Post Tracker。
 2. 把帖子 URL 或推文 ID 粘贴到 `tweetIds`。
@@ -230,9 +230,9 @@ Apify [定时调度](https://docs.apify.com/platform/schedules)按 cron 启动 A
 
 ## 追踪 X 帖子要花多少钱？
 
-所有 Apify 套餐都是每个已交付快照 $0.00015。Apify 另行收取你的平台使用费。
+所有 Apify 付费套餐都是每个已交付快照 $0.00015。Apify 另行收取你的平台使用费。
 
-需要更大用量时，[选择一个 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大用量时，[选择一个 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 - 每个已交付的快照行收费一次。`diagnostics` 中的诊断信息免费。
 - 没有启动费，读取之前的数据集也不收费。

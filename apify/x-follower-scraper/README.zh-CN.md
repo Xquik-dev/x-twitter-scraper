@@ -3,9 +3,11 @@
 
 [English](README.md) · [Español](README.es.md) · [Türkçe](README.tr.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
+
 Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X Follower Scraper 收集关注者、正在关注的账号、列表成员、订阅者&社群成员。公开基准测试证明，它是 10 个关注者 Actor 中最便宜&最快的。它的完整行字段数是各 Actor 中位数的 2.5 倍，详见[下方基准测试](#基准测试)。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付、不重复且符合过滤条件的结果收费。
 
-导出 Twitter 关注者列表，连同正在关注的账号、已认证关注者、列表成员、列表订阅者&社群成员。Xquik 的 X Follower Scraper **在所有 Apify 套餐上均为每条已交付个人资料 $0.00015 起**。Apify 另行收取平台使用费。你不需要登录 X，Xquik 也不收启动费或查询费。
+导出 Twitter 关注者列表，连同正在关注的账号、已认证关注者、列表成员、列表订阅者&社群成员。Xquik 的 X Follower Scraper **在所有 Apify 付费套餐上均为每条已交付个人资料 $0.00015 起**。Apify 另行收取平台使用费。你不需要登录 X，Xquik 也不收启动费或查询费。
 
 > Xquik 是独立的第三方服务，与 X Corp 无关联。
 > “Twitter”和“X”是 X Corp 的商标。
@@ -135,8 +137,6 @@ Xquik 的 X Follower Scraper 返回关注者、正在关注的账号、列表&�
 数据行从不包含仅对查看者可见的状态。Xquik 会移除关注、屏蔽、隐藏、私信、通知&类似的查看者标记。原始输出同样不含这些标记。
 
 ## 如何用 X Follower Scraper 抓取关注者数据？
-
-刚接触 Apify？先[创建免费账号](https://console.apify.com/sign-up?fpr=xquik)。免费套餐不需要信用卡&每月提供 $5 可用额度。按每条个人资料 $0.00015 计算，不算平台用量，$5 最多可支付 33,000 条个人资料。然后回到这里&点击 Try for free。
 
 1. 在 Apify Console 中打开 Xquik 的 X Follower Scraper。
 2. 添加个人资料、列表或社群 URL、X 用户名或数字 ID。
@@ -314,9 +314,9 @@ Xquik 的 X Follower Scraper 返回关注者、正在关注的账号、列表&�
 
 ## 抓取 X 关注者要花多少钱？
 
-Xquik 的 X Follower Scraper 在所有 Apify 套餐上都按每条已交付个人资料 $0.00015 收费。Apify 另行收取你的平台使用费。Xquik 对每个已交付的数据行收费 1 次。你不需要单独订阅 Xquik，Xquik 也不收启动费。启动、目标&关系选择都不另收查询费。关注检查按 1 行计费，价格相同。
+Xquik 的 X Follower Scraper 在所有 Apify 付费套餐上都按每条已交付个人资料 $0.00015 收费。Apify 另行收取你的平台使用费。Xquik 对每个已交付的数据行收费 1 次。你不需要单独订阅 Xquik，Xquik 也不收启动费。启动、目标&关系选择都不另收查询费。关注检查按 1 行计费，价格相同。
 
-需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing?fpr=xquik)，获得更多预付用量。
+需要更大的数据量时，请[选择 Apify 套餐](https://apify.com/pricing)，获得更多预付用量。
 
 1 次运行可以读取多个目标。过滤&去重在计费前完成。上限、去重&计费在所有目标之间都保持准确。
 

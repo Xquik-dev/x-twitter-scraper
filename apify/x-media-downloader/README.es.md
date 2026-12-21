@@ -6,6 +6,10 @@ con Claude Code, Codex, Cursor & más, desde el minuto 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik requiere un [plan de pago de Apify](https://apify.com/pricing). Las
+ejecuciones en el plan gratuito solo devuelven un aviso y 0 resultados extraídos
+o generados.
+
 Xquik es el servicio de scraping de X (Twitter) más rápido y económico del
 mundo, con los datos de X más completos. X Media Downloader de Xquik extrae o
 guarda fotos, videos & GIFs de posts & perfiles. La mayoría de los demás Actores
@@ -96,13 +100,6 @@ iniciar sesión.
 - Subtítulos de posts con video, con tiempos & texto completo.
 
 ## Cómo descargar contenido multimedia de X
-
-¿Recién llegas a Apify? Primero
-[crea una cuenta gratis](https://console.apify.com/sign-up?fpr=xquik). El plan
-gratuito no pide tarjeta de crédito & te da $5 para gastar cada mes. A $0.00015
-por fila de contenido multimedia, $5 alcanzan para hasta 33,000 filas de
-contenido multimedia, sin contar el uso de la plataforma. Luego vuelve aquí &
-haz clic en Try for free.
 
 1. Abre X Media Downloader de Xquik en Apify Console.
 2. Agrega nombres de usuario en `twitterHandles` o URLs de posts en `startUrls`.
@@ -220,10 +217,10 @@ ejecutan código & no cambian el precio.
 
 ## ¿Cuánto cuesta descargar contenido multimedia de X?
 
-En todos los planes de Apify, cada fila entregada cuesta $0.00015. Apify factura
+En todos los planes de pago de Apify, cada fila entregada cuesta $0.00015. Apify factura
 aparte tu uso de la plataforma.
 
-Para más volumen, [elige un plan de Apify](https://apify.com/pricing?fpr=xquik)
+Para más volumen, [elige un plan de Apify](https://apify.com/pricing)
 con más uso prepagado.
 
 - Un cobro por cada fila de datos entregada. Los diagnósticos son gratis en

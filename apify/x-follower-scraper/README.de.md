@@ -6,6 +6,10 @@ mit Claude Code, Codex, Cursor & mehr, ab Minute 6:07.
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 **Deutsch** · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik erfordert einen [kostenpflichtigen Apify-Plan](https://apify.com/pricing).
+Läufe im kostenlosen Plan liefern nur einen Hinweis und 0 gescrapte oder
+generierte Einträge.
+
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
 liefert die vollständigsten X-Daten. X Follower Scraper von Xquik sammelt
 Follower, gefolgte Accounts, Listenmitglieder, Abonnenten &
@@ -18,8 +22,7 @@ eindeutige Ergebnisse ab, die zu deinen Filtern passen.
 
 Exportiere eine Twitter-Follower-Liste mit gefolgten Accounts, verifizierten
 Followern, Listenmitgliedern, Listen-Abonnenten & Community-Mitgliedern. X
-Follower Scraper von Xquik kostet **ab $0.00015 pro geliefertem Profil auf jedem
-Apify-Plan**. Apify berechnet die Plattformnutzung separat. Du brauchst keinen
+Follower Scraper von Xquik kostet **ab $0.00015 pro geliefertem Profil auf jedem kostenpflichtigen Apify-Plan**. Apify berechnet die Plattformnutzung separat. Du brauchst keinen
 X-Login, & Xquik verlangt keine Start- oder Abfragegebühr.
 
 > Xquik ist ein unabhängiger Drittanbieter-Dienst. Nicht verbunden mit X Corp.
@@ -184,12 +187,6 @@ entfernt Betrachter-Flags wie Folgen, Blockieren, Stummschalten,
 Direktnachrichten, Mitteilungen & Ähnliches. Auch die Raw-Ausgabe verwirft sie.
 
 ## Wie scrape ich Follower-Daten mit X Follower Scraper?
-
-Neu bei Apify?
-[Erstelle zuerst einen kostenlosen Account](https://console.apify.com/sign-up?fpr=xquik).
-Der kostenlose Plan braucht keine Kreditkarte & gibt dir jeden Monat $5 zum
-Ausgeben. Bei $0.00015 pro Profil reichen $5 für bis zu 33.000 Profile, vor
-Abzug der Plattformnutzung. Komm dann hierher zurück & klicke auf Try for free.
 
 1. Öffne X Follower Scraper von Xquik in der Apify Console.
 2. Füge Profil-, Listen- oder Community-URLs, X-Nutzernamen oder numerische IDs
@@ -407,15 +404,14 @@ einem echten Filter. Passe ihn an, bevor du ihn startest.
 
 ## Was kostet es, X-Follower zu scrapen?
 
-X Follower Scraper von Xquik kostet $0.00015 pro geliefertem Profil auf jedem
-Apify-Plan. Apify berechnet deine Plattformnutzung separat. Xquik berechnet 1
+X Follower Scraper von Xquik kostet $0.00015 pro geliefertem Profil auf jedem kostenpflichtigen Apify-Plan. Apify berechnet deine Plattformnutzung separat. Xquik berechnet 1
 Gebühr pro geliefertem Datensatz. Du brauchst kein separates Xquik-Abonnement, &
 Xquik verlangt keine Startgebühr. Starts, Ziele & die Wahl der Beziehung kosten
 keine separate Abfragegebühr. Eine Follow-Prüfung ist 1 Datensatz zum selben
 Preis.
 
 Brauchst du mehr Volumen, dann
-[wähle einen Apify-Plan](https://apify.com/pricing?fpr=xquik) mit mehr
+[wähle einen Apify-Plan](https://apify.com/pricing) mit mehr
 vorausbezahlter Nutzung.
 
 1 Run kann viele Ziele lesen. Filter & Duplikatentfernung laufen vor der

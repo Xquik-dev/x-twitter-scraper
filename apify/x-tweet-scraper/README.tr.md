@@ -6,6 +6,10 @@
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) ·
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
 
+Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
+Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0 veri veya
+sonuç üretir.
+
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
 scraper hizmetidir. Xquik'in X Tweet Scraper'ı gönderileri, yanıtları,
 profilleri, Listeleri & aramaları 50'den fazla filtreyle toplar. Herkese açık
@@ -16,7 +20,7 @@ satırları, medyan Actor'ın 2 katı alan taşır. Diğer Apify Actor'larının
 filtrelemeden veya tekilleştirmeden önce ücret alır. Xquik yalnızca teslim
 edilen, benzersiz ve filtrene uyan sonuçlar için ücret alır.
 
-Twitter API alternatifi olarak Twitter gönderilerini **her Apify planında teslim
+Twitter API alternatifi olarak Twitter gönderilerini **her ücretli Apify planında teslim
 edilen sonuç başına $0.00015'ten başlayan fiyatla** kazı. Apify, platform
 kullanımını ayrıca faturalandırır. X girişi gerekmez & başlatma veya sorgu
 ücreti de ödemezsin. Xquik tarafından geliştirildi.
@@ -247,12 +251,6 @@ sessize alma, yer işareti, beğeni, yeniden gönderi, düzenleme izni & benzeri
 görüntüleyen bayraklarını kaldırır. Ham çıktı da bunları atar.
 
 ## X Tweet Scraper ile tweet verisini nasıl kazırım?
-
-Apify'da yeni misin? Önce
-[ücretsiz bir hesap oluştur](https://console.apify.com/sign-up?fpr=xquik).
-Ücretsiz plan kredi kartı istemez & her ay harcaman için $5 verir. Satır başına
-$0.00015 fiyatla $5, platform kullanımı hariç 33.000 satıra kadar yeter. Sonra
-buraya dön & Try for free düğmesine bas.
 
 Apify Console'da aşağıdaki adımları izle.
 
@@ -580,13 +578,13 @@ veri kümesi görünümü var. Her görev gerçek bir arama veya hedefle açıl�
 
 ## Tweet kazımak ne kadar tutar?
 
-Xquik'in X Tweet Scraper'ı her Apify planında teslim edilen satır başına
+Xquik'in X Tweet Scraper'ı her ücretli Apify planında teslim edilen satır başına
 $0.00015 tutar. Apify, platform kullanımını ayrıca faturalandırır. Xquik, teslim
 edilen her veri satırı için 1 kez ücret alır. Tanılamalar `diagnostics`
 çıktısında ücretsizdir.
 
 Daha fazla hacim için daha çok ön ödemeli kullanım içeren bir
-[Apify planı seç](https://apify.com/pricing?fpr=xquik).
+[Apify planı seç](https://apify.com/pricing).
 
 - Xquik aboneliği gerekmez.
 - Ayrı bir başlatma veya sorgu ücreti ödemezsin. URL'ler & tekil gönderi
