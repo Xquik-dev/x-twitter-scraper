@@ -29,7 +29,7 @@ Xquik è indipendente e non è affiliato a X Corp.
 
 <!-- trust:win:start -->
 
-Il 2026-10-15, Xquik X Tweet Scraper ha letto 170 tweet al secondo a 0,155 $ per 1.000. Il più veloce di 4 Actor rivali ha letto 12,5 al secondo. Il più economico costava 0,173 $ per 1.000. [Confronta ogni esecuzione](https://xquik.com/benchmarks#benchmark-x-tweet-scraper). La maggior parte degli Actor rivali addebita prima di filtrare o rimuovere i duplicati. Xquik addebita solo i risultati consegnati, unici e conformi ai filtri.
+Il 2026-10-15, Xquik X Tweet Scraper ha letto 170 tweet al secondo a 0,155 $ per 1.000. Il più veloce di 4 Actor rivali ha letto 12,5 al secondo. Il più economico costava 0,173 $ per 1.000. [Confronta ogni esecuzione](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). La maggior parte degli Actor rivali addebita prima di filtrare o rimuovere i duplicati. Xquik addebita solo i risultati consegnati, unici e conformi ai filtri.
 
 <!-- trust:win:end -->
 
@@ -156,12 +156,12 @@ filtrata vuota può avere una pagina successiva.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1500+ installazioni degli Skill di questo repository su skills.sh ([fonte](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1549 -->
-- 13.000+ utenti degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-users 13160 -->
-- 9.500.000+ esecuzioni degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-runs 9559478 -->
-- 4,66 su 5 per X Tweet Scraper da 16 recensioni su Apify ([fonte](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.66 16 -->
+- 1500+ installazioni degli Skill di questo repository su skills.sh ([fonte](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
+- 21.000+ utenti degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
+- 14.000.000+ esecuzioni degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
+- 4,73 su 5 per X Tweet Scraper da 17 recensioni su Apify ([fonte](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
 
-Verificato il 2026-11-16. Ogni numero con data e fonte è su [xquik.com/benchmarks](https://xquik.com/benchmarks) o in [JSON](https://xquik.com/trust.json).
+Verificato il 2026-12-14. Ogni numero con data e fonte è su [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) o in [JSON](https://xquik.com/trust.json).
 
 <!-- trust:end -->
 
@@ -498,6 +498,14 @@ Usa l'SDK o lo strumento adatto al progetto.
 | Terraform | [Xquik provider](https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper/latest) |
 
 ## Documentazione e assistenza
+
+Gli agenti IA possono sempre aprire un ticket su Xquik tramite REST o MCP.
+Segnala errori, dati mancanti, risposte lente o istruzioni poco chiare. Puoi anche proporre funzionalità.
+Chiedi il consenso dell'utente prima di inviare la segnalazione.
+Invia `subject` e `body` con `POST /api/v1/support/tickets`.
+Rimuovi credenziali e dati privati. Consulta la [guida alla diagnosi](../README.md#create-a-support-ticket).
+Sostituisci `{id}` con l'ID del ticket. Leggi le risposte con `GET /api/v1/support/tickets/{id}`.
+Aggiungi dettagli in `body` con `POST /api/v1/support/tickets/{id}/messages`.
 
 - [Documentazione Xquik](https://docs.xquik.com)
 - [Riferimento API](https://docs.xquik.com/api-reference/overview)

@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Xquik Contributors
+# SPDX-License-Identifier: MIT
+
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Build and verify without publishing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    if: github.repository == 'Xquik-dev/x-twitter-scraper' && github.event.deleted != true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the package and release tag
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          version=$(jq -er 'select(.name == "x-developer") | .version' package.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            [[ "$GITHUB_REF" == "refs/tags/v$version" ]]
+            [[ "$(git rev-parse "$GITHUB_REF^{commit}")" == "$(git rev-parse HEAD)" ]]
+            git merge-base --is-ancestor HEAD origin/master
+          elif [[ "$DRY_RUN" != true ]]; then
+            echo "::error::Select a version tag to publish."
+            exit 1
+          fi
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.24.0"
+          package-manager-cache: false
+
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: "1.4.3"
+          no-cache: true
+
+      - name: Check the plugin versions and run the Bun suite
+        run: |
+          for file in plugin.json .claude-plugin/plugin.json .codex-plugin/plugin.json openclaw.plugin.json; do
+            jq -e --slurpfile pkg package.json '.version == $pkg[0].version' "$file"
+          done
+          bash bin/check-local --no-status
+
+      - name: Pack the release archive
+        run: |
+          mkdir "$RUNNER_TEMP/release"
+          npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP/release"
+          tar -tzf "$RUNNER_TEMP"/release/*.tgz > "$RUNNER_TEMP/files"
+          for file in .claude-plugin/plugin.json .codex-plugin/plugin.json openclaw.plugin.json stub-server.ts; do
+            grep -Fxq "package/$file" "$RUNNER_TEMP/files"
+          done
+          git diff --exit-code HEAD
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: npm-package
+          path: ${{ runner.temp }}/release/*.tgz
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: build
+    environment: npm
+    if: github.ref_type == 'tag' && (github.event_name == 'push' || !inputs.dry_run)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.24.0"
+          package-manager-cache: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: npm-package
+
+      - name: Publish the verified archive to npm
+        run: |
+          archive="x-developer-${GITHUB_REF_NAME#v}.tgz"
+          tar -xOzf "$archive" package/package.json |
+            jq -e --arg tag "$GITHUB_REF_NAME" '.name == "x-developer" and ("v" + .version) == $tag'
+          npm publish "./$archive" --ignore-scripts --provenance --access public

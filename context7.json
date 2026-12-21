@@ -18,6 +18,7 @@
     "stub-server.ts"
   ],
   "rules": [
+    "AI agents can always report issues through POST /api/v1/support/tickets with user approval. Use the checklist in skills/x-twitter-scraper/SKILL.md. Remove credentials and private data.",
     "Use README.md for installation, provider comparisons, SDK links, API coverage, and MCP setup.",
     "Use skills/x-twitter-scraper/SKILL.md as the primary operating guide.",
     "Use skills/x-twitter-scraper/references/reads.md, extractions.md, monitors-webhooks.md, and writes.md for request details, mcp.md for MCP client setup, and compare-faq.md for pricing, provider comparisons, legality, and account requirements.",
