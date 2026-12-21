@@ -878,10 +878,11 @@ diagnostics. Pick the one that matches the data you need.
   scores every tweet from 0 to 100. It pairs that Viral Score with a verdict
   from 8 AI traits. Use it when you study why tweets spread or flop. From
   $0.0003 per analyzed tweet.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches new
-  tweets, replies, quotes, reposts & profile changes. It also tracks keyword
-  tweets & follows, usually within a second. Use it when you need alerts as soon
-  as X shows a tweet. From $0.0045 per monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches every
+  new tweet, reply, quote, repost & profile change. It usually catches each one
+  in under a second after X shows it. It also tracks keyword tweets & follows.
+  Use it when you need alerts as soon as X shows a tweet. From $0.0045 per
+  monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
   sends new tweets, replies, quotes & reposts to Discord. It delivers through
   your channel webhook with no bot to host. Use it when you want an account's
