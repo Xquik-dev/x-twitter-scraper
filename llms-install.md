@@ -39,6 +39,7 @@ file. If Cline cannot finish OAuth, use the
 | `docs` | Searches the Xquik documentation. |
 | `search` | Finds the right API operation for a task, with no API request. |
 | `execute` | Sends the API requests you confirm. |
+| `whoami` | Shows the Xquik account this connection uses. |
 
 ## Check the connection
 
