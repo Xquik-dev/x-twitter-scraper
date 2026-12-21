@@ -1,4 +1,4 @@
-# Write Routes
+# Write routes
 
 Writes act through an X account the user connected in the Xquik dashboard.
 Pass that account in `account` as a handle without `@` or an account ID.
@@ -13,7 +13,7 @@ Pass that account in `account` as a handle without `@` or an account ID.
   An effect reads like "a new post appears on @my_brand for its followers".
 - A post or reply costs 30 credits, plus 2 per started MB of media.
   Likes, reposts, follows, DMs & deletes cost 10 credits each.
-- A write that must sign in to your X account first adds 10 credits.
+- A write that signs in to your X account adds 10 credits.
   Xquik refunds them if the sign-in fails. It signs in when no working
   session exists or X rejects one. Name this possible fee in every preview.
 - Itemize each operation, lookups included, with rates, total credits &
@@ -63,7 +63,7 @@ Every write returns an action record with `status`, `terminal`,
 | Follow, unfollow | `POST`, `DELETE /x/users/{id}/follow` | `account` |
 | Remove follower | `POST /x/users/{id}/remove-follower` | `account` |
 | Send DM | `POST /x/dm/{userId}` | `account`, `text`, optional `media_ids` (1 ID) |
-| Upload media | `POST /x/media` | multipart `account`, `file` |
+| Upload media | `POST /x/media` | JSON `account`, `url`, or multipart `account`, `file` |
 | Update profile | `PATCH /x/profile` | `account`, optional `name`, `description`, `location`, `url` |
 | Avatar, banner | `PATCH /x/profile/avatar`, `/x/profile/banner` | multipart `account`, `file` |
 | Communities | `POST /x/communities`, `DELETE /x/communities/{id}`, `POST` or `DELETE /x/communities/{id}/join` | `account` |

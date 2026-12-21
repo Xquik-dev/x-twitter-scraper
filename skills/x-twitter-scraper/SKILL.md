@@ -52,14 +52,14 @@ metadata:
       - xquik.com
 ---
 
-# Xquik X (Twitter) Data API
+# Xquik X (Twitter) data API
 
 > Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 Xquik is the world's fastest and cheapest X Twitter scraper service with the
 most complete X data. One Xquik API key covers tweet reads, profile reads &
 23 extraction tools. It also covers monitors, webhooks, giveaway draws &
-connected X account actions. Visible reads need no X developer account
+connected X account actions. Public reads need no X (Twitter) developer account
 and no connected X account. Private reads and account actions need an X
 account connected in the Xquik dashboard.
 
@@ -127,14 +127,19 @@ task needs.
 ## Prices and limits
 
 - 1 credit costs $0.00015 at pay-as-you-go rates.
+- The first pay-as-you-go funding amount is $10. Unused credits carry over.
+- Starter plans cost $20/month with 140,000 monthly credits. Monthly plans
+  save up to 20%.
 - Reads bill 1 credit per returned tweet or profile. Filtered-out rows cost
   nothing.
+- Articles bill 5 credits per article.
 - Extractions bill 1 credit per returned tweet or profile, so $0.15 per 1,000.
   `POST /api/v1/extractions/estimate` prices a job for free.
 - An active monitor bills 30 credits per hour, so 720 a day. Pausing or
   deleting it stops the billing.
-- A post costs 30 credits. A like, repost, follow, DM, or delete costs 10.
-- A write that must sign in to your X account first adds 10 credits.
+- A post costs 30 credits, plus 2 per started MB of media.
+- A like, repost, follow, DM, or delete costs 10.
+- A write that signs in to your X account adds 10 credits.
   Xquik refunds them if the sign-in fails.
 - AI analysis bills 2 credits per analyzed post, so $0.0003. Posts without an
   analysis cost nothing.
