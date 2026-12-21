@@ -158,12 +158,12 @@ filtrata vuota può avere una pagina successiva.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1500+ installazioni degli Skill di questo repository su skills.sh ([fonte](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
-- 21.000+ utenti degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
-- 14.000.000+ esecuzioni degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
-- 4,73 su 5 per X Tweet Scraper da 17 recensioni su Apify ([fonte](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
+- 1500+ installazioni degli Skill di questo repository su skills.sh ([fonte](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
+- 24.000+ utenti degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-users 24645 -->
+- 16.000.000+ esecuzioni degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-runs 16180582 -->
+- 4,26 su 5 per X Tweet Scraper da 20 recensioni su Apify ([fonte](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-Verificato il 2026-12-14. Ogni numero con data e fonte è su [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) o in [JSON](https://xquik.com/trust.json).
+Verificato il 2026-12-21. Ogni numero con data e fonte è su [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) o in [JSON](https://xquik.com/trust.json).
 
 <!-- trust:end -->
 

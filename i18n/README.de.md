@@ -156,12 +156,12 @@ Eine gefilterte leere Seite kann trotzdem eine Folgeseite haben.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1.500+ Installationen der Skills dieses Repos auf skills.sh ([Quelle](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
-- 21.000+ Nutzer der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
-- 14.000.000+ Läufe der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
-- 4,73 von 5 für X Tweet Scraper aus 17 Apify-Bewertungen ([Quelle](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
+- 1.500+ Installationen der Skills dieses Repos auf skills.sh ([Quelle](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
+- 24.000+ Nutzer der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-users 24645 -->
+- 16.000.000+ Läufe der Scraper-Actors für X (Twitter) von Xquik auf Apify ([Quelle](https://apify.com/xquik)) <!-- trust:apify-runs 16180582 -->
+- 4,26 von 5 für X Tweet Scraper aus 20 Apify-Bewertungen ([Quelle](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-Geprüft am 2026-12-14. Jede Zahl mit Datum & Quelle steht auf [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) oder als [JSON](https://xquik.com/trust.json).
+Geprüft am 2026-12-21. Jede Zahl mit Datum & Quelle steht auf [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) oder als [JSON](https://xquik.com/trust.json).
 
 <!-- trust:end -->
 
