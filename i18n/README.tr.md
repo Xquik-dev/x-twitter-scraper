@@ -2,9 +2,9 @@
 
 # Xquik X (Twitter) scraper, Twitter API alternatifi ve MCP sunucusu
 
-[![Framer, Xquik ile kayan tweet şeridi yapıyor](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
-[Framer'ın Xquik scraper'larını Claude Code, Codex, Cursor & daha fazlasıyla nasıl kullandığını](https://youtu.be/4UOSpoOoC3Y?t=367)
-6:07'den itibaren izle.
+[![Framer, Xquik ile kayan tweet şeridi yapıyor](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)
+
+[Framer'ın Xquik scraper'larını Claude Code, Codex, Cursor ile nasıl kullandığını](https://youtu.be/4UOSpoOoC3Y?t=367) 6:07'den itibaren izleyin.
 
 Xquik'in X (Twitter) scraper hizmetiyle tweet ve gönderi arayabilirsiniz.
 Profilleri, takipçileri ve yanıtları REST, MCP, SDK, CLI, webhook ve Apify ile dışa aktarabilirsiniz.
@@ -96,14 +96,12 @@ gemini skills list
 
 ## İlk tweet aramasını yap
 
-Resmî bir X geliştirici hesabına ihtiyacınız yok. Desteklenen veri çekme
-işlemlerinde X hesabı bağlamanız veya kullanmanız da gerekmez. Xquik API anahtarı
-yeterlidir. Özel verileri okumak ve X'te işlem yapmak için bağlı bir X hesabı
-gerekir.
+Herkese açık okumalar için resmî X geliştirici hesabı veya X hesabı gerekmez.
+Xquik API anahtarı yeterlidir.
+X hesabını yalnızca yazma işlemleri ve özel uç noktalar için bağlayın.
 
-[Xquik panelinden](https://dashboard.xquik.com/en/account?tab=api-keys) bir API
-anahtarı oluşturun. Anahtarı `XQUIK_API_KEY` olarak saklayın. Ardından sonuç
-sayısı sınırlı bir tweet araması yapın.
+[Xquik panelinden](https://dashboard.xquik.com/tr/api-keys) bir API anahtarı oluşturun.
+Anahtarı `XQUIK_API_KEY` olarak saklayın ve sınırlı bir tweet araması yapın.
 
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
@@ -156,12 +154,12 @@ gelebilir.
 
 ## Karşılaştırmalar ve kullanım
 
-[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://skills.sh/xquik-dev/x-twitter-scraper)
+[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://www.skills.sh/xquik-dev/x-twitter-scraper)
 [![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://apify.com/xquik)
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- Bu deponun Skill'leri skills.sh'te 1.500+ kez kuruldu ([kaynak](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
+- Bu deponun Skill'leri skills.sh'te 1.500+ kez kuruldu ([kaynak](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
 - Xquik'in Apify'daki X (Twitter) scraper Actor'larını 21.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
 - Xquik'in Apify'daki X (Twitter) scraper Actor'ları 14.000.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
 - 4,73/5 puan, X Tweet Scraper için 17 Apify yorumundan ([kaynak](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
@@ -175,7 +173,7 @@ gelebilir.
 | İhtiyaç | Çözüm |
 | --- | --- |
 | Doğrudan okuma | Gönderi ID'si, bağlantı, kullanıcı adı veya sorgu gönderin. Yanıt yapılandırılmış JSON olarak gelir. |
-| Toplu veri | Desteklenen 23 veri kümesi türünde sonuç sayısı sınırlı işler çalıştırabilirsiniz. |
+| Toplu veri | Desteklenen 24 veri kümesi türünde sonuç sayısı sınırlı işler çalıştırabilirsiniz. |
 | Filtreler | Sonuçları size gelmeden önce tarih, dil, yazar, medya veya etkileşime göre filtreleyebilirsiniz. |
 | İş tahmini | İşi oluşturmadan önce tahmini kullanımı görebilirsiniz. |
 | Dosya çıktısı | Twitter verilerini CSV, JSON, Markdown, PDF, TXT veya XLSX olarak indirebilirsiniz. |
@@ -185,6 +183,9 @@ gelebilir.
 
 ## Neye ücret ödersiniz?
 
+Kullandıkça öde kredileri tweet, profil veya takipçi başına $0.00015 tutar.
+İlk yükleme tutarı $10 olup kullanılmayan krediler devreder.
+Aylık planlar $20 ile başlar ve Business planında kredi başına $0.00012 seviyesine iner.
 Xquik yalnızca teslim edilen, benzersiz ve filtrenize uyan sonuçlar için ücret alır.
 Sunucu tarafındaki filtreler istemediğiniz tweet'leri ücretlendirmeden önce eler.
 Toplu işlerde tahmini kullanımı iş başlamadan görebilirsiniz.
@@ -195,9 +196,9 @@ Filtre, dışa aktarma, izleme, webhook ve istemciler tek hizmette çalışır.
 
 | Hedef | Buradan başla |
 | --- | --- |
-| Bilinen bir gönderiyi oku | `GET /x/tweets/{id}` |
-| En yeni veya öne çıkan gönderileri ara | `GET /x/tweets/search` |
-| Profil veya zaman akışı oku | `GET /x/users/{id}` ya da `/x/users/{id}/tweets` |
+| Bilinen bir gönderiyi oku | `GET /api/v1/x/tweets/{id}` |
+| En yeni veya öne çıkan gönderileri ara | `GET /api/v1/x/tweets/search` |
+| Profil veya zaman akışı oku | `GET /api/v1/x/users/{id}` ya da `GET /api/v1/x/users/{id}/tweets` |
 | Takipçi listesini, gönderi veya topluluk verisini dışa aktar | Tahmini maliyeti görün, onaylayın, sonra veri çekme işini oluşturun. |
 | Hesap veya anahtar kelime izle | İzleyici oluşturun. Gerekirse webhook ekleyin. |
 | Yapay zekâ ajanı kullan | `https://xquik.com/mcp` adresine bağlanın. |
@@ -216,9 +217,10 @@ Filtre, dışa aktarma, izleme, webhook ve istemciler tek hizmette çalışır.
 ## Paket ve MCP ayrıntıları
 
 `x-developer` v2.8.1 paketinde Skill'ler ve eklenti meta verileri bulunur.
-Xquik'in barındırdığı MCP sunucusunda `docs`, `search`, `execute` ve `whoami`
-araçları vardır. Herkese açık tüm REST işlemleri güncel OpenAPI
-spesifikasyonunda yer alır.
+Barındırılan MCP sunucusunda `docs`, `search`, `execute` ve `whoami` araçları vardır.
+`whoami` aracı değişmeyen Xquik hesap `id` değerini döndürür.
+Güncel istemciler `server/discover` ile `2026-07-28` MCP sürümünde anlaşır.
+Herkese açık tüm REST işlemleri güncel OpenAPI spesifikasyonunda yer alır.
 
 `x-developer`, Skill ve eklenti paketidir. TypeScript SDK'sı için ayrı
 `x-twitter-scraper` paketi vardır.
@@ -356,7 +358,7 @@ kullanımının ücreti ayrıdır. Tanılama satırlarını
 Bu yorumları Apify kullanıcıları yazdı. Metin değişmesin diye alıntıları
 çevirmeden, İngilizce aslıyla bıraktık. Her yorum tek bir kullanıcının
 deneyimidir. Herkes için aynı sonucu garanti etmez.
-[Apify, Actor geliştiricilerinin kullanıcı yorumlarını paylaşabileceğini söylüyor](https://docs.apify.com/academy/actor-marketing-playbook/promote-your-actor/social-media).
+[Apify, Actor geliştiricilerinin kullanıcı yorumlarını paylaşabileceğini söylüyor](https://docs.apify.com/academy/build-and-publish/promote-your-actor/social-media).
 
 | Actor | Özgün yorum | Yorumcu ve tarih | Puan |
 | --- | --- | --- | ---: |
@@ -403,18 +405,19 @@ başına fiyatta gereksiz satırlar, yeniden denemeler ve temizleme işi görün
 
 Xquik, desteklenen filtreleri teslimattan önce uygular. Hariç tutulan satırlar,
 teslim edilen sonuçların ücretine yansımaz. Her toplu işten önce
-`POST /extractions/estimate` çağrısı yapın.
+`POST /api/v1/extractions/estimate` çağrısı yapın.
 
 ## Toplu işler, tekilleştirme ve ücretlendirme
 
-Toplu veri çekmede 23 tür, sonuç sınırı, çoklu hedef ve dışa aktarma desteği
+Toplu veri çekmede 24 tür, sonuç sınırı, çoklu hedef ve dışa aktarma desteği
 vardır. Tekrarları `dedupeAcrossTargets` ve `dedupeMode` ile yönetebilirsiniz.
-Tahmin çağrısı kredi harcamaz. Kayıtlı bir işi okumak veya dışa aktarmak da kredi
-harcamaz.
+Tahmin çağrısı, kayıtlı iş okuması ve dışa aktarma kredi harcamaz.
 
-Aramada dönen her Tweet 1 kredi kullanır. Toplu sonuçların çoğu 1 kredi, makale
-sonuçları 5 kredi kullanır. Canlı belgeler, tekilleştirilen her satırın son
-ücretini henüz doğrulamıyor. Tahmin, kesin fatura değildir.
+Aramada dönen her Tweet 1 kredi kullanır.
+Toplu sonuçların çoğu 1 kredi, makale sonuçları 5 kredi kullanır.
+Yapay zekâ analizi incelenen her gönderi için 2 kredi kullanır.
+Filtrelenen ve tekrarlanan satırlar için kredi alınmaz.
+Tahmin, kesin fatura değildir.
 
 İşi oluşturmadan önce tahmini maliyeti görün. Bu çağrı kredi harcamaz.
 
@@ -437,10 +440,10 @@ curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## Twitter izleme, olaylar ve webhook'lar
 
-Hesap ve anahtar kelime izleyicileri değişiklikleri sürekli denetler. Her aktif
-izleyici saatte 30 kredi kullanır. Saklanan olaylar ve webhook teslimatları buna
-dahildir. Olayı işlemeden önce `X-Xquik-Timestamp`, `X-Xquik-Nonce` ve
-`X-Xquik-Signature` başlıklarını doğrulayın.
+Hesap ve anahtar kelime izleyicileri her saniye değişiklikleri denetler.
+Her aktif izleyici saatte 30 kredi, günde 720 kredi kullanır.
+Saklanan olaylar ve webhook teslimatları buna dahildir.
+Olayı işlemeden önce `X-Xquik-Timestamp`, `X-Xquik-Nonce` ve `X-Xquik-Signature` başlıklarını doğrulayın.
 
 Sınırlı bir sorguyla anahtar kelime izleyicisi oluşturun.
 
@@ -453,6 +456,17 @@ curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
     "eventTypes": ["tweet.new"]
   }'
 ```
+
+## İstek hız sınırları
+
+Kimliği doğrulanmış yanıtlar `RateLimit-Policy` ve `RateLimit` başlıklarını içerir.
+Sınır aşıldığında `Retry-After` başlığıyla `429` yanıtı döner.
+
+| Grup | Sınır |
+| --- | --- |
+| Okumalar | Saniyede 500 okuma |
+| Değişiklikler | Dakikada 6.000 değişiklik |
+| X işlemleri | Dakikada 120 X işlemi |
 
 ## Hesap ve ajan güvenliği
 
@@ -486,11 +500,11 @@ içeriği geri getirmez. İhtiyacınız olan tarih aralığını önce deneyin.
 
 ### X verisi çekmek yasal mı?
 
-Web scraping bir teknoloji olarak yasaldır. Erişim engeli aşmadan ulaşılabilen
-X verilerini çekmek, yöntem ve kullanım geçerli hukuka uyduğunda genel olarak
-yasaldır. Kişisel veri, telif, bağlayıcı sözleşme, erişim denetimi ve yerel hukuk
-kurallarını kontrol edin. Giriş engellerini aşmayın. Yalnızca gereken veriyi
-toplayın ve zamanında silin.
+Web scraping bir teknoloji olarak yasaldır.
+Herkese açık X verilerini çekmek, yöntem ve kullanım hukuka uyduğunda yasaldır.
+Kişisel veri, telif, bağlayıcı sözleşme, erişim denetimi ve yerel hukuku kontrol edin.
+Giriş engellerini aşmayın.
+Yalnızca gereken veriyi toplayın ve zamanında silin.
 
 Düzenlemeye tabi, hassas veya belirsiz işler için bir hukuk uzmanına danışın.
 

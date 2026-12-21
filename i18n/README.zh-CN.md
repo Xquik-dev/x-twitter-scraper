@@ -2,7 +2,8 @@
 
 # Xquik X（Twitter）抓取 API 与 Twitter MCP 服务器
 
-[![Framer 用 Xquik 制作推文滚动条](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)\
+[![Framer 用 Xquik 制作推文滚动条](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)
+
 [观看 Framer 如何在 Claude Code、Codex、Cursor 等工具中使用 Xquik 抓取工具](https://youtu.be/4UOSpoOoC3Y?t=367)，从 6:07 开始。
 
 使用 Xquik 的 X（Twitter）抓取工具搜索推文和帖子。通过 REST、MCP、SDK、CLI、webhook 和 Apify 导出资料、关注者和回复。它是 Twitter API 的替代方案。读取公开数据无需 X 开发者账号。
@@ -50,7 +51,7 @@ bunx skills@1.5.3 add Xquik-dev/x-api
 
 ### LobeHub
 
-登录 LobeHub，安装两个 Skill，并确认结果。
+登录 LobeHub，安装 3 个 Skill，并确认结果。
 
 ```bash
 lh login
@@ -85,11 +86,12 @@ gemini skills list
 
 ## 发送第一个请求
 
-无需官方 X 开发者账号。使用受支持的抓取接口时，也无需连接或使用 X 账号。
-只需 Xquik API 密钥。读取私有内容和执行 X 操作时，才需要已连接的 X 账号。
+公开数据读取无需官方 X 开发者账号，也无需连接 X 账号。
+只需使用 Xquik API 密钥。
+仅在执行写入操作和访问私有端点时才需连接 X 账号。
 
-在 [Xquik 控制台](https://dashboard.xquik.com/en/account?tab=api-keys)创建 API
-密钥。将密钥保存为 `XQUIK_API_KEY`，然后运行一个有结果上限的搜索。
+在 [Xquik 控制台](https://dashboard.xquik.com/zh/api-keys)创建 API 密钥。
+将密钥保存为 `XQUIK_API_KEY`，然后运行有结果上限的搜索。
 
 ```bash
 export XQUIK_API_KEY='xq_replace_me'
@@ -140,12 +142,12 @@ type SearchResponse = {
 
 ## 基准测试与使用情况
 
-[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://skills.sh/xquik-dev/x-twitter-scraper)
+[![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://www.skills.sh/xquik-dev/x-twitter-scraper)
 [![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://apify.com/xquik)
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 本仓库的 Skill 在 skills.sh 上至少安装了 1,500 次 ([来源](https://skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
+- 本仓库的 Skill 在 skills.sh 上至少安装了 1,500 次 ([来源](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1573 -->
 - Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少有 21,000 位用户 ([来源](https://apify.com/xquik)) <!-- trust:apify-users 21995 -->
 - Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少运行了 14,000,000 次 ([来源](https://apify.com/xquik)) <!-- trust:apify-runs 14711022 -->
 - X Tweet Scraper 在 Apify 上获得 4.73 分（满分 5 分），共 17 条评价 ([来源](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.73 17 -->
@@ -159,7 +161,7 @@ type SearchResponse = {
 | 需求 | Xquik 的处理方式 |
 | --- | --- |
 | 直接读取 | 提交帖子 ID、链接、用户名或查询，获取结构化 JSON。 |
-| 批量数据 | 对 23 种受支持的数据集运行有明确上限的任务。 |
+| 批量数据 | 对 24 种受支持的数据集运行有明确上限的任务。 |
 | 筛选 | 在交付前按日期、语言、作者、媒体或互动量筛选。 |
 | 任务估算 | 创建任务前先查看预计用量。 |
 | 文件导出 | 下载 CSV、JSON、Markdown、PDF、TXT 或 XLSX。 |
@@ -169,7 +171,12 @@ type SearchResponse = {
 
 ## 计费内容
 
-Xquik 只对已交付、不重复且符合过滤条件的结果收费。服务端筛选在计费前去除无用推文。批量任务运行前，估算会显示预计用量。
+按量付费信用点为每条推文、资料或关注者 $0.00015。
+首次按量充值为 $10，未使用的信用点长期保留。
+月付套餐起价 $20，Business 套餐低至每信用点 $0.00012。
+Xquik 只对已交付、不重复且符合过滤条件的结果收费。
+服务端筛选在计费前去除无用推文。
+批量任务运行前，估算会显示预计用量。
 
 筛选、导出、监控、webhook 和客户端都在 1 个服务中。
 
@@ -177,9 +184,9 @@ Xquik 只对已交付、不重复且符合过滤条件的结果收费。服务�
 
 | 目标 | 从这里开始 |
 | --- | --- |
-| 读取已知帖子 | `GET /x/tweets/{id}` |
-| 搜索最新或热门帖子 | `GET /x/tweets/search` |
-| 读取账号资料或时间线 | `GET /x/users/{id}` 或 `/x/users/{id}/tweets` |
+| 读取已知帖子 | `GET /api/v1/x/tweets/{id}` |
+| 搜索最新或热门帖子 | `GET /api/v1/x/tweets/search` |
+| 读取账号资料或时间线 | `GET /api/v1/x/users/{id}` 或 `GET /api/v1/x/users/{id}/tweets` |
 | 导出粉丝、帖子或社区 | 先估算，再确认并创建 extraction。 |
 | 监控账号或关键词 | 创建 monitor，需要时添加 webhook。 |
 | 在 AI 智能体中使用 | 连接 `https://xquik.com/mcp`。 |
@@ -197,8 +204,11 @@ Xquik 只对已交付、不重复且符合过滤条件的结果收费。服务�
 
 ## 软件包与 MCP 合同
 
-`x-developer` v2.8.1 包含 Skills 和插件元数据。托管 MCP 提供 `docs`、
-`search`、`execute` 和 `whoami`。实时 OpenAPI 合同记录了每个公开的 REST 操作。
+`x-developer` v2.8.1 包含 Skills 和插件元数据。
+托管 MCP 提供 `docs`、`search`、`execute` 和 `whoami`。
+`whoami` 返回不变的 Xquik 账号 `id`。
+最新客户端通过 `server/discover` 协商 MCP 协议版本 `2026-07-28`。
+实时 OpenAPI 合同记录了每个公开的 REST 操作。
 
 `x-developer` 包含 Skill 和插件。独立的 `x-twitter-scraper` 软件包是
 TypeScript SDK。
@@ -334,7 +344,7 @@ x-twitter-scraper x:tweets search \
 
 这些评论来自 Apify 用户。引文保留英文原文，未添加翻译。
 每条评论只代表一位用户的体验，不保证所有人都能得到相同结果。
-[Apify 说明 Actor 开发者可以分享用户评价](https://docs.apify.com/academy/actor-marketing-playbook/promote-your-actor/social-media).
+[Apify 说明 Actor 开发者可以分享用户评价](https://docs.apify.com/academy/build-and-publish/promote-your-actor/social-media).
 
 | Actor | 英文原文 | 评论者和日期 | 评分 |
 | --- | --- | --- | ---: |
@@ -375,16 +385,19 @@ Xquik 适用于学术研究、品牌监测、竞品研究、受众分析、对�
 重试和清理成本。
 
 Xquik 在交付前应用受支持的筛选条件。被排除的行不会产生已交付结果费用。
-每个批量任务前都应调用 `POST /extractions/estimate`。
+每个批量任务前都应调用 `POST /api/v1/extractions/estimate`。
 
 ## 批量任务、去重与计费
 
-批量提取支持 23 种类型、结果上限、多目标和文件导出。使用
-`dedupeAcrossTargets` 和 `dedupeMode` 控制重复项。估算、读取已保存任务和
-导出文件都不消耗信用点。
+批量提取支持 24 种类型、结果上限、多目标和文件导出。
+使用 `dedupeAcrossTargets` 和 `dedupeMode` 控制重复项。
+估算、读取已保存任务和导出文件都不消耗信用点。
 
-搜索按每个返回 Tweet 收取 1 个信用点。大多数提取结果为 1 个，文章为 5 个。
-实时文档尚未证明每个去重结果的最终扣费。不要把估算当作最终账单。
+搜索按每个返回 Tweet 收取 1 个信用点。
+大多数提取结果为 1 个信用点，文章为 5 个信用点。
+AI 分析按每条已分析帖子收取 2 个信用点。
+被筛选排除和去重的行均不计费。
+不要把估算当作最终账单。
 
 创建任务前先估算。此调用不消耗点数。
 
@@ -407,9 +420,10 @@ curl --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## 监控、事件与 webhook
 
-账号和关键词 monitor 会持续检查变化。每个活跃 monitor 每小时消耗 30 个
-信用点。已保存事件和 webhook 交付已包含。处理事件前，请验证
-`X-Xquik-Timestamp`、`X-Xquik-Nonce` 和 `X-Xquik-Signature`。
+账号和关键词 monitor 每秒检查变化。
+每个活跃 monitor 每小时消耗 30 个信用点，每天 720 个信用点。
+已保存事件和 webhook 交付已包含。
+处理事件前，请验证 `X-Xquik-Timestamp`、`X-Xquik-Nonce` 和 `X-Xquik-Signature`。
 
 使用有限查询创建关键词监控。
 
@@ -422,6 +436,17 @@ curl --request POST 'https://xquik.com/api/v1/monitors/keywords' \
     "eventTypes": ["tweet.new"]
   }'
 ```
+
+## 速率限制
+
+已认证响应包含 `RateLimit-Policy` 和 `RateLimit` 请求头。
+超出限制时返回带 `Retry-After` 的 `429` 响应。
+
+| 类别 | 限制 |
+| --- | --- |
+| 读取 | 每秒 500 次读取 |
+| 更改 | 每分钟 6,000 次更改 |
+| X 操作 | 每分钟 120 次 X 操作 |
 
 ## 账号与智能体安全
 
@@ -461,7 +486,7 @@ Xquik 返回当前可用的数据。它不会编造缺失字段，也不会恢�
 
 选择适合项目的 SDK 或工具。
 
-| Tool | Install or source |
+| 工具 | 安装或源码 |
 | --- | --- |
 | TypeScript | [`bun add x-twitter-scraper`](https://github.com/Xquik-dev/x-twitter-scraper-typescript) |
 | Python | [`pip install x_twitter_scraper`](https://github.com/Xquik-dev/x-twitter-scraper-python) |
@@ -469,7 +494,7 @@ Xquik 返回当前可用的数据。它不会编造缺失字段，也不会恢�
 | Ruby | [x-twitter-scraper-ruby](https://github.com/Xquik-dev/x-twitter-scraper-ruby) |
 | Java | [x-twitter-scraper-java](https://github.com/Xquik-dev/x-twitter-scraper-java) |
 | Kotlin | [x-twitter-scraper-kotlin](https://github.com/Xquik-dev/x-twitter-scraper-kotlin) |
-| C# and .NET | [XTwitterScraper](https://github.com/Xquik-dev/x-twitter-scraper-csharp) |
+| C# 与 .NET | [XTwitterScraper](https://github.com/Xquik-dev/x-twitter-scraper-csharp) |
 | PHP | [xquik/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper-php) |
 | CLI | [x-twitter-scraper-cli](https://github.com/Xquik-dev/x-twitter-scraper-cli) |
 | Terraform | [Xquik provider](https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper/latest) |
