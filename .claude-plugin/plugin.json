@@ -15,7 +15,7 @@
     "api_key": {
       "type": "string",
       "title": "Xquik API key",
-      "description": "Create an API key at dashboard.xquik.com/account.",
+      "description": "Create an API key at https://dashboard.xquik.com/en/api-keys.",
       "sensitive": true
     }
   }
