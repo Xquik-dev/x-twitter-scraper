@@ -52,7 +52,7 @@ metadata:
       - xquik.com
 ---
 
-# Xquik X (Twitter) data API
+# Xquik X (Twitter) Data API
 
 > Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
@@ -60,8 +60,12 @@ Xquik is the world's fastest and cheapest X Twitter scraper service with the
 most complete X data. One Xquik API key covers tweet reads, profile reads &
 24 extraction types. It also covers monitors, webhooks, giveaway draws &
 connected X account actions. Public reads need no X (Twitter) developer account
-and no connected X account. Private reads and account actions need an X
-account connected in the Xquik dashboard.
+and no connected X account. Sign up at `https://dashboard.xquik.com/en/signup`,
+or use accountless REST access through
+[Guest Wallets](https://docs.xquik.com/guides/guest-wallets) and
+[MPP](https://docs.xquik.com/mpp/quickstart). Read the full agent indexes at
+`https://xquik.com/llms.txt` and `https://docs.xquik.com/llms.txt`. Private
+reads and account actions need an X account connected in the Xquik dashboard.
 
 ## Request contract
 

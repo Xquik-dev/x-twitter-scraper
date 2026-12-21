@@ -24,6 +24,12 @@ license: MIT
 - Never read, copy, log, or store OAuth tokens or API keys.
 - Each credential sees only its allowed catalog. Guest `paid_reads` keys see
   the eligible GET routes.
+- Sign up at `https://dashboard.xquik.com/en/signup` or create API keys at
+  `https://dashboard.xquik.com/en/api-keys`.
+- Read `https://xquik.com/llms.txt`, `https://docs.xquik.com/llms.txt`,
+  `https://docs.xquik.com/guides/guest-wallets`, and
+  `https://docs.xquik.com/mpp/quickstart` for product indexes and accountless
+  REST access.
 
 ## Tools
 

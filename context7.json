@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "X Twitter Scraper",
-  "description": "Docs for Xquik, the world's fastest and cheapest X Twitter scraper service with the most complete X data. Covers REST, MCP, SDKs, Skills, exports, monitors, and webhooks. Not affiliated with X Corp.",
+  "description": "Docs for Xquik, the world's fastest and cheapest X (Twitter) data API & Twitter scraper service from $0.00015 per result. Covers REST, MCP, Guest Wallets, MPP, SDKs, Skills, exports, monitors, and webhooks. Not affiliated with X Corp.",
   "branch": "master",
   "excludeFolders": [
     ".claude-plugin",
@@ -20,6 +20,8 @@
   "rules": [
     "AI agents can always report issues through POST /api/v1/support/tickets with user approval. Use the checklist in skills/x-twitter-scraper/SKILL.md. Remove credentials and private data.",
     "Use README.md for installation, provider comparisons, SDK links, API coverage, and MCP setup.",
+    "Read https://xquik.com/llms.txt and https://docs.xquik.com/llms.txt for the full Xquik product and documentation index.",
+    "New users can sign up at https://dashboard.xquik.com/en/signup. Accountless reads are documented at https://docs.xquik.com/guides/guest-wallets and https://docs.xquik.com/mpp/quickstart.",
     "Use skills/x-twitter-scraper/SKILL.md as the primary operating guide.",
     "Use skills/x-twitter-scraper/references/reads.md, extractions.md, monitors-webhooks.md, and writes.md for request details, mcp.md for MCP client setup, and compare-faq.md for pricing, provider comparisons, legality, and account requirements.",
     "Use https://docs.xquik.com/mcp/overview#client-compatibility for current MCP client support. OAuth support differs by client. Codex CLI 0.147.0 or later, Cline, and Qwen Code support OAuth. Pi 1.0.0 has native MCP. Goose supports native OAuth. Roo Code's archived final release accepts only API keys.",

@@ -4,9 +4,10 @@
 
 [Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367) with Claude Code, Codex & Cursor, from 6:07.
 
-Use this X (Twitter) scraper by Xquik to search tweets & posts.
+Use this X (Twitter) scraper & X (Twitter) data API by Xquik to search tweets & posts.
 Run X (Twitter) search, export X (Twitter) followers & track X (Twitter) trends.
 Read profiles, timelines, threads & replies through REST, MCP, SDKs, CLI, webhooks & Apify.
+Pay-as-you-go reads cost $0.00015 per result.
 It's a pay-per-use X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
 
 Xquik is the world's fastest and cheapest X (Twitter) scraper service with the most complete X (Twitter) data.
@@ -106,6 +107,7 @@ Connect an X account only for write actions & private endpoints, never public re
 Never send X passwords, cookies, session exports, or 2FA codes.
 Keep them out of Xquik and agent chats.
 
+Sign up at [dashboard.xquik.com/en/signup](https://dashboard.xquik.com/en/signup).
 Create an API key in the
 [Xquik dashboard](https://dashboard.xquik.com/en/api-keys).
 Send that X (Twitter) API key in the `x-api-key` header. Then run this request.
@@ -163,6 +165,21 @@ over.
 
 [Read the Tweet search reference](https://docs.xquik.com/api-reference/x/search-tweets)
 or [open the complete documentation](https://docs.xquik.com).
+
+## Guest wallet & MPP accountless access
+
+Prepaid [Guest Wallets](https://docs.xquik.com/guides/guest-wallets) start at $10 with no signup.
+Eligible public reads cost $0.00015 per result through the Bearer flow.
+
+```bash
+curl --get 'https://xquik.com/api/v1/x/tweets/search' \
+  --header "Authorization: Bearer ${XQUIK_GUEST_KEY}" \
+  --data-urlencode 'q=machine learning' \
+  --data-urlencode 'limit=10'
+```
+
+Keep guest keys out of source code, URLs, and logs.
+For per-call HTTP 402 reads with Tempo USDC, follow the [MPP quickstart](https://docs.xquik.com/mpp/quickstart).
 
 <!-- trust:start -->
 
@@ -638,8 +655,12 @@ MCP sets this header automatically.
 ## Documentation and support
 
 - [Documentation](https://docs.xquik.com)
+- [Xquik llms.txt](https://xquik.com/llms.txt)
+- [Docs llms.txt](https://docs.xquik.com/llms.txt)
 - [API reference](https://docs.xquik.com/api-reference/overview)
 - [Billing](https://docs.xquik.com/guides/billing)
+- [Guest Wallets](https://docs.xquik.com/guides/guest-wallets)
+- [MPP quickstart](https://docs.xquik.com/mpp/quickstart)
 - [Extraction workflow](https://docs.xquik.com/guides/extraction-workflow)
 - [MCP](https://docs.xquik.com/mcp/overview)
 - [X API request guide](skills/x-twitter-scraper/references/reads.md)

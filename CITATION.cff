@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: If you use Xquik X (Twitter) scraper API & Twitter MCP server, cite it using this metadata.
-title: Xquik X (Twitter) scraper API & Twitter MCP server
+title: Xquik X (Twitter) Data API, Scraper & MCP Server
 type: software
 abstract: >-
-  Twitter scraper API, Twitter MCP server & agent Skills for Xquik. Scrape
-  tweets, profiles, followers & replies through REST, MCP, SDKs, CLI, webhooks
-  & Apify.
+  X (Twitter) data API, Twitter scraper API, Twitter MCP server & agent Skills
+  for Xquik. Scrape tweets, profiles, followers & replies through REST, MCP,
+  SDKs, CLI, webhooks & Apify.
 authors:
   - name: Xquik
     website: https://xquik.com
@@ -14,6 +14,7 @@ repository-code: https://github.com/Xquik-dev/x-twitter-scraper
 license: MIT
 keywords:
   - Xquik
+  - X (Twitter) data API
   - Twitter scraper
   - scrape tweets
   - Twitter MCP
