@@ -433,8 +433,11 @@ The [Xquik Actor](https://apify.com/xquik/x-tweet-scraper) accepts this input.
 Run it in Apify Console or its API with a paid Apify plan and token. Free-plan
 runs return only a notice and 0 scraped or generated items.
 
-Every paid Apify plan costs $0.00015 per delivered row. Platform use is
-separate. Filter diagnostic rows with `resultType !== "diagnostic"`.
+For `x-tweet-scraper` and Xquik's other 16 scraper and tracker Actors, every
+paid Apify plan costs $0.00015 per delivered result (the 6 AI analysis Actors
+cost $0.0003 per analyzed tweet, and the 4 monitoring Actors cost $0.0045 per
+monitor-hour). Platform use is separate. Filter diagnostic rows with
+`resultType !== "diagnostic"`.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
 
@@ -580,9 +583,9 @@ stable IDs. Have a lawful purpose and a deletion plan for collected data.
 | --- | --- | --- | --- |
 | Xquik | USD 0.00015 PAYG (USD 0.15 per 1,000), down to USD 0.119 per 1,000 on Business (USD 199 per month). Starter is USD 20 per month (140K credits) and Pro is USD 99 per month (770K credits) | 0 credits on empty, failed, duplicate, or filtered results | Public reads run on Xquik's own infrastructure with 1 API key. REST, 8 SDKs, CLI, remote MCP, 1-second webhooks, 24 extraction types, and Apify Actors |
 | Official X API pay-per-use | USD 0.005 per post read (USD 5.00 per 1,000, 33x Xquik), USD 0.010 per user or follower (66x Xquik), USD 0.015 per text post (USD 0.200 with URL), verified 2026-12-21 on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing) | Per-resource billing, 3,000,000 monthly post read cap before Enterprise | Requires an official X (Twitter) developer account and custom export, retry, and webhook code |
-| Official X API Basic (legacy USD 200 per month) and Pro (legacy USD 5,000 per month) | Fixed monthly tiers deprecated by X in favor of pay-per-use credits on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing) | Fixed tier caps | Required developer app approval and fixed monthly commitments |
+| Official X API Basic (legacy USD 200 per month) and Pro (legacy USD 5,000 per month) | Fixed monthly tiers deprecated by X in favor of pay-per-use credits (see X developer community notices for [Basic](https://devcommunity.x.com/t/266305) and [Pro](https://devcommunity.x.com/t/273255)) | Fixed tier caps | Required developer app approval and fixed monthly commitments |
 | TwitterAPI.io | Permanently shut down on 2026-12-19 (`HTTP 410 service_discontinued`) | Previously billed a USD 0.00015 minimum even on empty calls | Discontinued. Migrate to Xquik below |
-| Apify Actors | Xquik Actors cost USD 0.00015 per unique, delivered, filter-matching row on every paid Apify plan | Most other Actors charge before filtering or deduplication | Console runs, schedules, datasets, and integrations. Platform usage is separate |
+| Apify Actors | Across 27 Xquik Actors on every paid Apify plan: 17 scrapers and trackers cost USD 0.00015 per unique, delivered, filter-matching result, 6 AI analysis Actors cost USD 0.0003 per analyzed tweet, and 4 monitoring Actors cost USD 0.0045 per monitor-hour | Most other Actors charge before filtering or deduplication | Console runs, schedules, datasets, and integrations. Platform usage is separate |
 | Self-hosted scrapers (`snscrape`, `twscrape`, browser scripts) | Infrastructure and engineering time | You build filtering, retries, and deduplication yourself | Breaks when X changes endpoints or page structure |
 
 Compare providers with the same query, filters, result limit & delivery format.
@@ -609,7 +612,7 @@ Keep your `x-api-key` header, `query` (or `q`), `queryType`, `cursor`, `has_next
 | `GET /twitter/article` | `GET /x/articles/{tweetId}` |
 | `POST /oapi/tweet_filter/add_rule` | `POST /monitors/keywords` & `POST /webhooks` |
 | `POST /oapi/x_user_stream/add_user_to_monitor_tweet` | `POST /monitors` & `POST /webhooks` |
-| `POST /twitter/create_tweet_v2` | `POST /x/tweets` |
+| `POST /twitter/create_tweet_v2` | `POST /x/tweets` (requires a dynamic UUID v4 `Idempotency-Key` header; reuse the same key on retries) |
 
 ```bash
 # Before (discontinued on 2026-12-19, returns HTTP 410 service_discontinued)
@@ -658,7 +661,7 @@ Save any X (Twitter) archive or tweet archive as JSON, CSV, or XLSX.
 ### Can Xquik post Tweets and send DMs?
 
 Yes. Connect an X account first. Confirm the account, target, payload, and cost.
-Use idempotency keys. Poll ambiguous writes before retrying.
+Send a required dynamic UUID v4 `Idempotency-Key` header on X writes, reuse the same key on retries, and poll ambiguous writes before retrying.
 
 ### Is scraping X (Twitter) data legal?
 
