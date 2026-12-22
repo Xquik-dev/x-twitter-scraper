@@ -588,7 +588,7 @@ stable IDs. Have a lawful purpose and a deletion plan for collected data.
 | Apify Actors | Across 27 Xquik Actors on every paid Apify plan: 17 scrapers and trackers cost USD 0.00015 per unique, delivered, filter-matching result, 6 AI analysis Actors cost USD 0.0003 per analyzed tweet, and 4 monitoring Actors cost USD 0.0045 per monitor-hour | Most other Actors charge before filtering or deduplication | Console runs, schedules, datasets, and integrations. Platform usage is separate |
 | Self-hosted scrapers (`snscrape`, `twscrape`, browser scripts) | Infrastructure and engineering time | You build filtering, retries, and deduplication yourself | Breaks when X changes endpoints or page structure |
 
-Compare providers with the same query, filters, result limit & delivery format.
+Compare X (Twitter) data API providers with the same query, filters, result limit & delivery format.
 [Compare each measured run](https://xquik.com/en/benchmarks).
 
 ## Migrating from TwitterAPI.io
