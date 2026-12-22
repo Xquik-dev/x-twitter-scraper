@@ -41,7 +41,7 @@ license: MIT
 | --- | --- | --- | --- |
 | `docs` | `query`, up to 500 characters | Matching public documentation | Free |
 | `search` | `code`, an async arrow function over `spec.paths` | The paths, methods & contract fields it returns | Free, no network call |
-| `execute` | `code`, an async arrow function that calls `xquik.request({ path, method, query, body })` | `{ success, status, result, errors, messages }` per request | The called route's price |
+| `execute` | `code`, an async arrow function that calls `xquik.request({ path, method, query, body })` | Raw API response body per request | The called route's price |
 | `whoami` | None | The Xquik account this connection signs in as. Its ID stays the same across token refresh & reconnection | Free |
 
 - `path` works with or without `/api/v1`.
@@ -50,8 +50,10 @@ license: MIT
 - MCP results use snake_case fields and Unix timestamps.
 - Lists return `has_more` & `next_cursor`. Send `next_cursor` back unchanged
   as `cursor`.
-- Tool output stays within 24,000 characters. A larger result returns
-  `response_too_large`, often with a `result_id` that `execute` can reload.
+- Tool output stays within 24,000 characters. Larger answers return shortened
+  valid JSON with `truncated`, `result_id` & CSV `download_url`. Pass
+  `result_id` to `execute` to inspect saved data through `xquik.result` for
+  free.
 - Binary downloads & credential changes stay on REST or in the dashboard.
 
 ## Consent rules

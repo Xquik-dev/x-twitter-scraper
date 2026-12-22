@@ -1,4 +1,4 @@
-# X (Twitter) Scraper API & MCP Server by Xquik
+# X (Twitter) scraper API & MCP server by Xquik
 
 [![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)
 
@@ -41,7 +41,7 @@ discover its bundled Skills and hosted MCP server from the root manifests.
 Install the primary Skill for any compatible agent.
 
 ```bash
-bunx skills@1.5.3 add Xquik-dev/x-twitter-scraper
+bunx skills@1.7.0 add Xquik-dev/x-twitter-scraper
 ```
 
 Inspect the shadcn registry item before adding the same Skill.
@@ -54,7 +54,7 @@ bunx shadcn@4.18.0 add Xquik-dev/x-twitter-scraper/x-twitter-scraper
 Use the [X API alternative Skill](https://github.com/Xquik-dev/x-api) to migrate off the official X API.
 
 ```bash
-bunx skills@1.5.3 add Xquik-dev/x-api
+bunx skills@1.7.0 add Xquik-dev/x-api
 ```
 
 ### LobeHub
@@ -172,7 +172,7 @@ or [open the complete documentation](https://docs.xquik.com).
 
 ## Guest wallet & MPP accountless access
 
-### Prepaid Guest Wallets
+### Prepaid guest wallets
 
 Prepaid [Guest Wallets](https://docs.xquik.com/guides/guest-wallets) start at USD 10 and go up to USD 250 with no signup, at USD 0.00015 per result.
 Create a hosted checkout after explicit confirmation with a cryptographically random UUID v4 `Idempotency-Key` from `uuidgen`.
@@ -380,7 +380,8 @@ the same resource layout. See all [SDKs and tools](#sdks-and-tools).
 Connect your MCP client to `https://xquik.com/mcp`. Call `execute` with this code.
 
 ```js
-async () => xquik.request("/api/v1/x/tweets/search", {
+async () => xquik.request({
+  path: "/api/v1/x/tweets/search",
   query: {
     q: "machine learning",
     language: "en",
@@ -388,9 +389,9 @@ async () => xquik.request("/api/v1/x/tweets/search", {
     replies: "exclude",
     retweets: "exclude",
     quotes: "exclude",
-    limit: 1,
+    limit: 10,
   },
-});
+})
 ```
 
 MCP responses use normalized `snake_case` fields. Use REST to download support
@@ -575,21 +576,53 @@ stable IDs. Have a lawful purpose and a deletion plan for collected data.
 
 ## Compare the main options
 
-| Option | Strong fit | Main tradeoff |
-| --- | --- | --- |
-| Xquik | Filtered X (Twitter) data, exports, monitors, webhooks, agents, and X (Twitter) actions | Uses Xquik credits and documented limits |
-| Official X API | Official platform contract and first-party support | Requires an official developer account and resource billing |
-| Maintained X (Twitter) data API | Focused lookups through a vendor key | Coverage, schemas, filters, and billing vary |
-| Apify Actor | Console runs, schedules, datasets, and many integrations | Actor and platform charges can both apply |
-| General scraper | Flexible HTML or browser retrieval | You own parsing, pagination, schema drift, and cleanup |
-| Do it yourself | Full control over code and storage | You own browser state, pacing, proxies, breakage, and maintenance |
+| Option | Pricing and billing model | Empty calls and filters | Setup and capabilities |
+| --- | --- | --- | --- |
+| Xquik | USD 0.00015 PAYG (USD 0.15 per 1,000), down to USD 0.119 per 1,000 on Business (USD 199 per month). Starter is USD 20 per month (140K credits) and Pro is USD 99 per month (770K credits) | 0 credits on empty, failed, duplicate, or filtered results | Public reads run on Xquik's own infrastructure with 1 API key. REST, 8 SDKs, CLI, remote MCP, 1-second webhooks, 24 extraction types, and Apify Actors |
+| Official X API pay-per-use | USD 0.005 per post read (USD 5.00 per 1,000, 33x Xquik), USD 0.010 per user or follower (66x Xquik), USD 0.015 per text post (USD 0.200 with URL), verified 2026-12-21 on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing) | Per-resource billing, 3,000,000 monthly post read cap before Enterprise | Requires an official X (Twitter) developer account and custom export, retry, and webhook code |
+| Official X API Basic (legacy USD 200 per month) and Pro (legacy USD 5,000 per month) | Fixed monthly tiers deprecated by X in favor of pay-per-use credits on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing) | Fixed tier caps | Required developer app approval and fixed monthly commitments |
+| TwitterAPI.io | Permanently shut down on 2026-12-19 (`HTTP 410 service_discontinued`) | Previously billed a USD 0.00015 minimum even on empty calls | Discontinued. Migrate to Xquik below |
+| Apify Actors | Xquik Actors cost USD 0.00015 per unique, delivered, filter-matching row on every paid Apify plan | Most other Actors charge before filtering or deduplication | Console runs, schedules, datasets, and integrations. Platform usage is separate |
+| Self-hosted scrapers (`snscrape`, `twscrape`, browser scripts) | Infrastructure and engineering time | You build filtering, retries, and deduplication yourself | Breaks when X changes endpoints or page structure |
 
 Compare providers with the same query, filters, result limit & delivery format.
 [Compare each measured run](https://xquik.com/en/benchmarks).
 
-Migrating from TwitterAPI.io?
-TwitterAPI.io permanently shut down on 2026-12-19 (`410 service_discontinued`).
-Xquik is the fastest drop-in replacement with the same `x-api-key` header and `next_cursor` pagination at USD 0.00015 per unique, delivered, filter-matching result and 0 credits on empty calls.
+## Migrating from TwitterAPI.io
+
+TwitterAPI.io permanently shut down on 2026-12-19 (`HTTP 410 service_discontinued`).
+Xquik is the fastest drop-in TwitterAPI.io alternative at USD 0.00015 per unique, delivered, filter-matching result.
+Keep your `x-api-key` header, `query` (or `q`), `queryType`, `cursor`, `has_next_page`, and `next_cursor` pagination loop, and pay 0 credits on empty searches.
+
+| Shut-down TwitterAPI.io endpoint | Xquik drop-in endpoint (`https://xquik.com/api/v1`) |
+| --- | --- |
+| `GET /twitter/tweet/advanced_search` | `GET /x/tweets/search` |
+| `GET /twitter/tweets` | `GET /x/tweets?ids=...` |
+| `GET /twitter/tweet/replies` | `GET /x/tweets/{id}/replies` |
+| `GET /twitter/tweet/quotes` | `GET /x/tweets/{id}/quotes` |
+| `GET /twitter/tweet/thread_context` | `GET /x/tweets/{id}/thread` |
+| `GET /twitter/user/info` | `GET /x/users/{id}` |
+| `GET /twitter/user/last_tweets` | `GET /x/users/{id}/tweets` |
+| `GET /twitter/user/followers` / `/followings` | `GET /x/users/{id}/followers` / `/following` |
+| `GET /twitter/user/search` | `GET /x/users/search` |
+| `GET /twitter/trends` | `GET /x/trends` |
+| `GET /twitter/article` | `GET /x/articles/{tweetId}` |
+| `POST /oapi/tweet_filter/add_rule` | `POST /monitors/keywords` & `POST /webhooks` |
+| `POST /oapi/x_user_stream/add_user_to_monitor_tweet` | `POST /monitors` & `POST /webhooks` |
+| `POST /twitter/create_tweet_v2` | `POST /x/tweets` |
+
+```bash
+# Before (discontinued on 2026-12-19, returns HTTP 410 service_discontinued)
+# curl -fsS "https://api.twitterapi.io/twitter/tweet/advanced_search?query=machine+learning&queryType=Latest" -H "x-api-key: $OLD_KEY"
+
+# After (Xquik drop-in replacement, 0 credits on empty results)
+curl -fsS --get "https://xquik.com/api/v1/x/tweets/search" \
+  -H "x-api-key: ${XQUIK_API_KEY}" \
+  --data-urlencode "q=machine learning" \
+  --data-urlencode "queryType=Latest" \
+  --data-urlencode "limit=25"
+```
+
 Follow the [TwitterAPI.io migration guide](https://docs.xquik.com/alternatives/twitterapi-io).
 
 ## Common questions
