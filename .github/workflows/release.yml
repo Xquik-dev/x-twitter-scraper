@@ -38,7 +38,7 @@ jobs:
             .can_admins_bypass == false and
             .deployment_branch_policy.custom_branch_policies == true and
             ([.protection_rules[] | select(.type == "required_reviewers") |
-              .reviewers[].reviewer.login] == ["kriptoburak"])
+              .reviewers[].reviewer.login] == ["burak-bayir"])
           '
           curl -fsS "$endpoint/deployment-branch-policies" | jq -e '
             .total_count == 1 and
