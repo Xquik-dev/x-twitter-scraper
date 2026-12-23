@@ -530,9 +530,9 @@ an estimate as a final invoice.
 ## Monitoring, events, and webhooks
 
 Create an X (Twitter) monitor to monitor X (Twitter) accounts or keywords.
-Active monitors cost 30 credits per hour. Account monitors check every second.
-X limits search, so keyword monitors can take an hour or more between checks.
+Active monitors cost 30 credits per hour.
 That price includes stored events & X (Twitter) webhook deliveries.
+X limits search, so keyword monitors can take an hour or more between checks.
 
 ```bash
 curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
@@ -582,7 +582,7 @@ stable IDs. Have a lawful purpose and a deletion plan for collected data.
 
 | Option | Pricing and billing model | Empty calls and filters | Setup and capabilities |
 | --- | --- | --- | --- |
-| Xquik | USD 0.00015 PAYG (USD 0.15 per 1,000), down to USD 0.119 per 1,000 on Business (USD 199 per month). Starter is USD 20 per month (140K credits) and Pro is USD 99 per month (770K credits) | 0 credits on empty, failed, duplicate, or filtered results | Public reads run on Xquik's own infrastructure with 1 API key. REST, 8 SDKs, CLI, remote MCP, 1-second webhooks, 24 extraction types, and Apify Actors |
+| Xquik | USD 0.00015 PAYG (USD 0.15 per 1,000), down to USD 0.119 per 1,000 on Business (USD 199 per month). Starter is USD 20 per month (140K credits) and Pro is USD 99 per month (770K credits) | 0 credits on empty, failed, duplicate, or filtered results | Public reads run on Xquik's own infrastructure with 1 API key. REST, 8 SDKs, CLI, remote MCP, signed webhooks, 24 extraction types, and Apify Actors |
 | Official X API pay-per-use | USD 0.005 per post read (USD 5.00 per 1,000, 33x Xquik), USD 0.010 per user or follower (66x Xquik), USD 0.015 per text post (USD 0.200 with URL), verified 2026-12-21 on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing) | Per-resource billing, 3,000,000 monthly post read cap before Enterprise | Requires an official X (Twitter) developer account and custom export, retry, and webhook code |
 | Official X API Basic (legacy USD 200 per month) and Pro (legacy USD 5,000 per month) | Fixed monthly tiers deprecated by X in favor of pay-per-use credits (see X developer community notices for [Basic](https://devcommunity.x.com/t/266305) and [Pro](https://devcommunity.x.com/t/273255)) | Fixed tier caps | Required developer app approval and fixed monthly commitments |
 | TwitterAPI.io | Permanently shut down on 2026-12-19 (`HTTP 410 service_discontinued`) | Previously billed a USD 0.00015 minimum even on empty calls | Discontinued. Migrate to Xquik below |
