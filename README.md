@@ -530,7 +530,8 @@ an estimate as a final invoice.
 ## Monitoring, events, and webhooks
 
 Create an X (Twitter) monitor to monitor X (Twitter) accounts or keywords.
-Active monitors check every second & cost 30 credits per hour.
+Active monitors cost 30 credits per hour. Account monitors check every second.
+Keyword monitors check less often, because X limits search.
 That price includes stored events & X (Twitter) webhook deliveries.
 
 ```bash
