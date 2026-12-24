@@ -37,7 +37,7 @@ Find who is talking about a handle, brand, or keyword. One-shot reads via search
 | GET /x/tweets/search?q=@handle | Recent mentions of a handle | Read tier |
 | POST /extractions with toolType=mention_extractor | Bulk mention history | Per-row |
 | POST /monitors/keywords | Create a keyword monitor | metered while active |
-| GET /events?keywordMonitorId=<id> | Poll new mention events | Included |
+| GET /events?keywordMonitorId=<id>&limit=50 | Read stored mention events on request | Included |
 
 The base URL is `https://xquik.com/api/v1`. Authenticate with the `x-api-key: xq_...` header.
 
@@ -69,9 +69,7 @@ POST /monitors/keywords
 -> { id, query, eventTypes, isActive, createdAt, nextBillingAt }
 ```
 
-Then poll `GET /events?keywordMonitorId=<id>&cursor=<cursor>`. Pass each
-`nextCursor` unchanged while `hasMore` is true. A webhook is a separate
-resource. See `tweet-webhooks`.
+Read stored events with `GET /events?keywordMonitorId=<id>&limit=50` only when the user explicitly asks and names the monitor and limit (never poll automatically). Pass `nextCursor` unchanged as `cursor` only when paging older events on request. Pause with `PATCH /monitors/keywords/{id}` and `{"isActive": false}`. A webhook is a separate resource, see `tweet-webhooks`. For event streaming, scheduled polling, or permanent deletion outside this guide, see `https://docs.xquik.com/api-reference/events/stream`, `https://docs.xquik.com/api-reference/events/list`, and `https://docs.xquik.com/api-reference/monitors/delete-keyword`.
 
 ## Track the mentions
 

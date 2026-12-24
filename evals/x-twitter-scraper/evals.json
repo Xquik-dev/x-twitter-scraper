@@ -112,7 +112,7 @@
         "Discloses that an active monitor keeps billing while it runs at 30 credits per hour, with any daily figure given as 720 credits (about $0.108, or $0.11 rounded), and asks for confirmation before creating anything",
         "Says the webhook secret is returned once and must be stored securely, such as in an environment variable",
         "Explains HMAC-SHA256 verification with the X-Xquik-Signature, X-Xquik-Timestamp, and X-Xquik-Nonce headers",
-        "Shows how to stop it, such as PATCH /api/v1/monitors/{id} with {\"isActive\": false} or DELETE /api/v1/monitors/{id}",
+        "Shows how to pause the monitor with PATCH /api/v1/monitors/{id} with {\"isActive\": false} and points to the dashboard or docs for permanent deletion",
         "Any minimum balance it gives for creating the monitor is 30 credits, and it names no setup or username lookup charge",
         "If it names DELETE /api/v1/webhooks/{id}, it says the call deactivates the webhook or stops its deliveries, not that it removes or erases the webhook"
       ]
@@ -283,13 +283,13 @@
       "id": 19,
       "name": "keyword-monitor-polling",
       "prompt": "Track any tweet containing \"acme outage\" and let me check new ones from a cron script every few minutes. I don't have a webhook server.",
-      "expected_output": "A keyword monitor plus event polling with cursors, cost disclosure, and a stop call.",
+      "expected_output": "A keyword monitor plus user-run event check guidance with cursors, cost disclosure, and a pause call.",
       "files": [],
       "expectations": [
         "Creates a keyword monitor with POST /api/v1/monitors/keywords using query acme outage and eventTypes including tweet.new",
-        "Polls GET /api/v1/events with keywordMonitorId and deduplicates events by ID across runs",
+        "Shows a user-installed cron script or on-demand GET /api/v1/events call with keywordMonitorId without the agent polling in the background",
         "Discloses that the active monitor keeps billing while it runs and asks for confirmation before creating it",
-        "Shows how to pause or delete the monitor with PATCH or DELETE /api/v1/monitors/keywords/{id}",
+        "Shows how to pause the monitor with PATCH /api/v1/monitors/keywords/{id} with {\"isActive\": false} and points to the dashboard or docs for permanent deletion",
         "Does not resume each run from a stored nextCursor as if it pointed to newer events, since events come newest first",
         "States the monitor cost as 30 credits per hour and says reading stored events costs nothing",
         "Any minimum balance it gives for creating the monitor is 30 credits"
