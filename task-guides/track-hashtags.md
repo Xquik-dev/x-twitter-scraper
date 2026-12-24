@@ -68,7 +68,7 @@ POST /monitors/keywords
 -> { id, query, eventTypes, isActive, createdAt, nextBillingAt }
 ```
 
-Poll `/events?keywordMonitorId=<id>` or use a separate webhook.
+Read stored events with `GET /events?keywordMonitorId=<id>&limit=50` only when the user explicitly asks (never poll automatically), or have the user set up a webhook. Pause with `PATCH /monitors/keywords/{id}` and `{"isActive": false}`. For event streaming, scheduled polling, or permanent deletion outside this guide, see `https://docs.xquik.com/api-reference/events/stream`, `https://docs.xquik.com/api-reference/events/list`, and `https://docs.xquik.com/api-reference/monitors/delete-keyword`.
 
 ## Track the hashtag
 
