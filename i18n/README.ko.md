@@ -29,7 +29,7 @@ Xquik은 독립 서비스이며 X Corp.과 제휴 관계가 없습니다.
 
 <!-- trust:win:start -->
 
-2026-10-15 측정에서 Xquik X Tweet Scraper는 초당 트윗 170개를 읽었고 1,000개당 $0.155였습니다. 경쟁 Actor 4개 중 가장 빠른 것은 초당 12.5개, 가장 저렴한 것은 1,000개당 $0.173였습니다. [각 실행 비교하기](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). 대부분의 경쟁 Actor는 필터링과 중복 제거 전에 과금합니다. Xquik은 전달된 고유하고 필터에 맞는 결과에만 과금합니다.
+2026-10-15 측정에서 Xquik X Tweet Scraper는 초당 트윗 170개를 읽었고 1개당 $0.000155 들었습니다. 경쟁 Actor 4개 중 가장 빠른 것은 초당 12.5개였고, 가장 저렴한 것은 1개당 $0.000173 들었습니다. [각 실행 비교하기](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). 대부분의 경쟁 Actor는 필터링과 중복 제거 전에 과금합니다. Xquik은 전달된 고유하고 필터에 맞는 결과에만 과금합니다.
 
 <!-- trust:win:end -->
 

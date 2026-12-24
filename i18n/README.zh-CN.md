@@ -24,7 +24,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X（Twitter）
 
 <!-- trust:win:start -->
 
-2026-10-15 的测试中，Xquik X Tweet Scraper 每秒读取 170 条推文，每 1,000 条 $0.155。4 个竞品 Actor 中最快的每秒读取 12.5 条，最便宜的每 1,000 条 $0.173。[比较每次运行](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多数竞品 Actor 在过滤和去重之前就计费。Xquik 只对交付的、不重复且符合筛选条件的结果计费。
+2026-10-15 的测试中，Xquik X Tweet Scraper 每秒读取 170 条推文，每条 $0.000155。4 个竞品 Actor 中最快的每秒读取 12.5 条，最便宜的每条 $0.000173。[比较每次运行](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多数竞品 Actor 在过滤和去重之前就计费。Xquik 只对交付的、不重复且符合筛选条件的结果计费。
 
 <!-- trust:win:end -->
 

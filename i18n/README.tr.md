@@ -29,7 +29,7 @@ Xquik bağımsızdır ve X Corp. ile bağlantılı değildir.
 
 <!-- trust:win:start -->
 
-2026-10-15 tarihinde Xquik X Tweet Scraper saniyede 170 tweet okudu, 1.000 sonuç $0,155 tuttu. 4 rakip Actor içinde en hızlısı saniyede 12,5 okudu. En ucuzu 1.000 sonuç için $0,173 tuttu. [Her çalıştırmayı karşılaştırın](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Çoğu rakip Actor, filtrelemeden ve tekrarları ayıklamadan önce ücret alır. Xquik yalnızca teslim edilen, benzersiz ve filtreye uyan sonuçlar için ücret alır.
+2026-10-15 tarihinde Xquik X Tweet Scraper saniyede 170 tweet okudu, tweet başına $0,000155 tuttu. 4 rakip Actor içinde en hızlısı saniyede 12,5 okudu. En ucuzu tweet başına $0,000173 tuttu. [Her çalıştırmayı karşılaştırın](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Çoğu rakip Actor, filtrelemeden ve tekrarları ayıklamadan önce ücret alır. Xquik yalnızca teslim edilen, benzersiz ve filtreye uyan sonuçlar için ücret alır.
 
 <!-- trust:win:end -->
 

@@ -30,7 +30,7 @@ Xquik es independiente y no está afiliado a X Corp.
 
 <!-- trust:win:start -->
 
-El 2026-10-15, Xquik X Tweet Scraper leyó 170 tweets por segundo a $0.155 por cada 1,000. El más rápido de 4 Actors rivales leyó 12.5 por segundo. El más barato costó $0.173 por cada 1,000. [Compara cada ejecución](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). La mayoría de los Actors rivales cobran antes de filtrar o quitar duplicados. Xquik cobra solo los resultados entregados, únicos y que cumplen el filtro.
+El 2026-10-15, Xquik X Tweet Scraper leyó 170 tweets por segundo a $0.000155 por tweet. El más rápido de 4 Actors rivales leyó 12.5 por segundo. El más barato costó $0.000173 por tweet. [Compara cada ejecución](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). La mayoría de los Actors rivales cobran antes de filtrar o quitar duplicados. Xquik cobra solo los resultados entregados, únicos y que cumplen el filtro.
 
 <!-- trust:win:end -->
 

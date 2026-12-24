@@ -24,7 +24,7 @@ Xquik は世界最速かつ最安値の X（Twitter）スクレイパーサー�
 
 <!-- trust:win:start -->
 
-2026-10-15 の計測で、Xquik X Tweet Scraper は毎秒 170 件のツイートを読み取り、1,000 件あたり $0.155 でした。競合 4 件の Actor のうち最速は毎秒 12.5 件、最安は 1,000 件あたり $0.173 でした。[各実行を比較する](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多くの競合 Actor はフィルターと重複除去の前に課金します。Xquik は、届けた重複のない、フィルターに合う結果だけに課金します。
+2026-10-15 の計測で、Xquik X Tweet Scraper は毎秒 170 件のツイートを読み取り、1 件あたり $0.000155 でした。競合 4 件の Actor のうち最速は毎秒 12.5 件、最安は 1 件あたり $0.000173 でした。[各実行を比較する](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多くの競合 Actor はフィルターと重複除去の前に課金します。Xquik は、届けた重複のない、フィルターに合う結果だけに課金します。
 
 <!-- trust:win:end -->
 
