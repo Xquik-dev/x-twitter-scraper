@@ -239,7 +239,8 @@ Xquik and marketplace listings carry no free tier.
 | Starter plan | USD 20 a month for 140,000 credits | USD 0.143 per 1,000 | Saves 4% versus PAYG. Unused credits carry over. |
 | Pro plan | USD 99 a month for 770,000 credits | USD 0.129 per 1,000 | Saves 14% versus PAYG. Unused credits carry over. |
 | Business plan | USD 199 a month for 1.67M credits | USD 0.119 per 1,000 | Saves 20% versus PAYG. Unused credits carry over. |
-| Public reads | 1 credit per delivered result | USD 0.00015 PAYG | Tweets, profiles, followers, replies, and trends. Articles cost 5 credits. AI post analysis costs 2. |
+| Public reads | 1 credit per delivered result | USD 0.00015 PAYG | Tweets, profiles, followers, and replies. Articles cost 5 credits. AI post analysis costs 2. |
+| Trends (`GET /api/v1/x/trends`) | 1 credit per request | USD 0.00015 PAYG | Up to 50 trends per request. |
 | Standard writes and DMs | 10 credits per call | USD 0.0015 PAYG | Likes, reposts, follows, bookmarks, deletes, and direct messages. |
 | Create post or reply | 30 credits text-only | USD 0.0045 PAYG | Adds 2 credits per started MB of media. |
 | Active monitor | 30 credits per active monitor-hour | USD 0.108 a day PAYG | Stored events and signed webhook deliveries included. |
@@ -688,7 +689,7 @@ Get qualified advice for regulated, sensitive, or unclear work.
 | [X (Twitter) API Kotlin SDK](https://github.com/Xquik-dev/x-twitter-scraper-kotlin) | `com.xquik.api:x-twitter-scraper-kotlin` |
 | [X (Twitter) API C# SDK for .NET](https://github.com/Xquik-dev/x-twitter-scraper-csharp) | `dotnet add package XTwitterScraper` |
 | [X (Twitter) API PHP SDK](https://github.com/Xquik-dev/x-twitter-scraper-php) | `composer require xquik/x-twitter-scraper` |
-| [X (Twitter) CLI](https://github.com/Xquik-dev/x-twitter-scraper-cli) | `npm install --global x-twitter-scraper-cli` |
+| [Twitter CLI & X CLI](https://github.com/Xquik-dev/x-twitter-scraper-cli) | `npm install --global x-twitter-scraper-cli` |
 | [Terraform provider for X API monitors](https://github.com/Xquik-dev/terraform-provider-x-twitter-scraper) | [Terraform Registry](https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper/latest) |
 | [TweetClaw, the OpenClaw Twitter plugin](https://github.com/Xquik-dev/tweetclaw) | `openclaw plugins install clawhub:@xquik/tweetclaw` |
 | [Hermes Agent Twitter plugin](https://github.com/Xquik-dev/hermes-tweet) | `hermes plugins install Xquik-dev/hermes-tweet --enable` |
