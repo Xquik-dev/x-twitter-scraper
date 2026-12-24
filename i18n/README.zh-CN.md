@@ -63,13 +63,12 @@ lh skill list --source market
 
 ### Codex
 
-添加市场，安装并确认插件，然后使用 API 密钥添加 MCP 服务器。
+添加市场，安装并确认插件，从密码管理器或系统密钥库加载 `XQUIK_API_KEY`（也可以用 `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` 静默读取，避免在命令行中明文输入密钥），然后使用 API 密钥添加 MCP 服务器。
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -92,11 +91,9 @@ gemini skills list
 已连接的 X 账号仅用于发帖和写入操作。
 
 在 [Xquik 控制台](https://dashboard.xquik.com/zh/api-keys)创建 API 密钥。
-将密钥保存为 `XQUIK_API_KEY`，然后运行有结果上限的搜索。
+请勿在命令行中明文输入密钥，而是从密码管理器或系统密钥库将其加载到 `XQUIK_API_KEY`（或使用 `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` 静默读取），然后运行有结果上限的搜索。
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
