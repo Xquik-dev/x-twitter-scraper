@@ -68,13 +68,12 @@ lh skill list --source market
 
 ### Codex
 
-마켓플레이스를 추가하고 플러그인을 설치해 확인한 뒤 API 키로 MCP 서버를 등록하세요.
+마켓플레이스를 추가하고 플러그인을 설치해 확인한 뒤 비밀번호 관리자나 시크릿 저장소에서 `XQUIK_API_KEY`를 불러오거나(`IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY`로 셸 명령줄에 키를 적지 않고 입력할 수 있습니다) API 키로 MCP 서버를 등록하세요.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -97,11 +96,9 @@ Xquik API 키만 사용합니다.
 연결된 X 계정은 게시와 쓰기 작업에만 사용됩니다.
 
 [Xquik 대시보드](https://dashboard.xquik.com/ko/api-keys)에서 API 키를 만드세요.
-키를 `XQUIK_API_KEY`로 저장하고 결과 수를 제한한 검색을 실행합니다.
+셸 명령줄에 키를 직접 적지 말고 비밀번호 관리자나 시크릿 저장소에서 `XQUIK_API_KEY`를 불러온 뒤(또는 `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY`로 입력한 뒤) 결과 수를 제한한 검색을 실행합니다.
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \

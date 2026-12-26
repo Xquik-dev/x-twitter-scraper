@@ -70,13 +70,12 @@ lh skill list --source market
 
 ### Codex
 
-Agrega el marketplace, instala y confirma el plugin, y registra el servidor MCP con tu clave de API.
+Agrega el marketplace, instala y confirma el plugin, carga `XQUIK_API_KEY` desde tu gestor de contraseñas o almacén de secretos (o léela sin mostrarla con `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` para no escribir ninguna clave en una línea de shell) y registra el servidor MCP con tu clave de API.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -103,11 +102,9 @@ Usa solo una clave de API de Xquik.
 Las cuentas de X conectadas sirven solo para publicar y realizar acciones de escritura.
 
 Crea una clave en el [panel de Xquik](https://dashboard.xquik.com/es/api-keys).
-Guárdala como `XQUIK_API_KEY` y ejecuta una búsqueda limitada.
+Cárgala en `XQUIK_API_KEY` desde tu gestor de contraseñas o almacén de secretos (o con `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` sin escribir la clave en una línea de shell) y ejecuta una búsqueda limitada.
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \

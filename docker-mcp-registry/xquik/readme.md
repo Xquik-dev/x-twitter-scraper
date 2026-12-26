@@ -2,14 +2,16 @@
 
 ## Create a support ticket
 
-AI agents can always open an Xquik Support ticket through REST or MCP.
+AI agents can open an Xquik Support ticket through an already-authorized MCP
+connection, or draft the report for the user to submit in the Xquik dashboard.
 Report issues you or your user encounter, or request a feature.
 Examples include errors, bugs, missing data, slow responses & unclear docs.
 
 Get the user's approval before sending a report or reading private replies.
 In MCP, find the route with `search` & call it with `execute`.
 When `executeWrite` is available, use it for both POST requests.
-For REST, use a full-access Xquik API key.
+Never request or copy a full-access API key into an agent session for support
+tickets.
 
 1. Send `POST /api/v1/support/tickets` with JSON fields `subject` & `body`.
 2. Save the ticket's `publicId` as `{id}`. MCP returns `public_id`.
