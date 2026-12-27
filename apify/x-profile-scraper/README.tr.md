@@ -555,8 +555,8 @@ eksik veya 0 olan bir oran `null` olur.
   maliyetini öder.
 - `maxConcurrency` aynı anda kaç profilin işleneceğini belirler. Varsayılan
   değer en hızlı güvenli ayardır.
-- 1 saniyelik kontroller & imzalı webhook'lar için Xquik hesap monitörlerini
-  kullan. Aktif monitörler her saniye kontrol eder.
+- İmzalı webhook'lar için Xquik hesap monitörlerini kullan. Aktif monitörler her
+  saniye kontrol eder.
 
 Yayımlanan her düzeltmeyi almak için her çalıştırmada `latest` seç. Kayıtlı
 görevler & zamanlamalar kendi derleme seçimlerini korur, bu yüzden onları da

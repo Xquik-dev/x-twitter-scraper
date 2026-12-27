@@ -1107,8 +1107,8 @@ ist `null`, wenn ihr Divisor fehlt oder 0 ist.
   mit seinem Suchbegriff zu kennzeichnen.
 - Setze `queryType: "Latest + Top"`, um beide X-Suchmodi in 1 Run zu nutzen.
   Deduplizierung & Ergebnislimits gelten für beide gemeinsam.
-- Nutze Account- oder Stichwort-Monitore von Xquik für Prüfungen im
-  1-Sekunden-Takt & signierte Webhooks. Aktive Monitore prüfen jede Sekunde.
+- Nutze Account- oder Stichwort-Monitore von Xquik, die jede Sekunde prüfen und
+  signierte Webhooks senden.
 
 ### Immer den neuesten Build verwenden
 

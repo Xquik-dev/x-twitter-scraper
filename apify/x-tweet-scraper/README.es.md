@@ -1110,8 +1110,8 @@ cuando su divisor falta o es 0.
 - Define `queryType: "Latest + Top"` para usar ambos modos de búsqueda de X en
   una sola ejecución. La eliminación de duplicados & los topes de resultados se
   aplican a ambos.
-- Usa los monitores de cuentas o de palabras clave de Xquik para revisiones de 1
-  segundo & webhooks firmados. Los monitores activos revisan cada segundo.
+- Usa los monitores de cuentas o de palabras clave de Xquik que revisan cada
+  segundo y envían webhooks firmados.
 
 ### Usa siempre la compilación más reciente
 

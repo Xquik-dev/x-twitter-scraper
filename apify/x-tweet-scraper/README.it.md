@@ -1107,8 +1107,8 @@ quando il suo divisore manca o vale 0.
 - Imposta `queryType: "Latest + Top"` per usare entrambe le modalità di ricerca
   di X in un'esecuzione. Deduplicazione & limiti dei risultati valgono per
   entrambe.
-- Usa i monitor di Xquik per account o parole chiave per controlli ogni secondo
-  & webhook firmati. I monitor attivi controllano ogni secondo.
+- Usa i monitor di Xquik per account o parole chiave che controllano ogni
+  secondo e inviano webhook firmati.
 
 ### Usa sempre la build più recente
 

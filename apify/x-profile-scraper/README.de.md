@@ -555,8 +555,8 @@ ist `null`, wenn ihr Divisor fehlt oder 0 ist.
 - Pack alle deine Profile in 1 Run. Jeder Run zahlt Apify dieselben Startkosten.
 - `maxConcurrency` legt fest, wie viele Profile gleichzeitig laufen. Der
   Standardwert ist die schnellste sichere Einstellung.
-- Nutze Account-Monitore von Xquik für Prüfungen im 1-Sekunden-Takt & signierte
-  Webhooks. Aktive Monitore prüfen jede Sekunde.
+- Nutze Account-Monitore von Xquik für signierte Webhooks. Aktive Monitore
+  prüfen jede Sekunde.
 
 Wähle `latest` für jeden Run, um jeden veröffentlichten Fix zu bekommen.
 Gespeicherte Tasks & Zeitpläne behalten ihre eigene Build-Auswahl, also lass sie

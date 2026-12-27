@@ -553,8 +553,8 @@ Nommez une colonne calculée dans `fields` ou `renameFields` pour l'ajouter.
   démarrage.
 - `maxConcurrency` fixe le nombre de profils traités en même temps. La valeur
   par défaut est le réglage sûr le plus rapide.
-- Utilisez les moniteurs de comptes Xquik pour des vérifications à la seconde &
-  des webhooks signés. Les moniteurs actifs vérifient chaque seconde.
+- Utilisez les moniteurs de comptes Xquik pour des webhooks signés. Les
+  moniteurs actifs vérifient chaque seconde.
 
 Choisissez `latest` pour chaque run afin d'obtenir chaque correctif publié. Les
 tâches enregistrées & les planifications gardent leur propre choix de build,
