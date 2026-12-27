@@ -92,9 +92,11 @@ it. Write more than 20 rows to a file instead of pasting them into chat.
 
 ## Webhooks
 
-The user creates webhooks outside the conversation. They add one at
-`https://dashboard.xquik.com/en/monitors/webhooks`. Or they run this exact
-request in their own environment. Never call it over MCP.
+The user creates webhooks and changes destinations outside the conversation.
+They manage webhooks or Telegram links at
+`https://dashboard.xquik.com/en/monitors/webhooks`, or run this exact request
+in their own environment. Never call `POST /webhooks`,
+`POST /webhooks/telegram`, or `PATCH /webhooks/{id}` over MCP.
 
 ```http
 POST https://xquik.com/api/v1/webhooks
@@ -114,7 +116,7 @@ receives events from the account's monitors that match its event types.
 | --- | --- |
 | Send a signed test and get `success` and `statusCode` in the response | `POST /webhooks/{id}/test` |
 | Check event deliveries, which leave out tests | `GET /webhooks/{id}/deliveries` |
-| Pause or deactivate. Deliveries stop, and the webhook is kept | `PATCH /webhooks/{id}` with `{"isActive": false}`, or `DELETE /webhooks/{id}` |
+| Pause or deactivate. Deliveries stop, and the webhook is kept | `DELETE /webhooks/{id}` over MCP or REST, or `PATCH /webhooks/{id}` with `{"isActive": false}` over REST |
 | Test, then resume a paused webhook | `POST /webhooks/{id}/resume` |
 
 ## Verify every delivery
