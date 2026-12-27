@@ -558,8 +558,8 @@ cuando su divisor falta o es 0.
   costo de inicio.
 - `maxConcurrency` define cuántos perfiles se ejecutan a la vez. El valor
   predeterminado es la configuración segura más rápida.
-- Usa los monitores de cuentas de Xquik para comprobaciones cada 1 segundo &
-  webhooks firmados. Los monitores activos comprueban cada segundo.
+- Usa los monitores de cuentas de Xquik para webhooks firmados. Los monitores
+  activos comprueban cada segundo.
 
 Selecciona `latest` en cada ejecución para recibir todas las correcciones
 publicadas. Las tareas guardadas & las programaciones conservan su propia

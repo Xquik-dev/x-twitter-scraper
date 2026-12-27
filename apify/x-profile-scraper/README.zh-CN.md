@@ -439,7 +439,7 @@ X 根据汇总的账号访问 IP 推断 `accountBasedIn`。这个标签不说明
 - 在 Apify API 中设置 `maxTotalChargeUsd`，或在 Console 中设置 Max cost per run。
 - 把所有个人资料放进 1 次运行。每次运行都要向 Apify 支付相同的启动成本。
 - `maxConcurrency` 设置同时处理的个人资料数量。默认值是最快且安全的设置。
-- 需要 1 秒级检查&签名 webhook 时，请使用 Xquik 账号监控。启用的监控每秒检查 1 次。
+- 需要签名 webhook 时，请使用 Xquik 账号监控。启用的监控每秒检查 1 次。
 
 每次运行都选择 `latest`，获取所有已发布的修复。已保存的任务&定时调度会保留各自的构建选择，所以请让它们保持在 `latest`。
 

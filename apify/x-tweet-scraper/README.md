@@ -1123,8 +1123,8 @@ when its divisor is missing or 0.
   search term.
 - Set `queryType: "Latest + Top"` to run both Twitter search modes in one run.
   Deduplication & result caps apply across both.
-- Use Xquik account or keyword monitors for 1-second checks & signed webhooks.
-  Active monitors check every second.
+- Use Xquik account or keyword monitors that check every second and deliver
+  signed webhooks.
 
 ### Always use the latest build
 

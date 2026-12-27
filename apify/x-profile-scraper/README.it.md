@@ -552,8 +552,8 @@ quando il suo divisore manca o vale 0.
   stesso costo di avvio.
 - `maxConcurrency` imposta quanti profili vengono elaborati in contemporanea. Il
   valore predefinito è l'impostazione sicura più veloce.
-- Usa i monitor degli account di Xquik per controlli a intervalli di 1 secondo &
-  webhook firmati. I monitor attivi controllano ogni secondo.
+- Usa i monitor degli account di Xquik per webhook firmati. I monitor attivi
+  controllano ogni secondo.
 
 Seleziona `latest` per ogni esecuzione per ricevere ogni correzione pubblicata.
 I task salvati & le pianificazioni mantengono la propria scelta di build, quindi

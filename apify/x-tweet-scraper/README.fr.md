@@ -1118,9 +1118,8 @@ Nommez une colonne calculée dans `fields` ou `renameFields` pour l'ajouter.
   chaque résultat avec son terme de recherche.
 - Réglez `queryType: "Latest + Top"` pour lancer les 2 modes de recherche X dans
   un seul run. La déduplication & les plafonds de résultats s'appliquent aux 2.
-- Utilisez les moniteurs de compte ou de mot-clé de Xquik pour des vérifications
-  chaque seconde & des webhooks signés. Les moniteurs actifs vérifient chaque
-  seconde.
+- Utilisez les moniteurs de compte ou de mot-clé de Xquik qui vérifient chaque
+  seconde et envoient des webhooks signés.
 
 ### Utilisez toujours la dernière build
 
