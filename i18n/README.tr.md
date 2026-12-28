@@ -161,8 +161,8 @@ gelebilir.
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
 - Bu deponun Skill'leri skills.sh'te 1.600+ kez kuruldu ([kaynak](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
-- Xquik'in Apify'daki X (Twitter) scraper Actor'larını 27.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 27894 -->
-- Xquik'in Apify'daki X (Twitter) scraper Actor'ları 18.000.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 18570102 -->
+- Xquik'in Apify'daki X (Twitter) scraper Actor'larını 27.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
+- Xquik'in Apify'daki X (Twitter) scraper Actor'ları 18.000.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
 - 4,26/5 puan, X Tweet Scraper için 20 Apify yorumundan ([kaynak](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
 2026-12-28 tarihinde kontrol edildi. Her sayıyı tarihi ve kaynağıyla [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) sayfasında ya da [JSON](https://xquik.com/trust.json) olarak görebilirsiniz.

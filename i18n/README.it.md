@@ -160,8 +160,8 @@ filtrata vuota può avere una pagina successiva.
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
 - 1600+ installazioni degli Skill di questo repository su skills.sh ([fonte](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
-- 27.000+ utenti degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-users 27894 -->
-- 18.000.000+ esecuzioni degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-runs 18570102 -->
+- 27.000+ utenti degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
+- 18.000.000+ esecuzioni degli Actor di scraping X (Twitter) di Xquik su Apify ([fonte](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
 - 4,26 su 5 per X Tweet Scraper da 20 recensioni su Apify ([fonte](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
 Verificato il 2026-12-28. Ogni numero con data e fonte è su [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) o in [JSON](https://xquik.com/trust.json).
