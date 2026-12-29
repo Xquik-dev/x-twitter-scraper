@@ -5,7 +5,7 @@ license: MIT
 metadata:
   internal: true
   author: Xquik
-  version: "2.8.1"
+  version: "2.8.2"
   openclaw:
     requires:
       env:

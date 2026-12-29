@@ -1,6 +1,6 @@
 ---
 name: xquik-mcp
-description: Connect, verify, and troubleshoot Xquik's remote MCP server. Use when a user needs MCP setup, OAuth recovery, tool discovery, endpoint execution, or a connection check in ChatGPT, Claude, Codex, Cursor, VS Code, or another compatible client. Covers the endpoint, OAuth and the API key fallback, the docs, search, and execute tools with their inputs and outputs, errors, and the confirmation rules for metered, persistent, or state-changing write calls. Not affiliated with X Corp.
+description: Connect, verify, and troubleshoot Xquik's remote MCP server. Use when a user needs MCP setup, OAuth recovery, tool discovery, endpoint execution, or a connection check in ChatGPT, Claude, Codex, Cursor, VS Code, or another compatible client. Covers the endpoint, OAuth and the API key fallback, the docs, search, execute, and whoami tools with their inputs and outputs, errors, and the confirmation rules for metered, persistent, or state-changing write calls. Not affiliated with X Corp.
 license: MIT
 metadata:
   author: Xquik

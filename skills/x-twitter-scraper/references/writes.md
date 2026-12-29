@@ -13,7 +13,7 @@ Pass that account in `account` as a handle without `@` or an account ID.
   An effect reads like "a new post appears on @my_brand for its followers".
 - A post or reply costs 30 credits, plus 2 per started MB of media.
   Likes, reposts, bookmarks, follows, blocks, mutes, DMs & deletes cost 10 credits each.
-- A write that signs in to your X account adds 10 credits.
+- A write may need up to 2 sign-ins to your X account at 10 credits each.
   Xquik refunds them if the sign-in fails. It signs in when no working
   session exists or X rejects one. Name this possible fee in every preview.
 - Itemize each operation, lookups included, with rates, total credits &

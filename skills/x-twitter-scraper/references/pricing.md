@@ -34,7 +34,7 @@ has the details.
 | Trends | 1 per request |
 | Post or reply | 30, plus 2 per started MB of media |
 | Like, repost, follow, DM, delete or media upload | 10 each |
-| Sign-in a write needs, refunded if it fails | 10 |
+| Sign-in a write needs (up to 2 per write, refunded if it fails) | 10 each |
 | Active monitor | 30 per hour, 720 a day |
 | Giveaway draw | 2 base, plus 1 per inspected reply, reposter read or follow check |
 
@@ -61,7 +61,8 @@ searches, failed calls, and filtered-out or duplicate rows cost 0 credits.
 
 ## Apify Actors
 
-Each Actor costs $0.00015 per delivered result on every paid Apify
-plan. Monitor Actors cost $0.0045 per monitor hour.
-Apify bills platform use separately. Free-plan runs return only a notice and 0
-scraped or generated items.
+Every Xquik Apify Actor requires a paid Apify plan. Free-plan runs return only
+a notice and 0 scraped or generated items. Each of the 17 scraper and tracker
+Actors costs $0.00015 per delivered result on every paid Apify plan. The 6 AI
+analysis Actors cost $0.0003 per analyzed tweet. The 4 monitor Actors cost
+$0.0045 per monitor hour. Apify bills platform use separately.

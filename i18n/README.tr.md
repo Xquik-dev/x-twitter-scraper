@@ -215,7 +215,7 @@ Filtre, dışa aktarma, izleme, webhook ve istemciler tek hizmette çalışır.
 
 ## Paket ve MCP ayrıntıları
 
-`x-developer` v2.8.1 paketinde Skill'ler ve eklenti meta verileri bulunur.
+`x-developer` v2.8.2 paketinde Skill'ler ve eklenti meta verileri bulunur.
 Barındırılan MCP sunucusunda `docs`, `search`, `execute` ve `whoami` araçları vardır.
 `whoami` aracı değişmeyen Xquik hesap `id` değerini döndürür.
 Güncel istemciler `server/discover` ile `2026-07-28` MCP sürümünde anlaşır.

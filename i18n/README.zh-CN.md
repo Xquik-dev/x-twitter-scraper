@@ -203,7 +203,7 @@ Xquik 只对已交付、不重复且符合过滤条件的结果收费。
 
 ## 软件包与 MCP 合同
 
-`x-developer` v2.8.1 包含 Skills 和插件元数据。
+`x-developer` v2.8.2 包含 Skills 和插件元数据。
 托管 MCP 提供 `docs`、`search`、`execute` 和 `whoami`。
 `whoami` 返回不变的 Xquik 账号 `id`。
 最新客户端通过 `server/discover` 协商 MCP 协议版本 `2026-07-28`。

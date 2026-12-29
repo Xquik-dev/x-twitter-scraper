@@ -209,7 +209,7 @@ Xquik은 필터에 맞고 중복되지 않은 결과를 전달했을 때만 요�
 
 ## 패키지와 MCP 계약
 
-`x-developer` v2.8.1에는 Skills와 플러그인 메타데이터가 포함됩니다.
+`x-developer` v2.8.2에는 Skills와 플러그인 메타데이터가 포함됩니다.
 호스팅 MCP는 `docs`, `search`, `execute`, `whoami`를 제공합니다.
 `whoami`는 변경되지 않는 Xquik 계정 `id`를 반환합니다.
 최신 클라이언트는 `server/discover`로 MCP 프로토콜 `2026-07-28`을 협상합니다.

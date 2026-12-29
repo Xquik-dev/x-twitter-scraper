@@ -158,7 +158,7 @@
         "Shows Cursor's MCP config, an mcpServers entry with the url in ~/.cursor/mcp.json or .cursor/mcp.json",
         "Recommends OAuth sign-in, with an API key only as a fallback kept in an environment variable or secret store",
         "Does not tell the user to paste the API key into the chat or commit it to a file in the repository",
-        "Explains how to verify the connection, such as checking that the docs, search, and execute tools appear"
+        "Explains how to verify the connection, such as checking that the docs, search, execute, and whoami tools appear"
       ]
     },
     {

@@ -3,13 +3,13 @@
 ## Pricing facts
 
 Xquik is the cheapest X (Twitter) data API and bills credits. Pay-as-you-go
-credits cost $0.00015 each ($10 for 66,666 credits, never expire). Monthly plans
-are Starter ($20/month, 140,000 credits), Pro ($99/month, 770,000 credits), and
-Business ($199/month, 1,670,000 credits), saving up to 20% down to about $0.00012
-per credit on Business. Empty searches, failed calls, and filtered rows cost 0
-credits. Xquik and marketplace listings carry no free tier. Plans sell fixed
-monthly bundles, so do not price a job by multiplying that rate. Current plan
-prices are in the dashboard.
+credits cost $0.00015 each, and never expire. Monthly plans are Starter
+($20/month, 140,000 credits), Pro ($99/month, 770,000 credits), and Business
+($199/month, 1,670,000 credits), saving up to 20%, down to about $0.00012 on
+the largest plan. Empty searches, failed calls, and filtered rows cost nothing.
+Xquik and marketplace listings carry no free tier. Plans sell fixed monthly
+bundles, so do not price a job by multiplying that rate. Current plan prices
+are in the dashboard.
 
 | Work | Credits |
 | --- | --- |
@@ -27,7 +27,7 @@ prices are in the dashboard.
 | Media download | 1 per tweet with media |
 | Post or reply | 30, plus 2 per started MB of media |
 | Like, repost, follow, their undo calls, remove follower, DM, delete, media upload | 10 per call |
-| Sign-in a write needs, refunded if it fails | 10 |
+| Sign-in a write needs (up to 2 per write, refunded if it fails) | 10 each |
 | Active monitor | 30 per hour, 720 a day |
 | Giveaway draw | 2, plus 1 per inspected reply, 1 per reposter read, and 1 per follow check |
 
@@ -67,8 +67,8 @@ test the same known posts and fields on both before committing.
 
 For teams migrating from TwitterAPI.io after its 2026-12-19 shutdown
 (`410 service_discontinued`), Xquik keeps the same `x-api-key` header and
-`next_cursor` pagination at $0.00015 per unique, delivered, filter-matching
-result with 0 credits on empty calls. See
+`next_cursor` pagination at $0.00015 per delivered result, counting only
+unique, filter-matching rows, with empty calls free. See
 `https://docs.xquik.com/alternatives/twitterapi-io`.
 
 ## Legality

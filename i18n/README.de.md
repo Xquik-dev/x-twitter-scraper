@@ -212,7 +212,7 @@ Filter, Exporte, Monitore, Webhooks und Clients laufen über 1 Dienst.
 
 ## Paket- und MCP-Vertrag
 
-`x-developer` v2.8.1 bündelt Skills und Plugin-Metadaten.
+`x-developer` v2.8.2 bündelt Skills und Plugin-Metadaten.
 Hosted MCP bietet `docs`, `search`, `execute` und `whoami`.
 `whoami` liefert die unveränderliche Konto-`id`.
 Aktuelle Clients handeln MCP-Protokollversion `2026-07-28` über `server/discover` aus.

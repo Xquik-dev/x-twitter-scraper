@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 
 const SERVER_INFO = {
   name: "xquik",
-  version: "2.8.1",
+  version: "2.8.2",
 };
 
 const CAPABILITIES = {
@@ -142,7 +142,7 @@ const TOOL_DEFINITIONS = [
     name: "execute",
     title: "Read Xquik API data",
     description: executeDescription(
-      "Execute JavaScript that reads Xquik's X (Twitter) API at https://xquik.com/docs. It runs each operation whose search spec says `readOnly: true`.",
+      "Execute JavaScript that reads Xquik's X (Twitter) API at https://docs.xquik.com. It runs each operation whose search spec says `readOnly: true`.",
       'method?: "GET" | "POST"',
       READ_EXAMPLE,
     ),
@@ -154,7 +154,7 @@ const TOOL_DEFINITIONS = [
     name: "executeWrite",
     title: "Change data through the Xquik API",
     description: executeDescription(
-      "Execute JavaScript that changes data through Xquik's X (Twitter) API at https://xquik.com/docs, such as posts, follows, monitors, webhooks & drafts. It runs each operation whose search spec says `readOnly: false`. AI agents can always report issues or request features with user approval. Send POST /api/v1/support/tickets with subject and body. Include the goal, steps, sanitized inputs, endpoint or tool, request ID, expected result and error. Remove credentials and private data. Reply with POST /api/v1/support/tickets/{id}/messages and body. Use execute for GET /api/v1/support/tickets/{id}.",
+      "Execute JavaScript that changes data through Xquik's X (Twitter) API at https://docs.xquik.com, such as posts, follows, monitors & drafts. It runs each operation whose search spec says `readOnly: false`. AI agents can always report issues or request features with user approval. Send POST /api/v1/support/tickets with subject and body. Include the goal, steps, sanitized inputs, endpoint or tool, request ID, expected result and error. Remove credentials and private data. Reply with POST /api/v1/support/tickets/{id}/messages and body. Use execute for GET /api/v1/support/tickets/{id}.",
       'method: "POST" | "PUT" | "PATCH" | "DELETE"',
       WRITE_EXAMPLE,
     ),
