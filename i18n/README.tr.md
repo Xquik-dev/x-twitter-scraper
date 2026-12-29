@@ -68,13 +68,12 @@ lh skill list --source market
 
 ### Codex
 
-Marketplace'i ekleyin, eklentiyi kurup doğrulayın, sonra MCP sunucusunu API anahtarınızla ekleyin.
+Marketplace'i ekleyin, eklentiyi kurup doğrulayın, `XQUIK_API_KEY` değerini parola yöneticinizden veya işletim sisteminizin gizli deposundan yükleyin (ya da kabuk satırına anahtar yazmadan `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` ile gizlice okuyun), sonra MCP sunucusunu API anahtarınızla ekleyin.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -102,11 +101,9 @@ Xquik API anahtarı yeterlidir.
 Bağlı X hesapları yalnızca gönderi paylaşma ve yazma işlemleri için kullanılır.
 
 [Xquik panelinden](https://dashboard.xquik.com/tr/api-keys) bir API anahtarı oluşturun.
-Anahtarı `XQUIK_API_KEY` olarak saklayın ve sınırlı bir tweet araması yapın.
+Anahtarı bir kabuk satırına yazmadan parola yöneticinizden veya gizli deponuzdan `XQUIK_API_KEY` ortam değişkenine yükleyin (ya da `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` ile gizlice okuyun) ve sınırlı bir tweet araması yapın.
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \

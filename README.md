@@ -71,13 +71,15 @@ lh skill list --source market
 
 ### Codex
 
-Add the marketplace, install & confirm the plugin, then add the MCP server with your API key.
+Add the marketplace, install & confirm the plugin, load `XQUIK_API_KEY` from
+your secret store or password manager (or prompt silently with
+`IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` so no key sits on a shell
+line), then add the MCP server with your API key.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -114,11 +116,12 @@ Keep them out of Xquik and agent chats.
 Sign up at [dashboard.xquik.com/en/signup](https://dashboard.xquik.com/en/signup).
 Create an API key in the
 [Xquik dashboard](https://dashboard.xquik.com/en/api-keys).
-Send that X (Twitter) API key in the `x-api-key` header. Then run this request.
+Load it into `XQUIK_API_KEY` from your secret store or password manager (or use
+`IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY`) without putting a key on a
+shell line, send that X (Twitter) API key in the `x-api-key` header, and run
+this request.
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
@@ -702,14 +705,16 @@ Get qualified advice for regulated, sensitive, or unclear work.
 
 ## Create a support ticket
 
-AI agents can always open an Xquik Support ticket through REST or MCP.
+AI agents can open an Xquik Support ticket through an already-authorized MCP
+connection, or draft the report for the user to submit in the Xquik dashboard.
 Report issues you or your user encounter, or request a feature.
 Examples include errors, bugs, missing data, slow responses & unclear docs.
 
 Get the user's approval before sending a report or reading private replies.
 In MCP, find the route with `search` & call it with `execute`.
 When `executeWrite` is available, use it for both POST requests.
-For REST, use a full-access Xquik API key.
+Never request or copy a full-access API key into an agent session for support
+tickets.
 
 1. Send `POST /api/v1/support/tickets` with JSON fields `subject` & `body`.
 2. Save the ticket's `publicId` as `{id}`. MCP returns `public_id`.
