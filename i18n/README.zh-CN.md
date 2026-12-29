@@ -24,7 +24,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X（Twitter）
 
 <!-- trust:win:start -->
 
-2026-10-15 的测试中，Xquik X Tweet Scraper 每秒读取 170 条推文，每 1,000 条 $0.155。4 个竞品 Actor 中最快的每秒读取 12.5 条，最便宜的每 1,000 条 $0.173。[比较每次运行](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多数竞品 Actor 在过滤和去重之前就计费。Xquik 只对交付的、不重复且符合筛选条件的结果计费。
+2026-10-15 的测试中，Xquik X Tweet Scraper 每秒读取 170 条推文，每条 $0.000155。4 个竞品 Actor 中最快的每秒读取 12.5 条，最便宜的每条 $0.000173。[比较每次运行](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多数竞品 Actor 在过滤和去重之前就计费。Xquik 只对交付的、不重复且符合筛选条件的结果计费。
 
 <!-- trust:win:end -->
 
@@ -63,13 +63,12 @@ lh skill list --source market
 
 ### Codex
 
-添加市场，安装并确认插件，然后使用 API 密钥添加 MCP 服务器。
+添加市场，安装并确认插件，从密码管理器或系统密钥库加载 `XQUIK_API_KEY`（也可以用 `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` 静默读取，避免在命令行中明文输入密钥），然后使用 API 密钥添加 MCP 服务器。
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -92,11 +91,9 @@ gemini skills list
 已连接的 X 账号仅用于发帖和写入操作。
 
 在 [Xquik 控制台](https://dashboard.xquik.com/zh/api-keys)创建 API 密钥。
-将密钥保存为 `XQUIK_API_KEY`，然后运行有结果上限的搜索。
+请勿在命令行中明文输入密钥，而是从密码管理器或系统密钥库将其加载到 `XQUIK_API_KEY`（或使用 `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` 静默读取），然后运行有结果上限的搜索。
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
@@ -148,12 +145,12 @@ type SearchResponse = {
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 本仓库的 Skill 在 skills.sh 上至少安装了 1,500 次 ([来源](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
-- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少有 24,000 位用户 ([来源](https://apify.com/xquik)) <!-- trust:apify-users 24642 -->
-- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少运行了 16,000,000 次 ([来源](https://apify.com/xquik)) <!-- trust:apify-runs 16210023 -->
+- 本仓库的 Skill 在 skills.sh 上至少安装了 1,600 次 ([来源](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
+- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少有 27,000 位用户 ([来源](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
+- Xquik 在 Apify 上的 X（Twitter）抓取 Actor 至少运行了 18,000,000 次 ([来源](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
 - X Tweet Scraper 在 Apify 上获得 4.26 分（满分 5 分），共 20 条评价 ([来源](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-检查日期为 2026-12-21。可在 [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) 查看每个数字的日期和来源，也可获取 [JSON](https://xquik.com/trust.json)。
+检查日期为 2026-12-28。可在 [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) 查看每个数字的日期和来源，也可获取 [JSON](https://xquik.com/trust.json)。
 
 <!-- trust:end -->
 
@@ -311,7 +308,7 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 
 ```bash
 npm install --global x-twitter-scraper-cli
-# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.14.0'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \

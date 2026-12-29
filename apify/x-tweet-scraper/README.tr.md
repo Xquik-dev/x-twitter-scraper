@@ -1114,8 +1114,8 @@ eksik veya 0 olan bir oran `null` olur.
   `includeSearchTerms: true` ayarla.
 - İki X arama modunu tek çalıştırmada kullanmak için `queryType: "Latest + Top"`
   ayarla. Tekilleştirme & sonuç sınırları ikisi için birlikte geçerlidir.
-- 1 saniyelik kontroller & imzalı webhook'lar için Xquik hesap veya anahtar
-  kelime izleyicilerini kullan. Etkin izleyiciler her saniye kontrol eder.
+- Her saniye kontrol edip imzalı webhook gönderen Xquik hesap veya anahtar kelime
+  izleyicilerini kullan.
 
 ### Her zaman en güncel derlemeyi kullan
 

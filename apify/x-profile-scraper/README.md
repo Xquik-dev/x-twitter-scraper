@@ -555,8 +555,8 @@ when its divisor is missing or 0.
 - Put all your profiles in 1 run. Each run pays Apify the same start cost.
 - `maxConcurrency` sets how many profiles run at once. The default is the
   fastest safe setting.
-- Use Xquik account monitors for 1-second checks & signed webhooks. Active
-  monitors check every second.
+- Use Xquik account monitors for signed webhooks. Active monitors check every
+  second.
 
 Select `latest` for every run to get every published fix. Saved tasks &
 schedules keep their own build choice, so keep it on `latest`.

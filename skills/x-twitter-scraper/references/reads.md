@@ -73,7 +73,7 @@ username or numeric ID.
 | `GET /x/users/{id}/tweets` | `pageSize` (1 to 300, default 20), `sinceTime`, `untilTime`, `includeReplies` (default `false`), tweet filters, `cursor` |
 | `GET /x/users/{id}/replies` | With Replies timeline. Takes `pageSize` (1 to 300), `sinceTime`, `untilTime`, tweet filters, `cursor` |
 | `GET /x/users/{id}/media` | `pageSize` (1 to 100), tweet filters, `cursor` |
-| `GET /x/users/{id}/mentions` | `pageSize` (1 to 100), `sinceTime`, `untilTime`, tweet filters, `cursor` |
+| `GET /x/users/{id}/mentions` | `pageSize` (1 to 100), `sinceTime`, `untilTime`, tweet filters, `cursor`. Read only on explicit user request for a named account and small cap |
 | `GET /x/users/{id}/likes` | `pageSize` (1 to 100), tweet filters, `cursor`. Account-scoped owner likes |
 | `GET /x/users/batch/tweets` | Newest posts of up to 20 users. Takes `ids` or `usernames` (comma-separated, send 1 of the 2), `pageSize` (1 to 20) |
 | `GET /x/users/{id}/articles` | Posts on the Articles tab, newest first. Takes `pageSize` (1 to 100), tweet filters, `cursor`. Read the full text with `GET /x/articles/{tweetId}` |
@@ -83,6 +83,10 @@ username or numeric ID.
 | `GET /x/users/{id}/live` | Whether the user broadcasts live video now, with the latest broadcast |
 | `GET /x/users/{id}/lists` | Public Lists the user created. Takes `pageSize` (1 to 100), `cursor` |
 | `GET /x/users/{id}/list-memberships` | Public Lists that include the user. Takes `pageSize` (1 to 100), `cursor` |
+
+For DM history or notifications routes outside this skill, see
+`https://docs.xquik.com/api-reference/x/dm-history` and
+`https://docs.xquik.com/api-reference/x/notifications`.
 
 For verification, `isBlueVerified` means X shows the blue badge. `isVerified` and
 `verified` mean X marks the profile as verified. `verifiedType` names the kind,

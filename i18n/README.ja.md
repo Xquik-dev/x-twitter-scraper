@@ -24,7 +24,7 @@ Xquik は世界最速かつ最安値の X（Twitter）スクレイパーサー�
 
 <!-- trust:win:start -->
 
-2026-10-15 の計測で、Xquik X Tweet Scraper は毎秒 170 件のツイートを読み取り、1,000 件あたり $0.155 でした。競合 4 件の Actor のうち最速は毎秒 12.5 件、最安は 1,000 件あたり $0.173 でした。[各実行を比較する](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多くの競合 Actor はフィルターと重複除去の前に課金します。Xquik は、届けた重複のない、フィルターに合う結果だけに課金します。
+2026-10-15 の計測で、Xquik X Tweet Scraper は毎秒 170 件のツイートを読み取り、1 件あたり $0.000155 でした。競合 4 件の Actor のうち最速は毎秒 12.5 件、最安は 1 件あたり $0.000173 でした。[各実行を比較する](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper)。多くの競合 Actor はフィルターと重複除去の前に課金します。Xquik は、届けた重複のない、フィルターに合う結果だけに課金します。
 
 <!-- trust:win:end -->
 
@@ -63,13 +63,12 @@ lh skill list --source market
 
 ### Codex
 
-マーケットプレイスを追加し、プラグインをインストールして確認したら、API キーを使って MCP サーバーを登録します。
+マーケットプレイスを追加し、プラグインをインストールして確認したら、パスワードマネージャーまたはシークレットストアから `XQUIK_API_KEY` を読み込み（コマンド行にキーを直接書かないよう `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` で非表示入力することもできます）、API キーを使って MCP サーバーを登録します。
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -92,11 +91,9 @@ Xquik API キーだけを使います。
 接続した X アカウントは投稿や書き込み操作にのみ使用します。
 
 [Xquik ダッシュボード](https://dashboard.xquik.com/ja/api-keys)で API キーを作成します。
-`XQUIK_API_KEY` として保存し、件数を制限した検索を実行します。
+コマンド行にキーを直接書かず、パスワードマネージャーまたはシークレットストアから `XQUIK_API_KEY` を読み込んで（または `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` で非表示入力して）、件数を制限した検索を実行します。
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
@@ -148,12 +145,12 @@ type SearchResponse = {
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- このリポジトリの Skill は skills.sh で 1,500 回以上インストールされています ([出典](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
-- Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 24,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 24642 -->
-- Apify にある Xquik の X（Twitter）スクレイパー Actor は 16,000,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 16210023 -->
+- このリポジトリの Skill は skills.sh で 1,600 回以上インストールされています ([出典](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
+- Apify にある Xquik の X（Twitter）スクレイパー Actor の利用者は 27,000 人以上です ([出典](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
+- Apify にある Xquik の X（Twitter）スクレイパー Actor は 18,000,000 回以上実行されています ([出典](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
 - X Tweet Scraper は Apify で 20 件のレビューから 5 点中 4.26 点です ([出典](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-2026-12-21 に確認しました。各数値の日付と出典は [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) か [JSON](https://xquik.com/trust.json) で確認できます。
+2026-12-28 に確認しました。各数値の日付と出典は [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) か [JSON](https://xquik.com/trust.json) で確認できます。
 
 <!-- trust:end -->
 
@@ -311,7 +308,7 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 
 ```bash
 npm install --global x-twitter-scraper-cli
-# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.14.0'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \

@@ -29,7 +29,7 @@ Xquik은 독립 서비스이며 X Corp.과 제휴 관계가 없습니다.
 
 <!-- trust:win:start -->
 
-2026-10-15 측정에서 Xquik X Tweet Scraper는 초당 트윗 170개를 읽었고 1,000개당 $0.155였습니다. 경쟁 Actor 4개 중 가장 빠른 것은 초당 12.5개, 가장 저렴한 것은 1,000개당 $0.173였습니다. [각 실행 비교하기](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). 대부분의 경쟁 Actor는 필터링과 중복 제거 전에 과금합니다. Xquik은 전달된 고유하고 필터에 맞는 결과에만 과금합니다.
+2026-10-15 측정에서 Xquik X Tweet Scraper는 초당 트윗 170개를 읽었고 1개당 $0.000155 들었습니다. 경쟁 Actor 4개 중 가장 빠른 것은 초당 12.5개였고, 가장 저렴한 것은 1개당 $0.000173 들었습니다. [각 실행 비교하기](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). 대부분의 경쟁 Actor는 필터링과 중복 제거 전에 과금합니다. Xquik은 전달된 고유하고 필터에 맞는 결과에만 과금합니다.
 
 <!-- trust:win:end -->
 
@@ -68,13 +68,12 @@ lh skill list --source market
 
 ### Codex
 
-마켓플레이스를 추가하고 플러그인을 설치해 확인한 뒤 API 키로 MCP 서버를 등록하세요.
+마켓플레이스를 추가하고 플러그인을 설치해 확인한 뒤 비밀번호 관리자나 시크릿 저장소에서 `XQUIK_API_KEY`를 불러오거나(`IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY`로 셸 명령줄에 키를 적지 않고 입력할 수 있습니다) API 키로 MCP 서버를 등록하세요.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -97,11 +96,9 @@ Xquik API 키만 사용합니다.
 연결된 X 계정은 게시와 쓰기 작업에만 사용됩니다.
 
 [Xquik 대시보드](https://dashboard.xquik.com/ko/api-keys)에서 API 키를 만드세요.
-키를 `XQUIK_API_KEY`로 저장하고 결과 수를 제한한 검색을 실행합니다.
+셸 명령줄에 키를 직접 적지 말고 비밀번호 관리자나 시크릿 저장소에서 `XQUIK_API_KEY`를 불러온 뒤(또는 `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY`로 입력한 뒤) 결과 수를 제한한 검색을 실행합니다.
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
@@ -154,12 +151,12 @@ type SearchResponse = {
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 이 저장소의 Skill은 skills.sh에서 1,500회 이상 설치되었습니다 ([출처](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
-- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor 사용자는 24,000명 이상입니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-users 24642 -->
-- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor는 16,000,000회 이상 실행되었습니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-runs 16210023 -->
+- 이 저장소의 Skill은 skills.sh에서 1,600회 이상 설치되었습니다 ([출처](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
+- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor 사용자는 27,000명 이상입니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
+- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor는 18,000,000회 이상 실행되었습니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
 - X Tweet Scraper는 Apify 리뷰 20개에서 5점 만점에 4.26점입니다 ([출처](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-2026-12-21에 확인했습니다. 각 숫자의 날짜와 출처는 [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) 또는 [JSON](https://xquik.com/trust.json)에서 볼 수 있습니다.
+2026-12-28에 확인했습니다. 각 숫자의 날짜와 출처는 [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) 또는 [JSON](https://xquik.com/trust.json)에서 볼 수 있습니다.
 
 <!-- trust:end -->
 
@@ -317,7 +314,7 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 
 ```bash
 npm install --global x-twitter-scraper-cli
-# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.14.0'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \

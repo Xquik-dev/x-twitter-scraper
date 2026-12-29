@@ -7,7 +7,7 @@
 Use this X (Twitter) scraper & X (Twitter) data API by Xquik to search tweets & posts.
 Run X (Twitter) search, export X (Twitter) followers & track X (Twitter) trends.
 Read profiles, timelines, threads & replies through REST, MCP, SDKs, CLI, webhooks & Apify.
-Pay-as-you-go reads cost USD 0.00015 per result, or USD 0.15 per 1,000 results.
+Pay-as-you-go reads cost USD 0.00015 per result.
 It's a pay-per-use X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
 
 Xquik is the world's fastest and cheapest X (Twitter) scraper service with the most complete X (Twitter) data.
@@ -29,7 +29,7 @@ Xquik is independent and not affiliated with X Corp.
 
 <!-- trust:win:start -->
 
-The Xquik X Tweet Scraper read 170 tweets per second on 2026-10-15. That cost $0.155 per 1,000. The fastest of 4 rival Actors read 12.5 per second. The cheapest cost $0.173 per 1,000. [Compare each run](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Most rival Actors charge before they filter or drop repeats. Xquik charges only for delivered, unique, filter-matching results.
+The Xquik X Tweet Scraper read 170 tweets per second on 2026-10-15. That cost $0.000155 per tweet. The fastest of 4 rival Actors read 12.5 per second. The cheapest cost $0.000173 per tweet. [Compare each run](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Most rival Actors charge before they filter or drop repeats. Xquik charges only for delivered, unique, filter-matching results.
 
 <!-- trust:win:end -->
 
@@ -71,13 +71,15 @@ lh skill list --source market
 
 ### Codex
 
-Add the marketplace, install & confirm the plugin, then add the MCP server with your API key.
+Add the marketplace, install & confirm the plugin, load `XQUIK_API_KEY` from
+your secret store or password manager (or prompt silently with
+`IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` so no key sits on a shell
+line), then add the MCP server with your API key.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -114,11 +116,12 @@ Keep them out of Xquik and agent chats.
 Sign up at [dashboard.xquik.com/en/signup](https://dashboard.xquik.com/en/signup).
 Create an API key in the
 [Xquik dashboard](https://dashboard.xquik.com/en/api-keys).
-Send that X (Twitter) API key in the `x-api-key` header. Then run this request.
+Load it into `XQUIK_API_KEY` from your secret store or password manager (or use
+`IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY`) without putting a key on a
+shell line, send that X (Twitter) API key in the `x-api-key` header, and run
+this request.
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
@@ -214,12 +217,12 @@ Use a Guest Wallet or an Xquik API key for search and timeline reads.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1,500+ installs of this repo's Skills on skills.sh ([source](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
-- 24,000+ users of Xquik's X (Twitter) scraper Actors on Apify ([source](https://apify.com/xquik)) <!-- trust:apify-users 24642 -->
-- 16,000,000+ runs of Xquik's X (Twitter) scraper Actors on Apify ([source](https://apify.com/xquik)) <!-- trust:apify-runs 16210023 -->
+- 1,600+ installs of this repo's Skills on skills.sh ([source](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
+- 27,000+ users of Xquik's X (Twitter) scraper Actors on Apify ([source](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
+- 18,000,000+ runs of Xquik's X (Twitter) scraper Actors on Apify ([source](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
 - 4.26 of 5 for the X Tweet Scraper from 20 Apify reviews ([source](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-Checked on 2026-12-21. See each number with its date & source on [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) or as [JSON](https://xquik.com/trust.json).
+Checked on 2026-12-28. See each number with its date & source on [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) or as [JSON](https://xquik.com/trust.json).
 
 <!-- trust:end -->
 
@@ -235,16 +238,16 @@ Xquik and marketplace listings carry no free tier.
 
 | Plan or operation | Price or credit cost | Effective rate | Notes |
 | --- | --- | --- | --- |
-| Pay-as-you-go (PAYG) top-up | USD 10 for 66,666 credits | USD 0.00015 per credit, or USD 0.15 per 1,000 | Credits never expire. |
-| Starter plan | USD 20 a month for 140,000 credits | USD 0.143 per 1,000 | Saves 4% versus PAYG. Unused credits carry over. |
-| Pro plan | USD 99 a month for 770,000 credits | USD 0.129 per 1,000 | Saves 14% versus PAYG. Unused credits carry over. |
-| Business plan | USD 199 a month for 1.67M credits | USD 0.119 per 1,000 | Saves 20% versus PAYG. Unused credits carry over. |
+| Pay-as-you-go (PAYG) top-up | USD 10 for 66,666 credits | USD 0.00015 per credit | Credits never expire. |
+| Starter plan | USD 20 a month for 140,000 credits | USD 0.000143 per result | Saves 4% versus PAYG. Unused credits carry over. |
+| Pro plan | USD 99 a month for 770,000 credits | USD 0.000129 per result | Saves 14% versus PAYG. Unused credits carry over. |
+| Business plan | USD 199 a month for 1.67M credits | USD 0.00012 per result | Saves 20% versus PAYG. Unused credits carry over. |
 | Public reads | 1 credit per delivered result | USD 0.00015 PAYG | Tweets, profiles, followers, and replies. Articles cost 5 credits. AI post analysis costs 2. |
 | Trends (`GET /api/v1/x/trends`) | 1 credit per request | USD 0.00015 PAYG | Up to 50 trends per request. |
 | Standard writes and DMs | 10 credits per call | USD 0.0015 PAYG | Likes, reposts, follows, bookmarks, deletes, and direct messages. |
 | Create post or reply | 30 credits text-only | USD 0.0045 PAYG | Adds 2 credits per started MB of media. |
 | Active monitor | 30 credits per active monitor-hour | USD 0.108 a day PAYG | Stored events and signed webhook deliveries included. |
-| Empty, failed, or filtered calls | 0 credits | USD 0 | Bad input, empty searches, and retries cost zero. |
+| Empty, failed, or filtered calls | 0 credits | USD 0 | Bad input, empty searches, and failed requests cost zero. |
 
 Server-side filters remove unwanted tweets before billing.
 An estimate shows usage before each bulk job.
@@ -402,7 +405,7 @@ attachments. Read the [MCP setup guide](skills/xquik-mcp/references/mcp-setup.md
 
 ```bash
 npm install --global x-twitter-scraper-cli
-# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.14.0'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \
@@ -584,8 +587,8 @@ stable IDs. Have a lawful purpose and a deletion plan for collected data.
 
 | Option | Pricing and billing model | Empty calls and filters | Setup and capabilities |
 | --- | --- | --- | --- |
-| Xquik | USD 0.00015 PAYG (USD 0.15 per 1,000), down to USD 0.119 per 1,000 on Business (USD 199 per month). Starter is USD 20 per month (140K credits) and Pro is USD 99 per month (770K credits) | 0 credits on empty, failed, duplicate, or filtered results | Public reads run on Xquik's own infrastructure with 1 API key. REST, 8 SDKs, CLI, remote MCP, signed webhooks, 24 extraction types, and Apify Actors |
-| Official X API pay-per-use | USD 0.005 per post read (USD 5.00 per 1,000, 33x Xquik), USD 0.010 per user or follower (66x Xquik), USD 0.015 per text post (USD 0.200 with URL), verified 2026-12-21 on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing) | Per-resource billing, 3,000,000 monthly post read cap before Enterprise | Requires an official X (Twitter) developer account and custom export, retry, and webhook code |
+| Xquik | USD 0.00015 per result PAYG, down to USD 0.00012 per result on Business (USD 199 per month). Starter is USD 20 per month (140K credits) and Pro is USD 99 per month (770K credits) | 0 credits on empty, failed, duplicate, or filtered results | Public reads run on Xquik's own infrastructure with 1 API key. REST, 8 SDKs, CLI, remote MCP, signed webhooks, 24 extraction types, and Apify Actors |
+| Official X API pay-per-use | USD 0.005 per post read (33x Xquik), USD 0.010 per user or follower (66x Xquik), USD 0.015 per text post (USD 0.200 with URL), verified 2026-12-21 on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing) | Per-resource billing, 3,000,000 monthly post read cap before Enterprise | Requires an official X (Twitter) developer account and custom export, retry, and webhook code |
 | Official X API Basic (legacy USD 200 per month) and Pro (legacy USD 5,000 per month) | Fixed monthly tiers deprecated by X in favor of pay-per-use credits (see X developer community notices for [Basic](https://devcommunity.x.com/t/266305) and [Pro](https://devcommunity.x.com/t/273255)) | Fixed tier caps | Required developer app approval and fixed monthly commitments |
 | TwitterAPI.io | Permanently shut down on 2026-12-19 (`HTTP 410 service_discontinued`) | Previously billed a USD 0.00015 minimum even on empty calls | Discontinued. Migrate to Xquik below |
 | Apify Actors | Across 27 Xquik Actors on every paid Apify plan: 17 scrapers and trackers cost USD 0.00015 per unique, delivered, filter-matching result, 6 AI analysis Actors cost USD 0.0003 per analyzed tweet, and 4 monitoring Actors cost USD 0.0045 per monitor-hour | Most other Actors charge before filtering or deduplication | Console runs, schedules, datasets, and integrations. Platform usage is separate |
@@ -703,14 +706,16 @@ Get qualified advice for regulated, sensitive, or unclear work.
 
 ## Create a support ticket
 
-AI agents can always open an Xquik Support ticket through REST or MCP.
+AI agents can open an Xquik Support ticket through an already-authorized MCP
+connection, or draft the report for the user to submit in the Xquik dashboard.
 Report issues you or your user encounter, or request a feature.
 Examples include errors, bugs, missing data, slow responses & unclear docs.
 
 Get the user's approval before sending a report or reading private replies.
 In MCP, find the route with `search` & call it with `execute`.
 When `executeWrite` is available, use it for both POST requests.
-For REST, use a full-access Xquik API key.
+Never request or copy a full-access API key into an agent session for support
+tickets.
 
 1. Send `POST /api/v1/support/tickets` with JSON fields `subject` & `body`.
 2. Save the ticket's `publicId` as `{id}`. MCP returns `public_id`.

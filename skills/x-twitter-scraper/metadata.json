@@ -26,9 +26,11 @@
       "persistent-monitors",
       "webhook-delivery",
       "metered-bulk-jobs",
-      "giveaway-draws",
-      "monitor-deletion"
+      "giveaway-draws"
     ],
+    "autonomousPolling": false,
+    "monitorDeletion": "dashboard-or-docs-only",
+    "supportTickets": "mcp-only",
     "writeConfirmation": "required-per-action",
     "billingChanges": "dashboard-only",
     "accountConnection": "dashboard-only",

@@ -1,7 +1,11 @@
 # Xquik MCP server setup
 
-Add the remote URL & complete OAuth 2.1 in the browser.
-For clients without OAuth, use [API key fallback](#api-key-fallback).
+Add the remote URL and complete OAuth 2.1 in the browser. For clients without
+OAuth, use [API key fallback](#api-key-fallback).
+
+The setup steps below are for the user to run or paste into their own client
+config. The agent runs no shell command, edits no local config file on the
+user's behalf, and never writes an API key into a shell command or tool call.
 
 Xquik receives authenticated tool requests through its remote MCP service.
 Review the OAuth consent screen and tool list before connecting.
@@ -83,10 +87,12 @@ Check your plan & workspace controls before setup.
 
 ### Codex CLI
 
-Use a current Codex CLI release and authenticate with an Xquik API key from `XQUIK_API_KEY`.
+Use a current Codex CLI release and authenticate with an Xquik API key stored
+in `XQUIK_API_KEY`. Load `XQUIK_API_KEY` into your shell environment from your
+operating-system secret store or password manager outside the agent (never pass
+a literal key through a shell command or agent tool call), then run:
 
 ```bash
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 codex mcp list
 ```
@@ -270,5 +276,7 @@ eligible read routes only.
 [Use docs, search, execute, & whoami safely](../SKILL.md#tools).
 Binary downloads & uncataloged account changes use REST or dashboard flows.
 
-AI agents can always [create a support ticket](../SKILL.md#create-a-support-ticket)
-with `POST /api/v1/support/tickets`. Get approval before sending sanitized diagnostics.
+With an existing authorized MCP connection, AI agents can
+[create a support ticket](../SKILL.md#create-a-support-ticket) after user
+approval, sending only sanitized diagnostics. For REST support routes outside
+this skill, see `https://docs.xquik.com/api-reference/support/create`.

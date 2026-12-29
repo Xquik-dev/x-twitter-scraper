@@ -30,7 +30,7 @@ Xquik es independiente y no está afiliado a X Corp.
 
 <!-- trust:win:start -->
 
-El 2026-10-15, Xquik X Tweet Scraper leyó 170 tweets por segundo a $0.155 por cada 1,000. El más rápido de 4 Actors rivales leyó 12.5 por segundo. El más barato costó $0.173 por cada 1,000. [Compara cada ejecución](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). La mayoría de los Actors rivales cobran antes de filtrar o quitar duplicados. Xquik cobra solo los resultados entregados, únicos y que cumplen el filtro.
+El 2026-10-15, Xquik X Tweet Scraper leyó 170 tweets por segundo a $0.000155 por tweet. El más rápido de 4 Actors rivales leyó 12.5 por segundo. El más barato costó $0.000173 por tweet. [Compara cada ejecución](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). La mayoría de los Actors rivales cobran antes de filtrar o quitar duplicados. Xquik cobra solo los resultados entregados, únicos y que cumplen el filtro.
 
 <!-- trust:win:end -->
 
@@ -70,13 +70,12 @@ lh skill list --source market
 
 ### Codex
 
-Agrega el marketplace, instala y confirma el plugin, y registra el servidor MCP con tu clave de API.
+Agrega el marketplace, instala y confirma el plugin, carga `XQUIK_API_KEY` desde tu gestor de contraseñas o almacén de secretos (o léela sin mostrarla con `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` para no escribir ninguna clave en una línea de shell) y registra el servidor MCP con tu clave de API.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -103,11 +102,9 @@ Usa solo una clave de API de Xquik.
 Las cuentas de X conectadas sirven solo para publicar y realizar acciones de escritura.
 
 Crea una clave en el [panel de Xquik](https://dashboard.xquik.com/es/api-keys).
-Guárdala como `XQUIK_API_KEY` y ejecuta una búsqueda limitada.
+Cárgala en `XQUIK_API_KEY` desde tu gestor de contraseñas o almacén de secretos (o con `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` sin escribir la clave en una línea de shell) y ejecuta una búsqueda limitada.
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
@@ -160,12 +157,12 @@ página filtrada puede estar vacía y aun tener otra página.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- 1,500+ instalaciones de los Skills de este repositorio en skills.sh ([fuente](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
-- 24,000+ usuarios de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-users 24642 -->
-- 16,000,000+ ejecuciones de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-runs 16210023 -->
+- 1,600+ instalaciones de los Skills de este repositorio en skills.sh ([fuente](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
+- 27,000+ usuarios de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
+- 18,000,000+ ejecuciones de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
 - 4.26 de 5 para X Tweet Scraper con 20 reseñas en Apify ([fuente](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-Revisado el 2026-12-21. Mira cada número con su fecha y fuente en [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) o en [JSON](https://xquik.com/trust.json).
+Revisado el 2026-12-28. Mira cada número con su fecha y fuente en [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) o en [JSON](https://xquik.com/trust.json).
 
 <!-- trust:end -->
 
@@ -323,7 +320,7 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 
 ```bash
 npm install --global x-twitter-scraper-cli
-# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.14.0'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \

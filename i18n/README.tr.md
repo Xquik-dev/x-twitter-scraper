@@ -29,7 +29,7 @@ Xquik bağımsızdır ve X Corp. ile bağlantılı değildir.
 
 <!-- trust:win:start -->
 
-2026-10-15 tarihinde Xquik X Tweet Scraper saniyede 170 tweet okudu, 1.000 sonuç $0,155 tuttu. 4 rakip Actor içinde en hızlısı saniyede 12,5 okudu. En ucuzu 1.000 sonuç için $0,173 tuttu. [Her çalıştırmayı karşılaştırın](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Çoğu rakip Actor, filtrelemeden ve tekrarları ayıklamadan önce ücret alır. Xquik yalnızca teslim edilen, benzersiz ve filtreye uyan sonuçlar için ücret alır.
+2026-10-15 tarihinde Xquik X Tweet Scraper saniyede 170 tweet okudu, tweet başına $0,000155 tuttu. 4 rakip Actor içinde en hızlısı saniyede 12,5 okudu. En ucuzu tweet başına $0,000173 tuttu. [Her çalıştırmayı karşılaştırın](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Çoğu rakip Actor, filtrelemeden ve tekrarları ayıklamadan önce ücret alır. Xquik yalnızca teslim edilen, benzersiz ve filtreye uyan sonuçlar için ücret alır.
 
 <!-- trust:win:end -->
 
@@ -68,13 +68,12 @@ lh skill list --source market
 
 ### Codex
 
-Marketplace'i ekleyin, eklentiyi kurup doğrulayın, sonra MCP sunucusunu API anahtarınızla ekleyin.
+Marketplace'i ekleyin, eklentiyi kurup doğrulayın, `XQUIK_API_KEY` değerini parola yöneticinizden veya işletim sisteminizin gizli deposundan yükleyin (ya da kabuk satırına anahtar yazmadan `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` ile gizlice okuyun), sonra MCP sunucusunu API anahtarınızla ekleyin.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-export XQUIK_API_KEY="xq_your_api_key_here"
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
 ```
 
@@ -102,11 +101,9 @@ Xquik API anahtarı yeterlidir.
 Bağlı X hesapları yalnızca gönderi paylaşma ve yazma işlemleri için kullanılır.
 
 [Xquik panelinden](https://dashboard.xquik.com/tr/api-keys) bir API anahtarı oluşturun.
-Anahtarı `XQUIK_API_KEY` olarak saklayın ve sınırlı bir tweet araması yapın.
+Anahtarı bir kabuk satırına yazmadan parola yöneticinizden veya gizli deponuzdan `XQUIK_API_KEY` ortam değişkenine yükleyin (ya da `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` ile gizlice okuyun) ve sınırlı bir tweet araması yapın.
 
 ```bash
-export XQUIK_API_KEY='xq_replace_me'
-
 curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --header "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode 'q=machine learning' \
@@ -160,12 +157,12 @@ gelebilir.
 [![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
-- Bu deponun Skill'leri skills.sh'te 1.500+ kez kuruldu ([kaynak](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1591 -->
-- Xquik'in Apify'daki X (Twitter) scraper Actor'larını 24.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 24642 -->
-- Xquik'in Apify'daki X (Twitter) scraper Actor'ları 16.000.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 16210023 -->
+- Bu deponun Skill'leri skills.sh'te 1.600+ kez kuruldu ([kaynak](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
+- Xquik'in Apify'daki X (Twitter) scraper Actor'larını 27.000+ kişi kullandı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
+- Xquik'in Apify'daki X (Twitter) scraper Actor'ları 18.000.000+ kez çalıştı ([kaynak](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
 - 4,26/5 puan, X Tweet Scraper için 20 Apify yorumundan ([kaynak](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
-2026-12-21 tarihinde kontrol edildi. Her sayıyı tarihi ve kaynağıyla [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) sayfasında ya da [JSON](https://xquik.com/trust.json) olarak görebilirsiniz.
+2026-12-28 tarihinde kontrol edildi. Her sayıyı tarihi ve kaynağıyla [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) sayfasında ya da [JSON](https://xquik.com/trust.json) olarak görebilirsiniz.
 
 <!-- trust:end -->
 
@@ -323,7 +320,7 @@ async () => xquik.request("/api/v1/x/tweets/search", {
 
 ```bash
 npm install --global x-twitter-scraper-cli
-# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.13.6'
+# Or with Go: go install 'github.com/Xquik-dev/x-twitter-scraper-cli/cmd/x-twitter-scraper@v0.14.0'
 export X_TWITTER_SCRAPER_API_KEY="${XQUIK_API_KEY}"
 
 x-twitter-scraper x:tweets search \
