@@ -244,7 +244,7 @@ Xquik and marketplace listings carry no free tier.
 | Business plan | USD 199 a month for 1,670,000 credits | USD 0.00012 per result | Saves 20% versus PAYG. Unused credits carry over. |
 | Public reads | 1 credit per delivered result | USD 0.00015 PAYG | Tweets, profiles, followers, and replies. Articles bill 5 credits per article. AI post analysis bills 2 credits per analyzed post. |
 | Trends (`GET /api/v1/x/trends`) | A trends request bills 1 credit | USD 0.00015 PAYG | Up to 50 trends per request. |
-| Standard writes and DMs | Write operations - 10 credits | USD 0.0015 PAYG | Likes, reposts, follows, bookmarks, deletes, and direct messages. |
+| Standard writes and DMs | Likes, reposts, follows, bookmarks, deletes, and DMs cost 10 credits | USD 0.0015 PAYG | Per call, plus media uploads and undo calls. |
 | Create post or reply | A text-only post or reply costs 30 credits | USD 0.0045 PAYG | Media adds 2 credits per started MB. |
 | Active monitor | 30 credits per active monitor-hour | USD 0.108 a day PAYG | Stored events and signed webhook deliveries included. |
 | Empty, failed, or filtered calls | None | USD 0 | Bad input, empty searches, and failed requests cost nothing. |
@@ -439,8 +439,8 @@ runs return only a notice and 0 scraped or generated items.
 
 For `x-tweet-scraper` and Xquik's other 16 scraper and tracker Actors, every
 paid Apify plan costs $0.00015 per delivered result. The 6 AI analysis Actors
-bill 2 credits per analyzed post, so $0.0003. The 4 monitoring Actors cost
-$0.0045 per monitor hour. Platform use is separate. Filter diagnostic rows with
+cost USD 0.0003 per analyzed tweet. The 4 monitoring Actors cost $0.0045 per
+monitor hour. Platform use is separate. Filter diagnostic rows with
 `resultType !== "diagnostic"`.
 
 <!-- BEGIN APIFY TESTIMONIALS -->

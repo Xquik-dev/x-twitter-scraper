@@ -27,7 +27,7 @@ are in the dashboard.
 | Media download | 1 per tweet with media |
 | Post or reply | 30, plus 2 per started MB of media |
 | Like, repost, follow, their undo calls, remove follower, DM, delete, media upload | 10 per call |
-| Sign-in a write needs, refunded if it fails | 10 |
+| Sign-in a write needs (up to 2 per write, refunded if it fails) | 10 each |
 | Active monitor | 30 per hour, 720 a day |
 | Giveaway draw | 2, plus 1 per inspected reply, 1 per reposter read, and 1 per follow check |
 
