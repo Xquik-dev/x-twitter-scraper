@@ -139,14 +139,14 @@ task needs.
 ## Prices and limits
 
 - 1 credit costs $0.00015 at pay-as-you-go rates.
-- The first pay-as-you-go funding amount is $10 for 66,666 credits. Credits
-  never expire.
+- The first pay-as-you-go funding amount is $10. Credits never expire.
 - Monthly plans are Starter at $20/month (140,000 credits), Pro at $99/month
   (770,000 credits), and Business at $199/month (1,670,000 credits), saving up
   to 20%. Unused plan credits carry over. Xquik and marketplace listings carry
   no free tier.
 - Reads bill 1 credit per returned tweet or profile. Empty searches, failed
-  calls, and filtered-out rows cost 0 credits.
+  calls, and filtered-out rows cost nothing.
+- A trends request bills 1 credit, returning up to 50 trends.
 - Articles bill 5 credits per article.
 - Extractions bill 1 credit per returned tweet or profile, so $0.00015 per result.
   `POST /api/v1/extractions/estimate` prices a job for free.
@@ -154,7 +154,7 @@ task needs.
   `PATCH` stops the billing while keeping stored events.
 - A post costs 30 credits, plus 2 per started MB of media.
 - A like, repost, follow, DM, or delete costs 10.
-- A write that signs in to your X account adds 10 credits.
+- A write may need up to 2 sign-ins to your X account at 10 credits each.
   Xquik refunds them if the sign-in fails.
 - AI analysis bills 2 credits per analyzed post, so $0.0003. Posts without an
   analysis cost nothing.

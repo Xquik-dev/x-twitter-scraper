@@ -203,7 +203,7 @@ Xquik が課金するのは、配信した結果のうち、重複がなくフ�
 
 ## パッケージと MCP の契約
 
-`x-developer` v2.8.1 には Skills とプラグインのメタデータが含まれます。
+`x-developer` v2.8.2 には Skills とプラグインのメタデータが含まれます。
 ホスト型 MCP は `docs`、`search`、`execute`、`whoami` を提供します。
 `whoami` は不変の Xquik アカウント `id` を返します。
 最新クライアントは `server/discover` で MCP プロトコル `2026-07-28` をネゴシエートします。

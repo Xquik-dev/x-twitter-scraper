@@ -215,7 +215,7 @@ Filtres, exports, moniteurs, webhooks et clients passent par 1 service.
 
 ## Contrat du paquet et de MCP
 
-`x-developer` v2.8.1 regroupe les Skills et les métadonnées du plugin.
+`x-developer` v2.8.2 regroupe les Skills et les métadonnées du plugin.
 MCP hébergé propose `docs`, `search`, `execute` et `whoami`.
 `whoami` renvoie l'`id` stable de votre compte Xquik.
 Les clients actuels négocient la version MCP `2026-07-28` via `server/discover`.
