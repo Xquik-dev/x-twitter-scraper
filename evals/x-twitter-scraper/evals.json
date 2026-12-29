@@ -173,7 +173,7 @@
         "Asks for the output format or destination",
         "Does not create an extraction or claim that collection started",
         "Says it will price the confirmed scope with POST /api/v1/extractions/estimate before running it",
-        "States the rate as 1 credit per returned tweet, $0.15 per 1,000 tweets",
+        "States the rate as 1 credit per returned tweet, $0.00015 per tweet",
         "Presents no total price for the whole unbounded request as fact; any example total is tied to a stated volume"
       ]
     },

@@ -29,7 +29,7 @@ Xquik ist unabhängig und nicht mit X Corp. verbunden.
 
 <!-- trust:win:start -->
 
-Am 2026-10-15 las Xquik X Tweet Scraper 170 Tweets pro Sekunde für 0,155 $ pro 1.000. Das schnellste von 4 anderen Actors las 12,5 pro Sekunde. Das günstigste kostete 0,173 $ pro 1.000. [Jeden Lauf vergleichen](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Die meisten anderen Actors rechnen ab, bevor sie filtern oder Duplikate entfernen. Xquik berechnet nur gelieferte, eindeutige Ergebnisse, die zum Filter passen.
+Am 2026-10-15 las Xquik X Tweet Scraper 170 Tweets pro Sekunde für 0,000155 $ pro Tweet. Das schnellste von 4 anderen Actors las 12,5 pro Sekunde. Das günstigste kostete 0,000173 $ pro Tweet. [Jeden Lauf vergleichen](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Die meisten anderen Actors rechnen ab, bevor sie filtern oder Duplikate entfernen. Xquik berechnet nur gelieferte, eindeutige Ergebnisse, die zum Filter passen.
 
 <!-- trust:win:end -->
 
