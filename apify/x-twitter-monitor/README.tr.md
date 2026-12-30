@@ -11,12 +11,13 @@ Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
 sonuç üretir.
 
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
-scraper hizmetidir. Xquik'in X (Twitter) Monitor Actor'ı, seçtiğin hesaplar ve
-anahtar kelimeler için Twitter bildirimleri gönderir. İzlenen bir hesabın her
-yeni tweet'ini, yanıtını, alıntısını, yeniden gönderisini ve profil
-değişikliğini yakalar. Her birini genellikle X gösterdikten sonra bir saniyeden
-kısa sürede yakalar. Bir anahtar kelime için X aramasının En son sekmesinde
-görünen her yeni tweet'i yakalar. Takipleri ve takipçileri de yakalar. Her olay
+scraper hizmetidir. Xquik'in X (Twitter) Monitor Actor'ı, son 2 saatte paylaşım yapan
+hesapları yaklaşık saniyede bir, daha sakin hesapları yaklaşık on saniyede bir,
+anahtar kelimeleri ise daha seyrek kontrol eder. Seçtiğin hesaplar ve anahtar
+kelimeler için Twitter bildirimleri gönderir. İzlenen bir hesabın yeni
+tweet'lerini, yanıtlarını, alıntılarını, yeniden gönderilerini ve profil
+değişikliklerini yakalar, ayrıca bir anahtar kelimeyle eşleşen yeni tweet'leri
+yakalar. Takipleri ve takipçileri de yakalar. Her olay
 Discord, Telegram, Slack ya da webhook'una bir bildirim olarak ulaşır. Diğer
 Apify Actor'larının çoğu, filtrelemeden veya tekilleştirmeden önce ücret alır.
 Xquik yalnızca teslim edilen ve benzersiz sonuçlar için ücret alır. Bu Actor'da
@@ -62,9 +63,8 @@ kullanımını ayrıca faturalandırır.
 
 ### Güncel veri
 
-- Hesap izlemeleri değişiklikleri yaklaşık bir saniye içinde görür.
-- Anahtar kelime izlemeleri eşleşen her gönderiyi yakalar.
-- İzlemeler gönderi kaçırmaz.
+- Hesap izlemeleri, yakın zamanda paylaşım yapan hesapları daha sakin
+  hesaplardan daha sık kontrol eder.
 - Geride kalan bir izleme kaçırdıklarını telafi eder.
 - Canlı videolar & Sohbet Odaları başladığında bir olay oluşur.
 - X değişiklik yayınladığında da okumalar çalışmaya devam eder.
@@ -117,15 +117,14 @@ kullanımını ayrıca faturalandırır.
 
 ## X (Twitter) Monitor hangi verileri gönderir?
 
-- İzlediğin hesapların, X gösterdikten sonra genellikle bir saniyeden kısa
-  sürede yakalanan her yeni tweet'i, yanıtı, alıntısı ve yeniden gönderisi.
-- Herhangi bir X arama operatörüyle, anahtar kelimen için X aramasının En son
-  sekmesinde görünen her yeni tweet.
+- İzlenen hesapların yeni tweet'leri, yanıtları, alıntı tweet'leri ve yeniden
+  gönderileri. Son 2 saatte paylaşım yapan hesaplar yaklaşık saniyede bir, daha
+  sakin hesaplar yaklaşık on saniyede bir kontrol edilir.
+- Herhangi bir X arama operatörüyle anahtar kelimenle eşleşen yeni tweet'ler.
 - Silinen tweet'ler, bir hesabın başlattığı canlı videolar ve Sohbet Odaları.
-- Görünen ad, kullanıcı adı, biyografi, profil fotoğrafı, kapak fotoğrafı,
-  konum, web sitesi, onay işareti, koruma, sabitlenmiş tweet ve erişilebilirlik
-  gibi profil değişiklikleri. Bunlar da X gösterdikten sonra genellikle bir
-  saniyeden kısa sürede yakalanır.
+- Profil değişiklikleri (görünen ad, kullanıcı adı, biyografi, profil fotoğrafı,
+  kapak fotoğrafı, konum, web sitesi, onay işareti, koruma, sabitlenmiş tweet ve
+  erişilebilirlik).
 - İzlenen her hesabın takip ettiği veya takipten çıktığı hesaplar.
 - İzlenen her hesabın yeni ve kaybedilen takipçileri.
 - `eventTypes` içinde, bahsetme, hashtag, medya, bağlantı veya anket içeren
@@ -183,7 +182,7 @@ test bildirimi göndermez. Start'a bastığında bot sohbette cevap verir ve son
 | `twitterHandles`                     | @ ile veya @ olmadan kullanıcı adları ya da `x.com` profil URL'leri, her satıra 1 tane.  |
 | `searchTerms`                        | `"x api" lang:en` gibi X aramaları. Her arama 1 izlemedir.                               |
 | `monitorName`                        | Kaydedilmiş görevi olmayan çalıştırmalarda bu hesap ve anahtar kelime grubuna ad verir.  |
-| `newPosts`                           | Her yeni tweet. Varsayılan olarak açık.                                                  |
+| `newPosts`                           | Yeni tweet'ler. Varsayılan olarak açık.                                                  |
 | `replies`, `quotes`, `reposts`       | Yanıtlar, alıntı tweet'ler ve yeniden gönderiler. Varsayılan olarak açık.                |
 | `deletedPosts`, `liveVideos`         | Hesapların silinen tweet'leri, canlı videoları ve Sohbet Odaları.                        |
 | `profileChanges`, `followingChanges` | Hesapların profil değişiklikleri, takipleri ve takipten çıkmaları.                       |
@@ -441,8 +440,8 @@ tanılamaları paylaşır. İhtiyacın olan veriye uyanı seç.
   tutmadığını incelediğinde kullan. Analiz edilen gönderi başına $0.0003'ten
   başlar.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  hesapların her yeni tweet'ini, yanıtını, alıntısını & yeniden gönderisini
-  webhook üzerinden bir Discord kanalına gönderir. Barındırılacak bot yoktur.
+  yeni tweet'leri, yanıtları, alıntı tweet'leri & yeniden gönderileri webhook
+  üzerinden bir Discord kanalına gönderir. Barındırılacak bot yoktur.
   Bir hesabın tweet'lerini Discord kanalında görmek istediğinde kullan.
   monitor-hour başına $0.0045'ten başlar.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
@@ -473,8 +472,8 @@ bilgisi istemez.
 ### Bir Twitter hesabını nasıl izlerim?
 
 Hesabın kullanıcı adını `twitterHandles` alanına yapıştır, istediğin olayları
-seç ve bir bildirim kanalı ekle. Xquik her yeni tweet'i, X gösterdikten sonra
-genellikle bir saniyeden kısa sürede yakalar. Her olay da veri kümesinde kalır.
+seç ve bir bildirim kanalı ekle. Xquik yeni tweet'leri genellikle birkaç saniye
+içinde yakalar ve her olay veri kümesinde kalır.
 
 ### Kripto hesaplarını ve coin'lerin geçtiği gönderileri izleyebilir mi?
 
@@ -484,11 +483,10 @@ Discord'a veya Telegram'a bildirim olarak ulaşır.
 
 ### Bildirimler ne kadar hızlı gelir?
 
-Xquik, izlenen bir hesabın yeni tweet'ini, yanıtını, alıntısını, yeniden
-gönderisini veya profil değişikliğini, X gösterdikten sonra genellikle bir
-saniyeden kısa sürede yakalar. Bir tweet'in bildirimi genellikle X gösterdikten
-yaklaşık bir saniye sonra sana ulaşır. Bildirimler hiçbir zaman bir çalıştırmayı
-beklemez.
+Xquik, izlenen bir hesabın yeni tweet'ini, yanıtını, alıntısını veya yeniden
+gönderisini genellikle birkaç saniye içinde yakalar ve profil değişikliklerini
+de izler. Bildirimler, Xquik bir olayı kaydettikten sonra gönderilir.
+Bildirimler hiçbir zaman bir çalıştırmayı beklemez.
 
 ### Çalıştırma neden izleme için ücretli plan gerektiğini söylüyor?
 

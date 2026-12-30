@@ -11,10 +11,11 @@ Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
 sonuç üretir.
 
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
-scraper hizmetidir. Xquik'in X (Twitter) to Discord Bot Actor'ı, seçtiğin
-hesapların her yeni tweet'ini, yanıtını, alıntısını ve yeniden gönderisini
-Discord kanalına gönderir. Her birini genellikle X gösterdikten sonra bir
-saniyeden kısa sürede yakalar. Diğer Apify Actor'larının çoğu, filtrelemeden
+scraper hizmetidir. Xquik'in X (Twitter) to Discord Bot Actor'ı, son 2 saatte
+paylaşım yapan hesapları yaklaşık saniyede bir, daha sakin hesapları yaklaşık
+on saniyede bir, anahtar kelimeleri ise daha seyrek kontrol eder. İzlenen
+hesapların yeni tweet'lerini, yanıtlarını, alıntı tweet'lerini ve yeniden
+gönderilerini Discord kanalına gönderir. Diğer Apify Actor'larının çoğu, filtrelemeden
 veya tekilleştirmeden önce ücret alır. Xquik yalnızca teslim edilen ve benzersiz
 sonuçlar için ücret alır. Bu Actor'da da yalnızca bir izlemenin çalıştığı
 saatler için ücret alır.
@@ -59,9 +60,8 @@ ve bildirimler ücretsizdir. Apify, platform kullanımını ayrıca faturalandı
 
 ### Güncel veri
 
-- Hesap izlemeleri değişiklikleri yaklaşık bir saniye içinde görür.
-- Anahtar kelime izlemeleri eşleşen her gönderiyi yakalar.
-- İzlemeler gönderi kaçırmaz.
+- Hesap izlemeleri, yakın zamanda paylaşım yapan hesapları daha sakin
+  hesaplardan daha sık kontrol eder.
 - Geride kalan bir izleme kaçırdıklarını telafi eder.
 - Canlı videolar & Sohbet Odaları başladığında bir olay oluşur.
 - X değişiklik yayınladığında da okumalar çalışmaya devam eder.
@@ -114,10 +114,10 @@ ve bildirimler ücretsizdir. Apify, platform kullanımını ayrıca faturalandı
 
 ## X (Twitter) to Discord Bot hangi verileri gönderir?
 
-- İzlediğin hesapların, X gösterdikten sonra genellikle bir saniyeden kısa
-  sürede yakalanan her yeni tweet'i, yanıtı, alıntısı ve yeniden gönderisi.
-- Herhangi bir X arama operatörüyle, anahtar kelimen için X aramasının En son
-  sekmesinde görünen her yeni tweet.
+- İzlenen hesapların yeni tweet'leri, yanıtları, alıntı tweet'leri ve yeniden
+  gönderileri. Son 2 saatte paylaşım yapan hesaplar yaklaşık saniyede bir, daha
+  sakin hesaplar yaklaşık on saniyede bir kontrol edilir.
+- Herhangi bir X arama operatörüyle anahtar kelimenle eşleşen yeni tweet'ler.
 - Açtığında canlı videolar, Sohbet Odaları, silinen tweet'ler, profil
   değişiklikleri, takipler ve takipçiler.
 - Her bildirim bir Discord mesajı olarak gelir. Mesaj hesabı ve olayı belirtir,
@@ -365,11 +365,11 @@ tanılamaları paylaşır. İhtiyacın olan veriye uyanı seç.
   Viral Score & bir karar tahmin eder. Gönderilerin neden yayıldığını veya
   tutmadığını incelediğinde kullan. Analiz edilen gönderi başına $0.0003'ten
   başlar.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) hesapların
-  her yeni tweet'ini, yanıtını, alıntısını, yeniden gönderisini & profil
-  değişikliğini genelde X gösterdikten sonra 1 saniyeden kısa sürede yakalar.
-  Anahtar kelime tweet'lerini & takipleri de yakalar. X bir tweet'i gösterir
-  göstermez bildirim istediğinde kullan. monitor-hour başına $0.0045'ten başlar.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) izlenen
+  hesapların yeni tweet'lerini, yanıtlarını, alıntı tweet'lerini & yeniden
+  gönderilerini genelde birkaç saniye içinde yakalar. Profil değişikliklerini,
+  anahtar kelime tweet'lerini & takipleri de yakalar. Yeni tweet'ler ve hesap
+  hareketleri için bildirim istediğinde kullan. monitor-hour başına $0.0045'ten başlar.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   kripto hesaplarının & KOL'lerin tweet'lerini, silinen tweet'lerini, profil
   değişikliklerini & takiplerini, ayrıca cashtag tweet'lerini izler. Kripto
@@ -404,14 +404,14 @@ gerekmez.
 ### Tweet'ler Discord'a ne kadar hızlı ulaşır?
 
 Xquik, izlenen bir hesabın yeni tweet'ini, yanıtını, alıntısını veya yeniden
-gönderisini, X gösterdikten sonra genellikle bir saniyeden kısa sürede yakalar.
-Tweet genellikle X gösterdikten yaklaşık bir saniye sonra Discord'a ulaşır.
-Bildirimler hiçbir zaman bir çalıştırmayı beklemez.
+gönderisini genellikle birkaç saniye içinde yakalar. Bildirimler, Xquik bir
+olayı kaydettikten sonra Discord'a gönderilir. Bildirimler hiçbir zaman bir
+çalıştırmayı beklemez.
 
 ### Anahtar kelime tweet'lerini Discord'a gönderebilir miyim?
 
-Evet. X aramalarını `searchTerms` alanına ekle. X aramasının En son sekmesinde
-bu aramalar için görünen her yeni tweet kanala ulaşır.
+Evet. X aramalarını `searchTerms` alanına ekle. Xquik, bunlarla eşleşen yeni
+tweet'leri kanala gönderir.
 
 ### 1'den fazla kanala gönderebilir miyim?
 

@@ -11,12 +11,12 @@ Läufe im kostenlosen Plan liefern nur einen Hinweis und 0 gescrapte oder
 generierte Einträge.
 
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
-liefert die vollständigsten X-Daten. X (Twitter) Monitor von Xquik sendet
+liefert die vollständigsten X-Daten. X (Twitter) Monitor von Xquik prüft
+Accounts, die in den letzten 2 Stunden gepostet haben, etwa jede Sekunde,
+ruhigere Accounts etwa alle zehn Sekunden & Stichwörter seltener. Er sendet
 Twitter-Alerts für die Accounts & Stichwörter, die du auswählst. Er erfasst
-jeden neuen Tweet, jede Antwort, jedes Zitat, jeden Repost & jede Profiländerung
-eines beobachteten Accounts. Meist erfasst er jedes davon in weniger als einer
-Sekunde, nachdem X es zeigt. Für ein Stichwort erfasst er jeden neuen Tweet, den
-die X-Suche unter Neueste zeigt. Er erfasst auch Follows & Follower. Jedes Event
+neue Tweets, Antworten, Zitate, Reposts & Profiländerungen eines beobachteten
+Accounts sowie neue Tweets, die zu einem Stichwort passen. Er erfasst auch Follows & Follower. Jedes Event
 erreicht Discord, Telegram, Slack oder deinen Webhook als Alert. Die meisten
 anderen Apify Actors rechnen ab, bevor sie filtern oder Duplikate entfernen.
 Xquik rechnet nur gelieferte, eindeutige Ergebnisse ab, & hier nur die Stunden,
@@ -64,9 +64,8 @@ Plattformnutzung separat.
 
 ### Aktuelle Daten
 
-- Account-Monitore sehen Änderungen innerhalb von etwa einer Sekunde.
-- Stichwort-Monitore erfassen jeden passenden Post.
-- Monitore verpassen keine Posts.
+- Account-Monitore prüfen Accounts, die kürzlich gepostet haben, häufiger als
+  ruhigere Accounts.
 - Ein Monitor, der in Rückstand gerät, holt nach, was er verpasst hat.
 - Live-Videos & Spaces lösen ein Event aus, wenn sie starten.
 - Abrufe funktionieren weiter, wenn X Änderungen ausrollt.
@@ -119,16 +118,14 @@ Plattformnutzung separat.
 
 ## Welche Daten sendet X (Twitter) Monitor?
 
-- Jeder neue Tweet, jede Antwort, jedes Zitat & jeder Repost der Accounts, die
-  du beobachtest, meist in weniger als einer Sekunde erfasst, nachdem X sie
-  zeigt.
-- Jeder neue Tweet, den die X-Suche unter Neueste für dein Stichwort zeigt, mit
-  jedem X-Suchoperator.
+- Neue Tweets, Antworten, Zitate & Reposts beobachteter Accounts, geprüft etwa
+  jede Sekunde, wenn ein Account in den letzten 2 Stunden gepostet hat, & etwa
+  alle zehn Sekunden, wenn er ruhiger ist.
+- Neue Tweets, die zu deinem Stichwort passen, mit jedem X-Suchoperator.
 - Gelöschte Tweets, Live-Videos & Spaces, die ein Account startet.
-- Profiländerungen wie Anzeigename, Nutzername, Bio, Profilbild, Bannerbild,
+- Profiländerungen (Anzeigename, Nutzername, Bio, Profilbild, Bannerbild,
   Standort, Website, Verifizierung, Schutzstatus, angehefteter Tweet &
-  Verfügbarkeit, ebenfalls meist in weniger als einer Sekunde erfasst, nachdem X
-  sie zeigt.
+  Verfügbarkeit).
 - Accounts, denen jeder beobachtete Account folgt oder entfolgt.
 - Neue & verlorene Follower jedes beobachteten Accounts.
 - Tweets mit Erwähnungen, Hashtags, Medien, Links oder Umfragen & lange Tweets,
@@ -184,7 +181,7 @@ tippst, & der nächste Run zeigt Telegram als verbunden.
 | `twitterHandles`                     | Nutzernamen mit oder ohne @ oder Profil-URLs von `x.com`, 1 pro Zeile.              |
 | `searchTerms`                        | X-Suchen wie `"x api" lang:en`. Jede Suche ist 1 Monitor.                           |
 | `monitorName`                        | Benennt diese Gruppe von Accounts & Stichwörtern, für Runs ohne gespeicherten Task. |
-| `newPosts`                           | Jeder neue Tweet. Standardmäßig aktiv.                                              |
+| `newPosts`                           | Neue Tweets. Standardmäßig aktiv.                                                   |
 | `replies`, `quotes`, `reposts`       | Antworten, zitierte Tweets & Reposts. Standardmäßig aktiv.                          |
 | `deletedPosts`, `liveVideos`         | Gelöschte Tweets, Live-Videos & Spaces von Accounts.                                |
 | `profileChanges`, `followingChanges` | Profiländerungen, Follows & Unfollows von Accounts.                                 |
@@ -437,8 +434,8 @@ du brauchst.
   KI-Antworten zu Merkmalen. Nutze ihn, wenn du untersuchst, warum Posts sich
   verbreiten oder floppen. Ab $0.0003 pro analysiertem Post.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  schickt jeden neuen Tweet, jede Antwort, jedes Zitat & jeden Repost von
-  Accounts über dessen Webhook in einen Discord-Kanal, ohne Bot zum Hosten.
+  schickt neue Tweets, Antworten, Zitate & Reposts über einen Webhook in einen
+  Discord-Kanal, ohne Bot zum Hosten.
   Nutze ihn, wenn du die Tweets eines Accounts in einem Discord-Kanal willst. Ab
   $0.0045 pro monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
@@ -466,8 +463,8 @@ Nein. X (Twitter) Monitor von Xquik braucht keinen X-Login, keinen API-Schlüsse
 ### Wie überwache ich einen Twitter-Account?
 
 Füge seinen Nutzernamen in `twitterHandles` ein, wähle die gewünschten Events &
-füge einen Alert-Empfänger hinzu. Xquik erfasst jeden neuen Tweet meist in
-weniger als einer Sekunde, nachdem X ihn zeigt, & jedes Event bleibt im Dataset.
+füge einen Alert-Empfänger hinzu. Xquik erfasst neue Tweets meist innerhalb von
+Sekunden, & jedes Event bleibt im Dataset.
 
 ### Kann er Krypto-Accounts & Coin-Erwähnungen überwachen?
 
@@ -477,10 +474,10 @@ Tweets erreichen Discord oder Telegram als Alerts.
 
 ### Wie schnell kommen Alerts an?
 
-Xquik erfasst einen neuen Tweet, eine Antwort, ein Zitat, einen Repost oder eine
-Profiländerung eines beobachteten Accounts meist in weniger als einer Sekunde,
-nachdem X sie zeigt. Der Alert zu einem Tweet erreicht dich meist etwa eine
-Sekunde, nachdem X ihn zeigt. Alerts warten nie auf einen Run.
+Xquik erfasst einen neuen Tweet, eine Antwort, ein Zitat oder einen Repost eines
+beobachteten Accounts meist innerhalb von Sekunden & beobachtet auch
+Profiländerungen. Alerts werden gesendet, sobald Xquik ein Event erfasst. Alerts
+warten nie auf einen Run.
 
 ### Warum sagt der Run, dass Monitoring einen kostenpflichtigen Plan braucht?
 

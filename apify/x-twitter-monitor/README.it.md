@@ -11,11 +11,12 @@ esecuzioni sul piano gratuito restituiscono solo un avviso e 0 elementi estratti
 o generati.
 
 Xquik è il servizio di scraping X (Twitter) più veloce & economico al mondo, con
-i dati X più completi. X (Twitter) Monitor di Xquik invia avvisi Twitter per gli
-account & le parole chiave che scegli. Rileva ogni nuovo tweet, risposta,
-citazione, repost & modifica del profilo di un account sorvegliato. Di solito
-rileva ciascuno in meno di un secondo da quando X lo mostra. Per una parola
-chiave, rileva ogni nuovo tweet che mostra la ricerca Più recenti di X. Rileva
+i dati X più completi. X (Twitter) Monitor di Xquik controlla gli account che hanno
+pubblicato nelle ultime 2 ore circa ogni secondo, gli account meno attivi circa
+ogni dieci secondi & le parole chiave meno spesso. Invia avvisi Twitter per gli
+account & le parole chiave che scegli. Rileva nuovi tweet, risposte, citazioni,
+repost & modifiche del profilo di un account sorvegliato, e rileva nuovi tweet
+che corrispondono a una parola chiave. Rileva
 anche follow & follower. Ogni evento arriva su Discord, Telegram, Slack o sul
 tuo webhook come avviso. La maggior parte degli altri Actor Apify fa pagare
 prima di filtrare o deduplicare. Xquik fa pagare solo i risultati consegnati e
@@ -62,9 +63,8 @@ della piattaforma.
 
 ### Dati aggiornati
 
-- I monitor degli account vedono le modifiche entro circa un secondo.
-- I monitor delle parole chiave rilevano ogni post corrispondente.
-- I monitor non perdono post.
+- I monitor degli account controllano gli account che hanno pubblicato di
+  recente più spesso di quelli meno attivi.
 - Un monitor rimasto indietro recupera ciò che ha perso.
 - Video in diretta & Spazi generano un evento quando iniziano.
 - Le letture continuano a funzionare quando X rilascia modifiche.
@@ -118,15 +118,15 @@ della piattaforma.
 
 ## Quali dati invia X (Twitter) Monitor?
 
-- Ogni nuovo tweet, risposta, citazione & repost degli account che sorvegli, di
-  solito rilevato in meno di un secondo da quando X lo mostra.
-- Ogni nuovo tweet che la ricerca Più recenti di X mostra per la tua parola
-  chiave, con qualsiasi operatore di ricerca di X.
+- Nuovi tweet, risposte, tweet di citazione & repost degli account sorvegliati,
+  controllati circa ogni secondo quando un account ha pubblicato nelle ultime 2
+  ore & circa ogni dieci secondi quando è meno attivo.
+- Nuovi tweet che corrispondono alla tua parola chiave, con qualsiasi operatore
+  di ricerca di X.
 - Tweet eliminati, video in diretta & Spazi che un account avvia.
-- Modifiche del profilo, come nome visualizzato, nome utente, bio, foto del
-  profilo, immagine di intestazione, posizione, sito web, verifica, protezione,
-  tweet fissato & disponibilità, anche queste di solito rilevate in meno di un
-  secondo da quando X le mostra.
+- Modifiche del profilo (nome visualizzato, nome utente, bio, foto del profilo,
+  immagine di intestazione, posizione, sito web, verifica, protezione, tweet
+  fissato & disponibilità).
 - Gli account che ogni account sorvegliato segue o smette di seguire.
 - Follower nuovi & persi di ogni account sorvegliato.
 - Tweet con menzioni, hashtag, media, link o sondaggi, & tweet lunghi, in
@@ -180,7 +180,7 @@ Start, & l'esecuzione successiva mostra Telegram come collegato.
 | `twitterHandles`                     | Nomi utente con o senza @, o URL di profili `x.com`, 1 per riga.                                |
 | `searchTerms`                        | Ricerche X, come `"x api" lang:en`. Ogni ricerca è 1 monitor.                                   |
 | `monitorName`                        | Dà il nome a questo gruppo di account & parole chiave, per le esecuzioni senza task salvato.    |
-| `newPosts`                           | Ogni nuovo tweet. Attivo per impostazione predefinita.                                          |
+| `newPosts`                           | Nuovi tweet. Attivo per impostazione predefinita.                                               |
 | `replies`, `quotes`, `reposts`       | Risposte, tweet di citazione & repost. Attivi per impostazione predefinita.                     |
 | `deletedPosts`, `liveVideos`         | Tweet eliminati, video in diretta & Spazi degli account.                                        |
 | `profileChanges`, `followingChanges` | Modifiche del profilo, follow & unfollow degli account.                                         |
@@ -432,8 +432,8 @@ offre la stessa diagnostica. Scegli quello adatto ai dati che ti servono.
   sui suoi tratti. Usalo quando studi perché i post si diffondono o falliscono.
   Da $0.0003 per post analizzato.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  invia ogni nuovo tweet, risposta, citazione & repost degli account a un canale
-  Discord con il suo webhook, senza bot da ospitare. Usalo quando vuoi i tweet
+  invia nuovi tweet, risposte, tweet di citazione & repost a un canale Discord
+  tramite webhook, senza bot da ospitare. Usalo quando vuoi i tweet
   di un account in un canale Discord. Da $0.0045 per monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   segue i tweet, i tweet eliminati, i cambi di profilo & i follow di account
@@ -460,9 +460,8 @@ credenziali.
 ### Come monitoro un account Twitter?
 
 Incolla il suo nome utente in `twitterHandles`, scegli gli eventi che vuoi &
-aggiungi una destinazione per gli avvisi. Di solito Xquik rileva ogni nuovo
-tweet in meno di un secondo da quando X lo mostra, & ogni evento resta nel
-dataset.
+aggiungi una destinazione per gli avvisi. Di solito Xquik rileva i nuovi
+tweet entro pochi secondi, & ogni evento resta nel dataset.
 
 ### Può monitorare account crypto & menzioni di coin?
 
@@ -472,10 +471,10 @@ arrivano su Discord o Telegram come avvisi.
 
 ### Quanto velocemente arrivano gli avvisi?
 
-Di solito Xquik rileva un nuovo tweet, una risposta, una citazione, un repost o
-una modifica del profilo di un account sorvegliato in meno di un secondo da
-quando X lo mostra. L'avviso di un tweet di solito ti arriva circa un secondo
-dopo che X lo mostra. Gli avvisi non aspettano mai un'esecuzione.
+Di solito Xquik rileva un nuovo tweet, una risposta, una citazione o un repost
+di un account sorvegliato entro pochi secondi, & controlla anche le modifiche
+del profilo. Gli avvisi vengono inviati una volta che Xquik registra un evento.
+Gli avvisi non aspettano mai un'esecuzione.
 
 ### Perché l'esecuzione dice che il monitoraggio richiede un piano a pagamento?
 

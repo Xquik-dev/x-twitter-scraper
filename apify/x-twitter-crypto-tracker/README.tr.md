@@ -11,9 +11,10 @@ Xquik için [ücretli bir Apify planı](https://apify.com/pricing) gerekir.
 sonuç üretir.
 
 Xquik, en eksiksiz X verisini sunan, dünyanın en hızlı ve en ucuz X (Twitter)
-scraper hizmetidir. Xquik'in X (Twitter) Crypto Tracker Actor'ı, seçtiğin kripto
-hesaplarının ve KOL'lerin her yeni tweet'ini yakalar. Her birini genellikle X
-gösterdikten sonra bir saniyeden kısa sürede yakalar. Diğer Apify Actor'larının
+scraper hizmetidir. Xquik'in X (Twitter) Crypto Tracker Actor'ı, son 2 saatte
+paylaşım yapan hesapları yaklaşık saniyede bir, daha sakin hesapları yaklaşık
+on saniyede bir kontrol eder ve seçtiğin kripto hesapları ile KOL'lerin yeni
+tweet'lerini yakalar. Diğer Apify Actor'larının
 çoğu, filtrelemeden veya tekilleştirmeden önce ücret alır. Xquik yalnızca teslim
 edilen ve benzersiz sonuçlar için ücret alır. Bu Actor'da da yalnızca bir
 izlemenin çalıştığı saatler için ücret alır.
@@ -60,9 +61,8 @@ ulaşır. Ödediğin ücret **monitor-hour başına $0.0045**. Olaylar ve bildir
 
 ### Güncel veri
 
-- Hesap izlemeleri değişiklikleri yaklaşık bir saniye içinde görür.
-- Anahtar kelime izlemeleri eşleşen her gönderiyi yakalar.
-- İzlemeler gönderi kaçırmaz.
+- Hesap izlemeleri, yakın zamanda paylaşım yapan hesapları daha sakin
+  hesaplardan daha sık kontrol eder.
 - Geride kalan bir izleme kaçırdıklarını telafi eder.
 - Canlı videolar & Sohbet Odaları başladığında bir olay oluşur.
 - X değişiklik yayınladığında da okumalar çalışmaya devam eder.
@@ -115,17 +115,16 @@ ulaşır. Ödediğin ücret **monitor-hour başına $0.0045**. Olaylar ve bildir
 
 ## X (Twitter) Crypto Tracker hangi verileri gönderir?
 
-- İzlediğin kripto hesaplarının ve KOL'lerin, X gösterdikten sonra genellikle
-  bir saniyeden kısa sürede yakalanan her yeni tweet'i, yanıtı, alıntısı ve
-  yeniden gönderisi.
+- İzlenen kripto hesapları ve KOL'lerin yeni tweet'leri, yanıtları, alıntı
+  tweet'leri ve yeniden gönderileri. Son 2 saatte paylaşım yapan hesaplar
+  yaklaşık saniyede bir, daha sakin hesaplar yaklaşık on saniyede bir kontrol
+  edilir.
 - Silinen tweet'ler. Böylece bir hesabın neyi kaldırdığını görürsün.
-- Görünen ad, kullanıcı adı, biyografi, profil fotoğrafı, web sitesi ve
-  sabitlenmiş tweet gibi profil değişiklikleri. Bunlar da X gösterdikten sonra
-  genellikle bir saniyeden kısa sürede yakalanır.
+- Profil değişiklikleri (görünen ad, kullanıcı adı, biyografi, profil fotoğrafı,
+  web sitesi ve sabitlenmiş tweet).
 - `followingChanges` seçeneğini açtığında, her hesabın takip ettiği veya
   takipten çıktığı hesaplar, takip edilen hesabın tam profiliyle birlikte.
-- Bir cashtag, coin adı veya kontrat adresi için X aramasının En son sekmesinde
-  görünen her yeni tweet.
+- Bir cashtag, coin adı veya kontrat adresiyle eşleşen yeni tweet'ler.
 - Her olay, çalıştırmanın veri kümesinde ve 1 geçmiş veri kümesinde.
 
 ## Kripto Twitter hesapları nasıl izlenir
@@ -364,14 +363,15 @@ tanılamaları paylaşır. İhtiyacın olan veriye uyanı seç.
   Viral Score & bir karar tahmin eder. Gönderilerin neden yayıldığını veya
   tutmadığını incelediğinde kullan. Analiz edilen gönderi başına $0.0003'ten
   başlar.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) hesapların
-  her yeni tweet'ini, yanıtını, alıntısını, yeniden gönderisini & profil
-  değişikliğini genelde X gösterdikten sonra 1 saniyeden kısa sürede yakalar.
-  Anahtar kelime tweet'lerini & takipleri de yakalar. X bir tweet'i gösterir
-  göstermez bildirim istediğinde kullan. monitor-hour başına $0.0045'ten başlar.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) izlenen
+  hesapların yeni tweet'lerini, yanıtlarını, alıntı tweet'lerini & yeniden
+  gönderilerini genelde birkaç saniye içinde yakalar. Profil değişikliklerini,
+  anahtar kelime tweet'lerini & takipleri de yakalar. Yeni tweet'ler ve hesap
+  hareketleri için bildirim istediğinde kullan. monitor-hour başına $0.0045'ten
+  başlar.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  hesapların her yeni tweet'ini, yanıtını, alıntısını & yeniden gönderisini
-  webhook üzerinden bir Discord kanalına gönderir. Barındırılacak bot yoktur.
+  yeni tweet'leri, yanıtları, alıntı tweet'leri & yeniden gönderileri webhook
+  üzerinden bir Discord kanalına gönderir. Barındırılacak bot yoktur.
   Bir hesabın tweet'lerini Discord kanalında görmek istediğinde kullan.
   monitor-hour başına $0.0045'ten başlar.
 - [X (Twitter) Follower Tracker](https://apify.com/xquik/x-twitter-follower-tracker)
@@ -396,16 +396,15 @@ kimlik bilgisi istemez.
 
 ### KOL tweet'leri bana ne kadar hızlı ulaşır?
 
-Xquik, izlenen bir hesabın yeni tweet'ini, yanıtını, alıntısını, yeniden
-gönderisini veya profil değişikliğini, X gösterdikten sonra genellikle bir
-saniyeden kısa sürede yakalar. Bildirimler olaylar geldikçe gider ve hiçbir
-zaman bir çalıştırmayı beklemez.
+Xquik, izlenen bir hesabın yeni tweet'ini, yanıtını, alıntısını veya yeniden
+gönderisini genellikle birkaç saniye içinde yakalar ve profil değişikliklerini
+de izler. Bildirimler olaylar geldikçe gider ve hiçbir zaman bir çalıştırmayı
+beklemez.
 
 ### Meme coin'leri ve kontrat adreslerini izleyebilir mi?
 
 Evet. Coin'in cashtag'ini, adını veya kontrat adresini `searchTerms` alanına
-ekle. X aramasının En son sekmesinde bunun için görünen her yeni tweet
-bildirimlerine ulaşır.
+ekle. Xquik, eşleşen yeni tweet'ler için sana bildirim gönderir.
 
 ### Silinen tweet'leri görür mü?
 

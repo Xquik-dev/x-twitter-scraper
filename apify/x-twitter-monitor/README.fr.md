@@ -12,11 +12,12 @@ collecté ou généré.
 
 Xquik est le service de scraping X (Twitter) le plus rapide et le moins cher au
 monde. Ses données X sont les plus complètes. X (Twitter) Monitor de Xquik
-envoie des alertes Twitter pour les comptes et les mots-clés que vous
-choisissez. Il capte chaque nouveau tweet, réponse, citation, repost et
-changement de profil d'un compte surveillé. Il capte généralement chacun en
-moins d'une seconde après son affichage sur X. Pour un mot-clé, il capte chaque
-nouveau tweet que montre la recherche Récent de X. Il capte aussi les
+vérifie les comptes qui ont publié au cours des 2 dernières heures environ
+chaque seconde, les comptes plus calmes environ toutes les dix secondes, et les
+mots-clés moins souvent. Il envoie des alertes Twitter pour les comptes et les
+mots-clés que vous choisissez. Il capte les nouveaux tweets, réponses,
+citations, reposts et changements de profil d'un compte surveillé, ainsi que les
+nouveaux tweets correspondant à un mot-clé. Il capte aussi les
 abonnements et les abonnés. Chaque événement arrive sur Discord, Telegram, Slack
 ou votre webhook sous forme d'alerte. La plupart des autres Actors Apify
 facturent avant de filtrer ou de dédupliquer. Xquik facture seulement les
@@ -66,9 +67,8 @@ facture l'usage de la plateforme à part.
 
 ### Données à jour
 
-- Les moniteurs de compte voient les changements en une seconde environ.
-- Les moniteurs de mots-clés captent chaque post correspondant.
-- Les moniteurs ne manquent aucun post.
+- Les moniteurs de compte vérifient les comptes qui ont publié récemment plus
+  souvent que les comptes plus calmes.
 - Un moniteur en retard rattrape ce qu'il a manqué.
 - Les vidéos en direct & les Spaces déclenchent un événement à leur début.
 - Les lectures continuent de fonctionner quand X déploie des changements.
@@ -123,17 +123,16 @@ facture l'usage de la plateforme à part.
 
 ## Quelles données X (Twitter) Monitor envoie-t-il ?
 
-- Chaque nouveau tweet, réponse, citation et repost des comptes que vous
-  surveillez, généralement capté en moins d'une seconde après son affichage sur
-  X.
-- Chaque nouveau tweet que la recherche Récent de X montre pour votre mot-clé,
-  avec n'importe quel opérateur de recherche X.
+- Nouveaux tweets, réponses, tweets cités et reposts des comptes surveillés,
+  vérifiés environ chaque seconde lorsqu'un compte a publié au cours des 2
+  dernières heures et environ toutes les dix secondes lorsqu'il est plus calme.
+- Nouveaux tweets correspondant à votre mot-clé, avec n'importe quel opérateur
+  de recherche X.
 - Les tweets supprimés, ainsi que les vidéos en direct et les Spaces qu'un
   compte lance.
-- Les changements de profil, comme le nom affiché, le nom d'utilisateur, la bio,
-  la photo de profil, la bannière, la localisation, le site web, la
-  certification, la protection, le tweet épinglé et la disponibilité, eux aussi
-  généralement captés en moins d'une seconde après leur affichage sur X.
+- Changements de profil (nom affiché, nom d'utilisateur, bio, photo de profil,
+  bannière, localisation, site web, certification, protection, tweet épinglé et
+  disponibilité).
 - Les comptes que chaque compte surveillé suit ou cesse de suivre.
 - Les nouveaux abonnés et les abonnés perdus de chaque compte surveillé.
 - Les tweets avec mentions, hashtags, médias, liens ou sondages, et les tweets
@@ -191,7 +190,7 @@ Start, et le run suivant affiche Telegram comme connecté.
 | `twitterHandles`                     | Noms d'utilisateur avec ou sans @, ou URL de profils `x.com`, 1 par ligne.                                   |
 | `searchTerms`                        | Recherches X, comme `"x api" lang:en`. Chaque recherche correspond à 1 moniteur.                             |
 | `monitorName`                        | Nomme cet ensemble de comptes et de mots-clés, pour les runs sans tâche enregistrée.                         |
-| `newPosts`                           | Chaque nouveau tweet. Activé par défaut.                                                                     |
+| `newPosts`                           | Nouveaux tweets. Activé par défaut.                                                                          |
 | `replies`, `quotes`, `reposts`       | Réponses, tweets cités et reposts. Activés par défaut.                                                       |
 | `deletedPosts`, `liveVideos`         | Tweets supprimés, vidéos en direct et Spaces des comptes.                                                    |
 | `profileChanges`, `followingChanges` | Changements de profil, abonnements et désabonnements des comptes.                                            |
@@ -456,8 +455,8 @@ données dont vous avez besoin.
   réponses de l'IA sur 8 traits. Utilisez-le quand vous étudiez pourquoi des
   posts se propagent ou font un flop. À partir de $0.0003 par post analysé.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  envoie chaque nouveau tweet, réponse, citation & repost des comptes vers un
-  salon Discord avec son webhook, sans bot à héberger. Utilisez-le quand vous
+  envoie les nouveaux tweets, réponses, tweets cités & reposts vers un salon
+  Discord via webhook, sans bot à héberger. Utilisez-le quand vous
   voulez les tweets d'un compte dans un salon Discord. À partir de $0.0045 par
   monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
@@ -488,9 +487,8 @@ ni d'identifiants.
 ### Comment surveiller un compte Twitter ?
 
 Collez son nom d'utilisateur dans `twitterHandles`, choisissez les événements
-voulus et ajoutez une destination d'alerte. Xquik capte généralement chaque
-nouveau tweet en moins d'une seconde après son affichage sur X, et chaque
-événement reste dans le dataset.
+voulus et ajoutez une destination d'alerte. Xquik capte généralement les nouveaux
+tweets en quelques secondes, et chaque événement reste dans le dataset.
 
 ### Peut-il surveiller des comptes crypto et des mentions de cryptomonnaies ?
 
@@ -500,10 +498,10 @@ correspondants arrivent sur Discord ou Telegram sous forme d'alertes.
 
 ### À quelle vitesse arrivent les alertes ?
 
-Xquik capte généralement un nouveau tweet, une réponse, une citation, un repost
-ou un changement de profil d'un compte surveillé en moins d'une seconde après
-son affichage sur X. L'alerte d'un tweet vous parvient généralement environ une
-seconde après son affichage sur X. Les alertes n'attendent jamais un run.
+Xquik capte généralement un nouveau tweet, une réponse, une citation ou un
+repost d'un compte surveillé en quelques secondes, et surveille aussi les
+changements de profil. Les alertes sont envoyées une fois que Xquik enregistre
+un événement. Les alertes n'attendent jamais un run.
 
 ### Pourquoi le run indique-t-il que la surveillance nécessite un plan payant ?
 

@@ -11,10 +11,11 @@ Läufe im kostenlosen Plan liefern nur einen Hinweis und 0 gescrapte oder
 generierte Einträge.
 
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
-liefert die vollständigsten X-Daten. X (Twitter) to Discord Bot von Xquik sendet
-jeden neuen Tweet, jede Antwort, jedes Zitat & jeden Repost der Accounts, die du
-auswählst, in deinen Discord-Kanal. Meist erfasst er jedes davon in weniger als
-einer Sekunde, nachdem X es zeigt. Die meisten anderen Apify Actors rechnen ab,
+liefert die vollständigsten X-Daten. X (Twitter) to Discord Bot von Xquik prüft
+Accounts, die in den letzten 2 Stunden gepostet haben, etwa jede Sekunde,
+ruhigere Accounts etwa alle zehn Sekunden & Stichwörter seltener. Er sendet neue
+Tweets, Antworten, Zitate & Reposts beobachteter Accounts in deinen
+Discord-Kanal. Die meisten anderen Apify Actors rechnen ab,
 bevor sie filtern oder Duplikate entfernen. Xquik rechnet nur gelieferte,
 eindeutige Ergebnisse ab, & hier nur die Stunden, in denen ein Monitor
 beobachtet.
@@ -60,9 +61,8 @@ Alerts sind kostenlos, & Apify berechnet die Plattformnutzung separat.
 
 ### Aktuelle Daten
 
-- Account-Monitore sehen Änderungen innerhalb von etwa einer Sekunde.
-- Stichwort-Monitore erfassen jeden passenden Post.
-- Monitore verpassen keine Posts.
+- Account-Monitore prüfen Accounts, die kürzlich gepostet haben, häufiger als
+  ruhigere Accounts.
 - Ein Monitor, der in Rückstand gerät, holt nach, was er verpasst hat.
 - Live-Videos & Spaces lösen ein Event aus, wenn sie starten.
 - Abrufe funktionieren weiter, wenn X Änderungen ausrollt.
@@ -115,11 +115,10 @@ Alerts sind kostenlos, & Apify berechnet die Plattformnutzung separat.
 
 ## Welche Daten sendet X (Twitter) to Discord Bot?
 
-- Jeder neue Tweet, jede Antwort, jedes Zitat & jeder Repost der Accounts, die
-  du beobachtest, meist in weniger als einer Sekunde erfasst, nachdem X sie
-  zeigt.
-- Jeder neue Tweet, den die X-Suche unter Neueste für dein Stichwort zeigt, mit
-  jedem X-Suchoperator.
+- Neue Tweets, Antworten, Zitate & Reposts beobachteter Accounts, geprüft etwa
+  jede Sekunde, wenn ein Account in den letzten 2 Stunden gepostet hat, & etwa
+  alle zehn Sekunden, wenn er ruhiger ist.
+- Neue Tweets, die zu deinem Stichwort passen, mit jedem X-Suchoperator.
 - Live-Videos, Spaces, gelöschte Tweets, Profiländerungen, Follows & Follower,
   wenn du sie aktivierst.
 - Jeder Alert als Discord-Nachricht, die den Account & das Event nennt, den Text
@@ -363,11 +362,10 @@ du brauchst.
   schätzt für jeden Post einen Viral Score von 0 bis 100 & ein Urteil aus 8
   KI-Antworten zu Merkmalen. Nutze ihn, wenn du untersuchst, warum Posts sich
   verbreiten oder floppen. Ab $0.0003 pro analysiertem Post.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) erfasst jeden
-  neuen Tweet, jede Antwort, jedes Zitat, jeden Repost & jede Profiländerung von
-  Accounts, meist in weniger als einer Sekunde, nachdem X sie zeigt, dazu
-  Stichwort-Tweets & Follows. Nutze ihn, wenn du Alerts brauchst, sobald X einen
-  Tweet zeigt. Ab $0.0045 pro monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) erfasst neue
+  Tweets, Antworten, Zitate & Reposts beobachteter Accounts, meist innerhalb von
+  Sekunden, dazu Profiländerungen, Stichwort-Tweets & Follows. Nutze ihn, wenn
+  du Alerts für neue Tweets & Account-Aktivitäten brauchst. Ab $0.0045 pro monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
   verfolgt die Tweets, gelöschten Tweets, Profiländerungen & Follows von
   Krypto-Accounts & KOLs, dazu Cashtag-Tweets. Nutze ihn, wenn du auf Posts oder
@@ -398,14 +396,13 @@ Seite läuft nichts, & niemand muss etwas auf den Server einladen.
 ### Wie schnell kommen Tweets in Discord an?
 
 Xquik erfasst einen neuen Tweet, eine Antwort, ein Zitat oder einen Repost eines
-beobachteten Accounts meist in weniger als einer Sekunde, nachdem X sie zeigt.
-Der Tweet erreicht Discord meist etwa eine Sekunde, nachdem X ihn zeigt. Alerts
-warten nie auf einen Run.
+beobachteten Accounts meist innerhalb von Sekunden. Alerts werden an Discord
+gesendet, sobald Xquik ein Event erfasst. Alerts warten nie auf einen Run.
 
 ### Kann ich Tweets zu Stichwörtern an Discord senden?
 
-Ja. Füge X-Suchen in `searchTerms` ein. Jeder neue Tweet, den die X-Suche unter
-Neueste für sie zeigt, erreicht den Kanal.
+Ja. Füge X-Suchen in `searchTerms` ein. Xquik sendet neue Tweets, die dazu
+passen, in den Kanal.
 
 ### Kann ich in mehr als 1 Kanal posten?
 

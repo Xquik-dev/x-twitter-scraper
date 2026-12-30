@@ -12,8 +12,9 @@ generierte Einträge.
 
 Xquik ist weltweit der schnellste & günstigste Scraper-Dienst für X (Twitter) &
 liefert die vollständigsten X-Daten. X (Twitter) Crypto Tracker von Xquik
-erfasst jeden neuen Tweet der Krypto-Accounts & KOLs, die du auswählst. Meist
-erfasst er jedes davon in weniger als einer Sekunde, nachdem X es zeigt. Die
+prüft Accounts, die in den letzten 2 Stunden gepostet haben, etwa jede Sekunde &
+ruhigere Accounts etwa alle zehn Sekunden. Er erfasst neue Tweets der
+Krypto-Accounts & KOLs, die du auswählst. Die
 meisten anderen Apify Actors rechnen ab, bevor sie filtern oder Duplikate
 entfernen. Xquik rechnet nur gelieferte, eindeutige Ergebnisse ab, & hier nur
 die Stunden, in denen ein Monitor beobachtet.
@@ -61,9 +62,8 @@ die Plattformnutzung separat.
 
 ### Aktuelle Daten
 
-- Account-Monitore sehen Änderungen innerhalb von etwa einer Sekunde.
-- Stichwort-Monitore erfassen jeden passenden Post.
-- Monitore verpassen keine Posts.
+- Account-Monitore prüfen Accounts, die kürzlich gepostet haben, häufiger als
+  ruhigere Accounts.
 - Ein Monitor, der in Rückstand gerät, holt nach, was er verpasst hat.
 - Live-Videos & Spaces lösen ein Event aus, wenn sie starten.
 - Abrufe funktionieren weiter, wenn X Änderungen ausrollt.
@@ -116,17 +116,16 @@ die Plattformnutzung separat.
 
 ## Welche Daten sendet X (Twitter) Crypto Tracker?
 
-- Jeder neue Tweet, jede Antwort, jedes Zitat & jeder Repost der Krypto-Accounts
-  & KOLs, die du beobachtest, meist in weniger als einer Sekunde erfasst,
-  nachdem X sie zeigt.
+- Neue Tweets, Antworten, Zitate & Reposts beobachteter Krypto-Accounts & KOLs,
+  geprüft etwa jede Sekunde, wenn ein Account in den letzten 2 Stunden gepostet
+  hat, & etwa alle zehn Sekunden, wenn er ruhiger ist.
 - Gelöschte Tweets, damit du siehst, was ein Account entfernt hat.
-- Profiländerungen wie Anzeigename, Nutzername, Bio, Profilbild, Website &
-  angehefteter Tweet, ebenfalls meist in weniger als einer Sekunde erfasst,
-  nachdem X sie zeigt.
+- Profiländerungen (Anzeigename, Nutzername, Bio, Profilbild, Website &
+  angehefteter Tweet).
 - Accounts, denen jeder Account folgt oder entfolgt, mit dem vollständigen
   Profil des gefolgten Accounts, wenn du `followingChanges` aktivierst.
-- Jeder neue Tweet, den die X-Suche unter Neueste für einen Cashtag, einen
-  Coin-Namen oder eine Contract-Adresse zeigt.
+- Neue Tweets, die zu einem Cashtag, einem Coin-Namen oder einer
+  Contract-Adresse passen.
 - Jedes Event im Dataset des Runs & in 1 Verlaufs-Dataset.
 
 ## So verfolgst du Krypto-Accounts auf Twitter
@@ -361,14 +360,14 @@ du brauchst.
   schätzt für jeden Post einen Viral Score von 0 bis 100 & ein Urteil aus 8
   KI-Antworten zu Merkmalen. Nutze ihn, wenn du untersuchst, warum Posts sich
   verbreiten oder floppen. Ab $0.0003 pro analysiertem Post.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) erfasst jeden
-  neuen Tweet, jede Antwort, jedes Zitat, jeden Repost & jede Profiländerung von
-  Accounts, meist in weniger als einer Sekunde, nachdem X sie zeigt, dazu
-  Stichwort-Tweets & Follows. Nutze ihn, wenn du Alerts brauchst, sobald X einen
-  Tweet zeigt. Ab $0.0045 pro monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) erfasst neue
+  Tweets, Antworten, Zitate & Reposts beobachteter Accounts, meist innerhalb von
+  Sekunden, dazu Profiländerungen, Stichwort-Tweets & Follows. Nutze ihn, wenn
+  du Alerts für neue Tweets & Account-Aktivitäten brauchst. Ab $0.0045 pro
+  monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  schickt jeden neuen Tweet, jede Antwort, jedes Zitat & jeden Repost von
-  Accounts über dessen Webhook in einen Discord-Kanal, ohne Bot zum Hosten.
+  schickt neue Tweets, Antworten, Zitate & Reposts über einen Webhook in einen
+  Discord-Kanal, ohne Bot zum Hosten.
   Nutze ihn, wenn du die Tweets eines Accounts in einem Discord-Kanal willst. Ab
   $0.0045 pro monitor-hour.
 - [X (Twitter) Follower Tracker](https://apify.com/xquik/x-twitter-follower-tracker)
@@ -391,16 +390,15 @@ API-Schlüssel & keine Zugangsdaten.
 
 ### Wie schnell erreichen mich die Tweets von KOLs?
 
-Xquik erfasst einen neuen Tweet, eine Antwort, ein Zitat, einen Repost oder eine
-Profiländerung eines beobachteten Accounts meist in weniger als einer Sekunde,
-nachdem X sie zeigt. Alerts gehen raus, sobald Events ankommen, & warten nie auf
+Xquik erfasst einen neuen Tweet, eine Antwort, ein Zitat oder einen Repost eines
+beobachteten Accounts meist innerhalb von Sekunden & beobachtet auch
+Profiländerungen. Alerts gehen raus, sobald Events ankommen, & warten nie auf
 einen Run.
 
 ### Kann er Meme-Coins & Contract-Adressen verfolgen?
 
 Ja. Füge den Cashtag, den Namen oder die Contract-Adresse des Coins in
-`searchTerms` ein. Jeder neue Tweet, den die X-Suche unter Neueste dafür zeigt,
-erreicht deine Alerts.
+`searchTerms` ein. Xquik sendet dir Alerts für neue Tweets, die dazu passen.
 
 ### Sieht er gelöschte Tweets?
 
