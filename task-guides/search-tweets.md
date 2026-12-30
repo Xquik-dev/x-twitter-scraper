@@ -118,7 +118,7 @@ Malformed cursors return `400 invalid_coverage_cursor`. Restart without them.
 | 402 | `insufficient_credits` | Explain the account state and direct the user to the dashboard |
 | 429 | `x_api_rate_limited` | Exponential backoff, respect `Retry-After` |
 
-The Read tier rate limit is 300 requests per 1s.
+The Read tier rate limit is 500 reads per second.
 
 ## Tweet IDs are strings
 

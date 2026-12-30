@@ -427,7 +427,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## 모니터, 이벤트, webhook
 
-계정과 키워드 monitor는 매초 변화를 확인합니다.
+활성 계정 monitor는 최근 2시간 안에 게시한 계정을 1~3초마다, 조용한 계정은 약 10초마다 확인합니다. 게시물 monitor는 2~4초마다 확인합니다. X가 검색을 제한하므로 키워드 monitor는 다음 확인까지 1시간 이상 걸릴 수 있습니다.
 활성 계정 또는 게시물 monitor 1개는 시간당 40크레딧, 하루 960크레딧을 사용합니다. 키워드 monitor 1개는 시간당 60크레딧, 하루 1,440크레딧을 사용합니다.
 저장된 이벤트와 webhook 전달은 포함됩니다.
 처리 전에 `X-Xquik-Timestamp`, `X-Xquik-Nonce`, `X-Xquik-Signature`를 검증하세요.

@@ -555,8 +555,9 @@ eksik veya 0 olan bir oran `null` olur.
   maliyetini öder.
 - `maxConcurrency` aynı anda kaç profilin işleneceğini belirler. Varsayılan
   değer en hızlı güvenli ayardır.
-- İmzalı webhook'lar için Xquik hesap monitörlerini kullan. Aktif monitörler her
-  saniye kontrol eder.
+- İmzalı webhook'lar için Xquik hesap monitörlerini kullan. Aktif hesap
+  monitörleri son 2 saat içinde paylaşım yapan hesapları 1 ila 3 saniyede bir,
+  daha sakin hesapları ise yaklaşık 10 saniyede bir kontrol eder.
 
 Yayımlanan her düzeltmeyi almak için her çalıştırmada `latest` seç. Kayıtlı
 görevler & zamanlamalar kendi derleme seçimlerini korur, bu yüzden onları da
@@ -654,11 +655,12 @@ tanılamaları paylaşır. İhtiyacın olan veriye uyanı seç.
   Viral Score & bir karar tahmin eder. Gönderilerin neden yayıldığını veya
   tutmadığını incelediğinde kullan. Analiz edilen gönderi başına $0.0003'ten
   başlar.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) hesapların
-  her yeni tweet'ini, yanıtını, alıntısını, yeniden gönderisini & profil
-  değişikliğini genelde X gösterdikten sonra 1 saniyeden kısa sürede yakalar.
-  Anahtar kelime tweet'lerini & takipleri de yakalar. X bir tweet'i gösterir
-  göstermez bildirim istediğinde kullan. monitor-hour başına $0.0045'ten başlar.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) izlenen
+  hesapların yeni tweet'lerini, yanıtlarını, alıntı tweet'lerini & yeniden
+  gönderilerini genelde birkaç saniye içinde yakalar. Profil değişikliklerini,
+  anahtar kelime tweet'lerini & takipleri de yakalar. Yeni tweet'ler ve hesap
+  hareketleri için bildirim istediğinde kullan. monitor-hour başına $0.0045'ten
+  başlar.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
   hesapların her yeni tweet'ini, yanıtını, alıntısını & yeniden gönderisini
   webhook üzerinden bir Discord kanalına gönderir. Barındırılacak bot yoktur.

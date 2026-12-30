@@ -555,8 +555,9 @@ ist `null`, wenn ihr Divisor fehlt oder 0 ist.
 - Pack alle deine Profile in 1 Run. Jeder Run zahlt Apify dieselben Startkosten.
 - `maxConcurrency` legt fest, wie viele Profile gleichzeitig laufen. Der
   Standardwert ist die schnellste sichere Einstellung.
-- Nutze Account-Monitore von Xquik für signierte Webhooks. Aktive Monitore
-  prüfen jede Sekunde.
+- Nutze Account-Monitore von Xquik für signierte Webhooks. Aktive
+  Account-Monitore prüfen Accounts, die in den letzten 2 Stunden gepostet haben,
+  alle 1 bis 3 Sekunden und ruhigere Accounts etwa alle 10 Sekunden.
 
 Wähle `latest` für jeden Run, um jeden veröffentlichten Fix zu bekommen.
 Gespeicherte Tasks & Zeitpläne behalten ihre eigene Build-Auswahl, also lass sie
@@ -647,11 +648,11 @@ du brauchst.
   schätzt für jeden Post einen Viral Score von 0 bis 100 & ein Urteil aus 8
   KI-Antworten zu Merkmalen. Nutze ihn, wenn du untersuchst, warum Posts sich
   verbreiten oder floppen. Ab $0.0003 pro analysiertem Post.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) erfasst jeden
-  neuen Tweet, jede Antwort, jedes Zitat, jeden Repost & jede Profiländerung von
-  Accounts, meist in weniger als einer Sekunde, nachdem X sie zeigt, dazu
-  Stichwort-Tweets & Follows. Nutze ihn, wenn du Alerts brauchst, sobald X einen
-  Tweet zeigt. Ab $0.0045 pro monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) erfasst neue
+  Tweets, Antworten, Zitate & Reposts beobachteter Accounts, meist innerhalb von
+  Sekunden, dazu Profiländerungen, Stichwort-Tweets & Follows. Nutze ihn, wenn
+  du Alerts für neue Tweets & Account-Aktivitäten brauchst. Ab $0.0045 pro
+  monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
   schickt jeden neuen Tweet, jede Antwort, jedes Zitat & jeden Repost von
   Accounts über dessen Webhook in einen Discord-Kanal, ohne Bot zum Hosten.

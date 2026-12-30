@@ -453,11 +453,12 @@ données dont vous avez besoin.
   estime un Viral Score de 0 à 100 & un verdict pour chaque post, à partir des
   réponses de l'IA sur 8 traits. Utilisez-le quand vous étudiez pourquoi des
   posts se propagent ou font un flop. À partir de $0.0003 par post analysé.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) capte chaque
-  nouveau tweet, réponse, citation, repost & changement de profil des comptes,
-  généralement en moins d'une seconde après son affichage sur X, ainsi que les
-  tweets par mot-clé & les follows. Utilisez-le quand vous voulez une alerte dès
-  que X affiche un tweet. À partir de $0.0045 par monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) capte les
+  nouveaux tweets, réponses, tweets cités & reposts des comptes surveillés,
+  généralement en quelques secondes, ainsi que les changements de profil, les
+  tweets par mot-clé & les follows. Utilisez-le quand vous avez besoin d'alertes
+  sur les nouveaux tweets et l'activité des comptes. À partir de $0.0045 par
+  monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
   envoie chaque nouveau tweet, réponse, citation & repost des comptes vers un
   salon Discord avec son webhook, sans bot à héberger. Utilisez-le quand vous

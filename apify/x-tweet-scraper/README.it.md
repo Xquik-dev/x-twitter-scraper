@@ -1110,8 +1110,8 @@ quando il suo divisore manca o vale 0.
 - Imposta `queryType: "Latest + Top"` per usare entrambe le modalità di ricerca
   di X in un'esecuzione. Deduplicazione & limiti dei risultati valgono per
   entrambe.
-- Usa i monitor di Xquik per account o parole chiave che controllano ogni
-  secondo e inviano webhook firmati.
+- Usa i monitor di Xquik per account o parole chiave per avvisi continui e
+  webhook firmati.
 
 ### Usa sempre la build più recente
 
@@ -1221,11 +1221,11 @@ offre la stessa diagnostica. Scegli quello adatto ai dati che ti servono.
   stima un Viral Score da 0 a 100 & un verdetto per ogni post da 8 risposte AI
   sui suoi tratti. Usalo quando studi perché i post si diffondono o falliscono.
   Da $0.0003 per post analizzato.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) rileva ogni
-  nuovo tweet, risposta, citazione, repost & cambio di profilo degli account, di
-  solito in meno di un secondo da quando X lo mostra, più i tweet per parola
-  chiave & i follow. Usalo quando ti servono avvisi appena X mostra un tweet. Da
-  $0.0045 per monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) rileva nuovi
+  tweet, risposte, tweet di citazione & repost degli account sorvegliati, di
+  solito entro pochi secondi, più modifiche del profilo, tweet per parola chiave
+  & follow. Usalo quando ti servono avvisi su nuovi tweet & attività degli
+  account. Da $0.0045 per monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
   invia ogni nuovo tweet, risposta, citazione & repost degli account a un canale
   Discord con il suo webhook, senza bot da ospitare. Usalo quando vuoi i tweet

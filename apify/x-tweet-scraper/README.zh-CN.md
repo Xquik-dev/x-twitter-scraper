@@ -713,7 +713,7 @@ Console 表单有以下控件。
 - 传入 `tweetIds` 可同时查询多条帖子。粘贴个人资料 URL 可读取 1 个账号的帖子。
 - 查询较多时，设置 `includeSearchTerms: true`，为每条结果标上对应的搜索词。
 - 设置 `queryType: "Latest + Top"`，在 1 次运行中同时使用 X 的 2 种搜索模式。去重&结果上限同时作用于这 2 种模式。
-- 如需每秒检查并发送签名 webhook，请使用 Xquik 的账号监控或关键词监控。
+- 如需持续提醒和签名 webhook，请使用 Xquik 的账号监控或关键词监控。
 
 ### 始终使用最新构建
 
@@ -752,7 +752,7 @@ Apify 不会把固定的构建编号重定向到 `latest`。请把固定编号�
 - [X (Twitter) News Monitor with AI Analysis](https://apify.com/xquik/x-twitter-news-monitor) 用 AI 按形式、来源标注&话题相关性标注新闻帖子。适合区分新闻报道和评论的场景。每条已分析帖子 $0.0003 起。
 - [X Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier) 用 AI 为每条帖子回答你自定义的分类、评分&是非问题。适合预设分析不符合你的标签的场景。每条已分析帖子 $0.0003 起。
 - [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer) 根据 8 个 AI 特征答案，为每条帖子估算 0 到 100 的 Viral Score & 结论。适合研究帖子为何走红或遇冷的场景。每条已分析帖子 $0.0003 起。
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) 捕获账号的每一条新推文、回复、引用、转帖和个人资料变更，通常在 X 显示后不到一秒，还会捕获关键词推文和关注动态。适合需要在 X 显示推文后立即收到提醒的场景。每个 monitor-hour $0.0045 起。
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) 通常在几秒内捕获被监控账号的新推文、回复、引用推文和转帖，还会捕获个人资料变更、关键词推文和关注动态。适合需要接收新推文和账号动态提醒的场景。每个 monitor-hour $0.0045 起。
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord) 通过 webhook 把账号的每一条新推文、回复、引用和转帖发送到 Discord 频道，无需托管机器人。适合想在 Discord 频道查看某账号推文的场景。每个 monitor-hour $0.0045 起。
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker) 跟踪加密货币账号和 KOL 的推文、已删除推文、个人资料变更和关注动态，以及 cashtag 推文。适合根据加密货币账号的发帖或关注采取行动的场景。每个 monitor-hour $0.0045 起。
 - [X (Twitter) Follower Tracker](https://apify.com/xquik/x-twitter-follower-tracker) 跟踪账号新增和失去的关注者，以及它关注或取消关注了谁，并附上每个账号的完整资料。适合把账号的关注者或关注动态当作信号的场景。每个 monitor-hour $0.0045 起。

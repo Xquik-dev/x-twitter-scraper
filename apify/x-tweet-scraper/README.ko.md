@@ -1037,8 +1037,8 @@ run-report 스키마는 필드마다 제목, 설명 & 예시를 제공합니다.
 - 쿼리가 많으면 `includeSearchTerms: true`를 설정해 결과마다 검색어를 붙이세요.
 - `queryType: "Latest + Top"`을 설정하면 실행 1개에서 X 검색 모드 2가지를 모두
   실행합니다. 중복 제거 & 결과 상한은 두 모드 전체에 적용됩니다.
-- 매초 확인하고 서명된 웹훅을 보내는 Xquik 계정 모니터나 키워드 모니터를
-  쓰세요.
+- 지속적인 알림과 서명된 웹훅이 필요하면 Xquik 계정 모니터나 키워드
+  모니터를 쓰세요.
 
 ### 항상 최신 빌드 사용
 
@@ -1139,9 +1139,9 @@ Apify의
   AI 특성 답변 8개로 게시물마다 0에서 100까지의 Viral Score & 판정을 추정합니다.
   게시물이 왜 퍼지거나 묻히는지 분석할 때 사용하세요. 분석한 게시물당
   $0.0003부터입니다.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor)는 계정의 새
-  트윗, 답글, 인용, 리포스트 & 프로필 변경을 보통 X에 표시된 뒤 1초 안에 모두
-  잡아내고, 키워드 트윗 & 팔로우도 잡아냅니다. X에 트윗이 표시되는 즉시 알림이
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor)는 감시하는
+  계정의 새 트윗, 답글, 인용 트윗 & 리포스트를 보통 몇 초 안에 잡아내고, 프로필
+  변경, 키워드 트윗 & 팔로우도 잡아냅니다. 새 트윗과 계정 활동에 대한 알림이
   필요할 때 사용하세요. monitor-hour당 $0.0045부터입니다.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)은
   계정의 새 트윗, 답글, 인용 & 리포스트를 모두 웹훅으로 Discord 채널에 보내며,
