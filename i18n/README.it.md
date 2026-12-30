@@ -437,7 +437,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## Monitor, eventi e webhook
 
-I monitor di account e parole chiave controllano ogni secondo.
+I monitor di account attivi controllano ogni 1-3 secondi gli account che hanno pubblicato nelle ultime 2 ore e circa ogni 10 secondi gli account meno attivi. I monitor di post controllano ogni 2-4 secondi. X limita la ricerca, quindi i monitor di parole chiave possono impiegare un'ora o più tra una verifica e l'altra.
 Un monitor attivo di account o post costa 40 crediti all'ora, 960 crediti al giorno, e un monitor attivo di parole chiave costa 60 crediti all'ora, 1.440 crediti al giorno.
 Gli eventi salvati e le consegne webhook sono inclusi.
 Verifica `X-Xquik-Timestamp`, `X-Xquik-Nonce` e `X-Xquik-Signature` prima di elaborare eventi.

@@ -417,7 +417,7 @@ Inputタブにすべてのオプションがあります。コミュニティの
 - [X (Twitter) News Monitor with AI Analysis](https://apify.com/xquik/x-twitter-news-monitor)は、ニュースのポストに、形式、情報源の明示&トピックとの関連性のラベルをAIで付けます。報道と論評を分けるときに使います。分析済みポスト1件あたり$0.0003から。
 - [X Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier)は、すべてのポストについて、独自のカテゴリー、スコア&はい/いいえの質問にAIで答えます。既定の分析が自分のラベルに合わないときに使います。分析済みポスト1件あたり$0.0003から。
 - [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer)は、AIによる8つの特性の回答から、すべてのポストについて0から100のViral Score & 判定を推定します。ポストが広がる理由や伸びない理由を調べるときに使います。分析済みポスト1件あたり$0.0003から。
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor)は、アカウントの新しいツイート、返信、引用、リポスト、プロフィールの変更を、通常はXに表示されてから一秒もかからずにすべて捕捉し、キーワードのツイートとフォローも捕捉します。Xにツイートが表示されたらすぐにアラートが必要なときに使います。monitor-hourあたり$0.0045から。
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor)は、監視しているアカウントの新しいツイート、返信、引用ツイート、リポストを通常は数秒以内に捕捉し、プロフィールの変更、キーワードのツイート、フォローも捕捉します。新しいツイートやアカウントの動きについてアラートが必要なときに使います。monitor-hourあたり$0.0045から。
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)は、アカウントの新しいツイート、返信、引用、リポストをすべて、Webhook経由でDiscordチャンネルに送ります。ホストするボットは不要です。アカウントのツイートをDiscordチャンネルで受け取りたいときに使います。monitor-hourあたり$0.0045から。
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)は、暗号資産のアカウントとKOLのツイート、削除されたツイート、プロフィールの変更、フォローに加え、キャッシュタグのツイートも追跡します。暗号資産アカウントのポストやフォローをもとに動くときに使います。monitor-hourあたり$0.0045から。
 - [X (Twitter) Follower Tracker](https://apify.com/xquik/x-twitter-follower-tracker)は、アカウントの新しいフォロワーと失ったフォロワー、フォローまたはフォロー解除した相手を、各アカウントの完全なプロフィール付きで追跡します。アカウントのフォロワーやフォローをシグナルとして読むときに使います。monitor-hourあたり$0.0045から。

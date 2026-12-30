@@ -440,7 +440,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## Moniteurs, événements et webhooks
 
-Les moniteurs de comptes et mots-clés vérifient chaque seconde.
+Les moniteurs de comptes actifs vérifient toutes les 1 à 3 secondes les comptes ayant publié au cours des 2 dernières heures et environ toutes les 10 secondes les comptes plus calmes. Les moniteurs de posts vérifient toutes les 2 à 4 secondes. X limite la recherche, donc les moniteurs de mots-clés peuvent prendre une heure ou plus entre deux vérifications.
 Un moniteur actif de compte ou de post coûte 40 crédits par heure, soit 960 crédits par jour, et un moniteur actif de mots-clés coûte 60 crédits par heure, soit 1 440 crédits par jour.
 Les événements stockés et livraisons webhook sont inclus.
 Vérifiez `X-Xquik-Timestamp`, `X-Xquik-Nonce` et `X-Xquik-Signature` avant tout traitement.

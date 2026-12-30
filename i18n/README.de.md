@@ -436,7 +436,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## Monitore, Ereignisse und Webhooks
 
-Konto- und Schlüsselwort-Monitore prüfen jede Sekunde auf Änderungen.
+Aktive Konto-Monitore prüfen Konten, die in den letzten 2 Stunden gepostet haben, alle 1 bis 3 Sekunden und ruhigere Konten etwa alle 10 Sekunden. Post-Monitore prüfen alle 2 bis 4 Sekunden. Da X die Suche begrenzt, können Schlüsselwort-Monitore eine Stunde oder länger bis zur nächsten Prüfung brauchen.
 Ein aktiver Konto- oder Post-Monitor kostet 40 Credits pro Stunde, also 960 Credits pro Tag, und ein aktiver Schlüsselwort-Monitor kostet 60 Credits pro Stunde, also 1.440 Credits pro Tag.
 Gespeicherte Ereignisse und Webhook-Zustellungen sind enthalten.
 Prüfe `X-Xquik-Timestamp`, `X-Xquik-Nonce` und `X-Xquik-Signature` vor der Verarbeitung.

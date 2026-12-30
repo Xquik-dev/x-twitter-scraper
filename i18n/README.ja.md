@@ -420,7 +420,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## モニター、イベント、webhook
 
-アカウントとキーワードの monitor は毎秒チェックします。
+有効なアカウント monitor は、直近 2 時間以内に投稿したアカウントを 1〜3 秒ごとに、投稿が少ないアカウントを約 10 秒ごとにチェックします。ポスト monitor は 2〜4 秒ごとにチェックします。X の検索制限により、キーワード monitor は次のチェックまで 1 時間以上かかる場合があります。
 有効なアカウントまたはポストの monitor は 1 時間に 40 クレジット、1 日あたり 960 クレジットです。キーワードの monitor は 1 時間に 60 クレジット、1 日あたり 1,440 クレジットです。
 保存イベントと webhook 配信は含まれます。
 処理前に `X-Xquik-Timestamp`、`X-Xquik-Nonce`、`X-Xquik-Signature` を検証します。

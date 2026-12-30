@@ -420,7 +420,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## 监控、事件与 webhook
 
-账号和关键词 monitor 每秒检查变化。
+活跃账号 monitor 会每 1 到 3 秒检查一次过去 2 小时内发过帖的账号，较安静的账号约每 10 秒检查一次。帖子 monitor 每 2 到 4 秒检查一次。由于 X 限制搜索，关键词 monitor 两次检查的间隔可能需要 1 小时或更久。
 每个活跃账号或帖子 monitor 每小时消耗 40 个信用点，每天 960 个信用点。每个活跃关键词 monitor 每小时消耗 60 个信用点，每天 1,440 个信用点。
 已保存事件和 webhook 交付已包含。
 处理事件前，请验证 `X-Xquik-Timestamp`、`X-Xquik-Nonce` 和 `X-Xquik-Signature`。

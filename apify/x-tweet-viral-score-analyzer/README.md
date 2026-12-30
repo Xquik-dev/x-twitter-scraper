@@ -636,10 +636,10 @@ Choose the Actor that returns the data you need.
   answers your own category, score & yes/no questions for every tweet with AI.
   Use it when the preset analyses do not fit your labels. From $0.0003 per
   analyzed tweet.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches every
-  new tweet, reply, quote tweet, repost & profile change, usually under a second
-  after X shows it, plus keyword tweets & follows. Use it when you need alerts
-  as soon as X shows a tweet. From $0.0045 per monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) catches new
+  tweets, replies, quote tweets & reposts of watched accounts, usually within
+  seconds, plus profile changes, keyword tweets & follows. Use it when you need
+  alerts for new tweets and account activity. From $0.0045 per monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
   sends every new tweet, reply, quote tweet & repost to a Discord channel via
   webhook, with no bot to host. Use it when you want an account's tweets in a

@@ -552,8 +552,9 @@ quando il suo divisore manca o vale 0.
   stesso costo di avvio.
 - `maxConcurrency` imposta quanti profili vengono elaborati in contemporanea. Il
   valore predefinito è l'impostazione sicura più veloce.
-- Usa i monitor degli account di Xquik per webhook firmati. I monitor attivi
-  controllano ogni secondo.
+- Usa i monitor degli account di Xquik per webhook firmati. I monitor di account
+  attivi controllano ogni 1-3 secondi gli account che hanno pubblicato nelle
+  ultime 2 ore e circa ogni 10 secondi gli account meno attivi.
 
 Seleziona `latest` per ogni esecuzione per ricevere ogni correzione pubblicata.
 I task salvati & le pianificazioni mantengono la propria scelta di build, quindi
@@ -645,11 +646,11 @@ offre la stessa diagnostica. Scegli quello adatto ai dati che ti servono.
   stima un Viral Score da 0 a 100 & un verdetto per ogni post da 8 risposte AI
   sui suoi tratti. Usalo quando studi perché i post si diffondono o falliscono.
   Da $0.0003 per post analizzato.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) rileva ogni
-  nuovo tweet, risposta, citazione, repost & cambio di profilo degli account, di
-  solito in meno di un secondo da quando X lo mostra, più i tweet per parola
-  chiave & i follow. Usalo quando ti servono avvisi appena X mostra un tweet. Da
-  $0.0045 per monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) rileva nuovi
+  tweet, risposte, tweet di citazione & repost degli account sorvegliati, di
+  solito entro pochi secondi, più modifiche del profilo, tweet per parola chiave
+  & follow. Usalo quando ti servono avvisi su nuovi tweet & attività degli
+  account. Da $0.0045 per monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
   invia ogni nuovo tweet, risposta, citazione & repost degli account a un canale
   Discord con il suo webhook, senza bot da ospitare. Usalo quando vuoi i tweet

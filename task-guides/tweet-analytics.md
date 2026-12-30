@@ -99,7 +99,7 @@ Poll `GET /extractions/{id}`, retrieve results. Same pattern for `repost_extract
 
 To compare multiple tweets' engagement, follow these steps.
 
-1. Call `GET /x/tweets/{id}` for each tweet. Use bounded parallel requests. Respect the 300/1s Read tier.
+1. Call `GET /x/tweets/{id}` for each tweet. Use bounded parallel requests. Respect the 500/s Read tier.
 2. Present metrics side by side. Calculate engagement rate as likes, reposts, and quotes divided by impressions.
 
 For account performance over days or weeks, use this request.

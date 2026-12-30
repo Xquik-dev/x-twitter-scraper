@@ -440,7 +440,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 
 ## Monitores, eventos y webhooks
 
-Los monitores de cuentas y palabras clave revisan cambios cada segundo.
+Los monitores activos de cuentas revisan cada 1 a 3 segundos las cuentas que publicaron en las últimas 2 horas y aproximadamente cada 10 segundos las cuentas menos activas. Los monitores de posts revisan cada 2 a 4 segundos. X limita la búsqueda, por lo que los monitores de palabras clave pueden tardar una hora o más entre cada revisión.
 Cada monitor activo de cuenta o post consume 40 créditos por hora, 960 créditos por día, y cada monitor activo de palabras clave consume 60 créditos por hora, 1,440 créditos por día.
 Los eventos guardados y las entregas webhook están incluidos.
 Verifica `X-Xquik-Timestamp`, `X-Xquik-Nonce` y `X-Xquik-Signature` antes de procesar eventos.
