@@ -6,10 +6,12 @@ receive deliveries at an HTTPS webhook.
 
 ## Cost and consent
 
-Each active monitor costs 30 credits per hour, events and webhook deliveries
+Each active account or post monitor costs 40 credits per hour, and each active
+keyword monitor costs 60 credits per hour, events and webhook deliveries
 included. That is a monitor's only charge. Reading stored events with
-`GET /events` costs nothing. Creation needs 30 available credits and bills
-nothing itself. The username lookup is free. Before the first create call,
+`GET /events` costs nothing. Creation needs 40 available credits for an account
+or post monitor, or 60 for a keyword monitor, and bills nothing itself. The
+username lookup is free. Before the first create call,
 show the whole setup. It lists the target, event types, webhook URL if any,
 cost, and the pause call. Get one yes for that setup, then create only the
 monitor. The user creates the webhook, so its signing secret never enters the

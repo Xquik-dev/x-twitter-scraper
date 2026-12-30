@@ -441,7 +441,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 ## Monitores, eventos y webhooks
 
 Los monitores de cuentas y palabras clave revisan cambios cada segundo.
-Cada monitor activo consume 30 créditos por hora, 720 créditos por día.
+Cada monitor activo de cuenta o post consume 40 créditos por hora, 960 créditos por día, y cada monitor activo de palabras clave consume 60 créditos por hora, 1.440 créditos por día.
 Los eventos guardados y las entregas webhook están incluidos.
 Verifica `X-Xquik-Timestamp`, `X-Xquik-Nonce` y `X-Xquik-Signature` antes de procesar eventos.
 
