@@ -174,7 +174,7 @@ Vérifié le 2026-12-28. Chaque nombre, sa date et sa source sont sur [xquik.com
 | Grands jeux de données | Lancez des tâches limitées pour 24 types de jeux de données. |
 | Filtres | Filtrez avant la livraison par date, langue, auteur, média ou engagement. |
 | Estimation | Vérifiez l'utilisation avant de créer une tâche. |
-| Export de fichiers | Téléchargez des fichiers CSV, JSON, Markdown, PDF, TXT ou XLSX. |
+| Export de fichiers | Téléchargez des fichiers CSV, HTML, JSON, Markdown, PDF, TXT ou XLSX. |
 | Surveillance | Détectez les événements de comptes ou de mots-clés. Envoyez-les par webhooks signés. |
 | Agents IA | Utilisez le serveur MCP hébergé et le Skill installable. |
 | Actions X | Connectez un compte X. Confirmez les posts, DMs et changements de profil. |
@@ -349,8 +349,11 @@ Lancez l'Actor dans Apify Console ou l'API avec un plan Apify payant et votre
 token. Les exécutions sur le plan gratuit renvoient uniquement un avis et 0
 élément collecté ou généré.
 
-Toutes les offres Apify payantes coûtent $0.00015 par ligne livrée. L'utilisation
-de la plateforme est facturée à part. Excluez les diagnostics avec
+Sur toutes les offres Apify payantes, les 27 Actors Xquik publiés suivent 3
+tarifs. Les 17 Actors de collecte et de suivi coûtent $0.00015 par ligne livrée,
+les 6 Actors d'analyse IA coûtent $0.0003 par tweet analysé et les 4 Actors de
+surveillance coûtent $0.0045 par heure de moniteur. L'utilisation de la
+plateforme est facturée à part. Excluez les diagnostics avec
 `resultType !== "diagnostic"`.
 
 <!-- BEGIN APIFY TESTIMONIALS -->

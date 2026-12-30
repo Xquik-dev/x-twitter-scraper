@@ -168,7 +168,7 @@ type SearchResponse = {
 | 대량 데이터 | 지원되는 24개 데이터 세트 유형을 제한된 작업으로 실행합니다. |
 | 필터 | 날짜, 언어, 작성자, 미디어, 반응 수로 전달 전에 필터링합니다. |
 | 작업 예상치 | 작업을 만들기 전에 예상 사용량을 확인합니다. |
-| 파일 내보내기 | CSV, JSON, Markdown, PDF, TXT, XLSX를 다운로드합니다. |
+| 파일 내보내기 | CSV, HTML, JSON, Markdown, PDF, TXT, XLSX를 다운로드합니다. |
 | 모니터링 | 계정과 키워드 이벤트를 감지하고 서명된 webhook으로 보냅니다. |
 | AI 에이전트 | 호스팅 MCP 서버와 설치형 Skill을 사용합니다. |
 | X 작업 | X 계정을 연결하고 게시물, DM, 프로필 변경을 확인합니다. |
@@ -341,8 +341,10 @@ x-twitter-scraper x:tweets search \
 
 Apify 유료 요금제와 token으로 Apify Console 또는 API에서 Actor를 실행하세요. 무료 요금제에서 실행하면 안내 문구만 반환되며 수집되거나 생성되는 항목은 0개입니다.
 
-모든 Apify 유료 요금제에서 전달 행당 $0.00015입니다. 플랫폼 사용료는 별도입니다.
-진단 행은 `resultType !== "diagnostic"`으로 제외하세요.
+모든 Apify 유료 요금제에서 게시된 Xquik Actor 27개는 3가지 요율로 과금됩니다.
+스크레이퍼 및 트래커 Actor 17개는 전달 행당 $0.00015, AI 분석 Actor 6개는 분석된
+트윗당 $0.0003, 모니터링 Actor 4개는 모니터 시간당 $0.0045입니다. 플랫폼 사용료는
+별도입니다. 진단 행은 `resultType !== "diagnostic"`으로 제외하세요.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
 
