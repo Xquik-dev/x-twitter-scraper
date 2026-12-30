@@ -63,8 +63,9 @@ plus de 50 filtres.
 - **Un code d'intégration pour chaque tweet.** `mode: "embed"` renvoie le HTML
   qui affiche un tweet sur votre site.
 - **Aucun plafond d'ID de post.** Consultez autant d'ID de post que vous voulez
-  en 1 run. Les lignes reviennent dans l'ordre de votre entrée. Votre limite de
-  dépense & votre timeout s'appliquent toujours.
+  en 1 run. Les lignes reviennent dans l'ordre de votre entrée. Les posts qui se
+  chargent tard peuvent apparaître à la fin. Votre limite de dépense & votre
+  timeout s'appliquent toujours.
 - **Latest & Top en 1 run.** Réglez `queryType` sur `Latest + Top` pour les deux
   ordres de recherche. Vous payez chaque tweet une seule fois.
 
@@ -283,9 +284,10 @@ Listes.
 ```
 
 Les URL de posts renvoient ces posts, sans doublon & dans l'ordre de votre
-entrée. Les URL de profil renvoient les posts du compte. Les URL de recherche
-lancent leur requête. Les URL de Liste renvoient les posts de la Liste.
-`maxItems` plafonne les résultats sur toutes les URL collées.
+entrée. Les posts qui se chargent tard peuvent apparaître à la fin. Les URL de
+profil renvoient les posts du compte. Les URL de recherche lancent leur requête.
+Les URL de Liste renvoient les posts de la Liste. `maxItems` plafonne les
+résultats sur toutes les URL collées.
 
 ### Scraper de nombreux noms d'utilisateur
 
@@ -337,8 +339,9 @@ laisse de côté les reposts. Ajoutez `include:nativeretweets` pour les garder, 
 ```
 
 Les résultats gardent l'ordre de votre entrée, retirent les doublons & incluent
-seulement les posts demandés. La consultation accepte aussi `tweetId`,
-`tweetIDs`, `tweets`, `postIds`, `lookupPostIds`, `tweetUrls` & `postUrls`.
+seulement les posts demandés. Les posts qui se chargent tard peuvent apparaître
+à la fin. La consultation accepte aussi `tweetId`, `tweetIDs`, `tweets`,
+`postIds`, `lookupPostIds`, `tweetUrls` & `postUrls`.
 
 Chaque entrée est un ID de post ou une URL de post. Le run ignore toute autre
 entrée sans frais & lit le reste. Son statut compte les entrées ignorées & son

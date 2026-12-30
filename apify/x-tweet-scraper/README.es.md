@@ -62,8 +62,9 @@ IDs de Listas, IDs de posts & consultas de búsqueda con más de 50 filtros.
 - **Código para insertar cada post.** `mode: "embed"` devuelve el HTML que
   muestra un post en tu sitio.
 - **Sin límite de IDs de posts.** Consulta cualquier cantidad de IDs de posts en
-  1 ejecución. Las filas vuelven en el orden de tu entrada. Tu límite de gasto &
-  tu tiempo límite siguen vigentes.
+  1 ejecución. Las filas vuelven en el orden de tu entrada. Los posts que cargan
+  tarde pueden aparecer al final. Tu límite de gasto & tu tiempo límite siguen
+  vigentes.
 - **Más recientes & Destacados en 1 ejecución.** Para ambos órdenes de búsqueda,
   define `queryType` como `Latest + Top`. Pagas cada post 1 sola vez.
 
@@ -283,9 +284,10 @@ Pega cualquier mezcla de URLs de posts, perfiles, búsquedas o Listas.
 ```
 
 Las URLs de posts devuelven esos posts, sin duplicados & en el orden de tu
-entrada. Las URLs de perfil devuelven los posts de la cuenta. Las URLs de
-búsqueda ejecutan su consulta. Las URLs de Listas devuelven los posts de la
-Lista. `maxItems` limita los resultados de todas las URLs pegadas.
+entrada. Los posts que cargan tarde pueden aparecer al final. Las URLs de perfil
+devuelven los posts de la cuenta. Las URLs de búsqueda ejecutan su consulta. Las
+URLs de Listas devuelven los posts de la Lista. `maxItems` limita los resultados
+de todas las URLs pegadas.
 
 ### Extrae muchos nombres de usuario
 
@@ -336,8 +338,9 @@ deja fuera los reposts. Agrega `include:nativeretweets` para conservarlos, o
 ```
 
 Los resultados conservan el orden de tu entrada, quitan duplicados & incluyen
-solo los posts que pediste. La consulta también acepta `tweetId`, `tweetIDs`,
-`tweets`, `postIds`, `lookupPostIds`, `tweetUrls` & `postUrls`.
+solo los posts que pediste. Los posts que cargan tarde pueden aparecer al final.
+La consulta también acepta `tweetId`, `tweetIDs`, `tweets`, `postIds`,
+`lookupPostIds`, `tweetUrls` & `postUrls`.
 
 Cada elemento es un ID de post o una URL de post. La ejecución omite cualquier
 otro elemento sin cobrar & lee el resto. Su estado cuenta los elementos omitidos
