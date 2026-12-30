@@ -174,7 +174,7 @@ gelebilir.
 | Toplu veri | Desteklenen 24 veri kümesi türünde sonuç sayısı sınırlı işler çalıştırabilirsiniz. |
 | Filtreler | Sonuçları size gelmeden önce tarih, dil, yazar, medya veya etkileşime göre filtreleyebilirsiniz. |
 | İş tahmini | İşi oluşturmadan önce tahmini kullanımı görebilirsiniz. |
-| Dosya çıktısı | Twitter verilerini CSV, JSON, Markdown, PDF, TXT veya XLSX olarak indirebilirsiniz. |
+| Dosya çıktısı | Twitter verilerini CSV, HTML, JSON, Markdown, PDF, TXT veya XLSX olarak indirebilirsiniz. |
 | İzleme | Hesap ve anahtar kelime olaylarını yakalayıp imzalı webhook'larla iletebilirsiniz. |
 | Yapay zekâ ajanları | Xquik'in barındırdığı MCP sunucusuna bağlanabilir, Skill'i kurabilirsiniz. |
 | X işlemleri | X hesabınızı bağlayın. Gönderi, DM ve profil değişikliklerini onaylayın. |
@@ -349,9 +349,11 @@ Actor'ı ücretli bir Apify planı ve token'ınızla Apify Console veya API üze
 çalıştırın. Ücretsiz plandaki çalıştırmalar yalnızca bir bildirim döndürür ve 0
 veri veya sonuç üretir.
 
-Tüm ücretli Apify planlarında teslim edilen satır başına $0.00015 ödersiniz.
-Platform kullanımının ücreti ayrıdır. Tanılama satırlarını
-`resultType !== "diagnostic"` ile ayıklayın.
+Tüm ücretli Apify planlarında Xquik'in yayındaki 27 Actor'ı için üç tarife
+geçerlidir. 17 veri ve takip Actor'ı teslim edilen satır başına $0.00015 tutar.
+6 yapay zekâ analiz Actor'ı analiz edilen gönderi başına $0.0003, 4 izleme
+Actor'ı ise izleme saati başına $0.0045 tutar. Platform kullanımının ücreti
+ayrıdır. Tanılama satırlarını `resultType !== "diagnostic"` ile ayıklayın.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
 

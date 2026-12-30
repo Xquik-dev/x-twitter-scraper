@@ -174,7 +174,7 @@ Revisado el 2026-12-28. Mira cada número con su fecha y fuente en [xquik.com/en
 | Datos masivos | Ejecuta trabajos limitados para 24 tipos de conjuntos de datos. |
 | Filtros | Filtra antes de la entrega por fecha, idioma, autor, contenido o interacción. |
 | Estimaciones | Consulta el uso antes de crear un trabajo. |
-| Exportaciones | Descarga CSV, JSON, Markdown, PDF, TXT o XLSX. |
+| Exportaciones | Descarga CSV, HTML, JSON, Markdown, PDF, TXT o XLSX. |
 | Monitoreo | Detecta eventos de cuentas o palabras clave. Envíalos por webhooks firmados. |
 | Agentes de IA | Usa el servidor MCP y el Skill instalable. |
 | Acciones en X | Conecta una cuenta de X. Confirma publicaciones, DMs y cambios de perfil. |
@@ -349,8 +349,12 @@ Ejecuta el Actor en Apify Console o su API con un plan de pago de Apify y tu
 token. Las ejecuciones en el plan gratuito solo devuelven un aviso y 0
 resultados extraídos o generados.
 
-Todos los planes de pago de Apify cuestan $0.00015 por fila entregada. El uso de
-la plataforma se cobra aparte. Excluye diagnósticos con `resultType !== "diagnostic"`.
+En todos los planes de pago de Apify, los 17 Actors de extracción y seguimiento
+de Xquik cuestan $0.00015 por fila entregada. Los 6 Actors de análisis con IA
+cuestan $0.0003 por tweet analizado, y los 4 Actors de monitoreo cuestan $0.0045
+por hora de monitor. Esas tres tarifas cubren los 27 Actors publicados de Xquik.
+El uso de la plataforma se cobra aparte. Excluye diagnósticos con
+`resultType !== "diagnostic"`.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
 

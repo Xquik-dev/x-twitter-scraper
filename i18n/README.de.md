@@ -171,7 +171,7 @@ Geprüft am 2026-12-28. Jede Zahl mit Datum & Quelle steht auf [xquik.com/en/ben
 | Große Datensätze | Starte begrenzte Jobs für 24 unterstützte Datensatztypen. |
 | Filter | Filtere vor der Lieferung nach Datum, Sprache, Autor, Medien oder Interaktionen. |
 | Job-Schätzung | Prüfe die Nutzung, bevor du einen Job erstellst. |
-| Dateiexport | Lade CSV, JSON, Markdown, PDF, TXT oder XLSX herunter. |
+| Dateiexport | Lade CSV, HTML, JSON, Markdown, PDF, TXT oder XLSX herunter. |
 | Überwachung | Erkenne Konto- oder Schlüsselwortereignisse. Sende sie über signierte Webhooks. |
 | KI-Agenten | Nutze den gehosteten MCP-Server und den installierbaren Skill. |
 | X-Aktionen | Verbinde ein X-Konto. Bestätige Beiträge, DMs und Profiländerungen. |
@@ -346,9 +346,11 @@ Starte den Actor mit einem kostenpflichtigen Apify-Plan und Token in Apify
 Console oder über die API. Läufe im kostenlosen Plan liefern nur einen Hinweis
 und 0 gescrapte oder generierte Einträge.
 
-Jeder kostenpflichtige Apify-Tarif kostet $0.00015 pro gelieferter Zeile. Die
-Plattformnutzung wird getrennt berechnet. Filtere Diagnosezeilen mit
-`resultType !== "diagnostic"`.
+In jedem kostenpflichtigen Apify-Tarif gelten für die 27 veröffentlichten
+Xquik-Actors 3 Preisstufen. Die 17 Scraper- und Tracker-Actors kosten $0.00015
+pro gelieferter Zeile, die 6 KI-Analyse-Actors $0.0003 pro analysiertem Tweet
+und die 4 Monitor-Actors $0.0045 pro Monitor-Stunde. Die Plattformnutzung wird
+getrennt berechnet. Filtere Diagnosezeilen mit `resultType !== "diagnostic"`.
 
 <!-- BEGIN APIFY TESTIMONIALS -->
 

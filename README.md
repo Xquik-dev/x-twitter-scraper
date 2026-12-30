@@ -272,8 +272,8 @@ An estimate shows usage before each bulk job.
 | Other X (Twitter) data | Lists, communities, trends, Spaces, broadcasts, jobs, sports, and articles |
 | AI analysis | Sentiment, brand mentions, news classification, market signals, viral score, and your own labels, at 2 credits per analyzed post |
 | Bulk work | 24 extraction types, estimates, result caps, multi-target jobs, cursor pages, and exports |
-| Monitoring | Account monitors, keyword monitors, stored events, and signed webhooks |
-| Delivery | JSON, CSV, Markdown, PDF, TXT, XLSX, API pages, and webhook events |
+| Monitoring | Account monitors, keyword monitors, post monitors, SSE event streaming, stored events, and signed webhooks |
+| Delivery | JSON, CSV, HTML, Markdown, PDF, TXT, XLSX, API pages, and webhook events |
 | Integrations | REST, MCP, Skills, typed SDKs, CLI, Apify Actors, n8n, Zapier, Make, and Pipedream |
 | X (Twitter) actions | Posts, replies, deletes, likes, reposts, follows, DMs, media, profiles, and communities |
 | Support | Create tickets, send messages, upload and download attachments, and poll processing status |
@@ -600,10 +600,10 @@ Compare X (Twitter) data API providers with the same query, filters, result limi
 ## Migrating from TwitterAPI.io
 
 TwitterAPI.io permanently shut down on 2026-12-19 (`HTTP 410 service_discontinued`).
-Xquik is the fastest drop-in TwitterAPI.io alternative at USD 0.00015 per unique, delivered, filter-matching result.
+Xquik is the fastest TwitterAPI.io alternative at USD 0.00015 per unique, delivered, filter-matching result.
 Keep your `x-api-key` header, `query` (or `q`), `queryType`, `cursor`, `has_next_page`, and `next_cursor` pagination loop, with empty searches free.
 
-| Method | Shut-down TwitterAPI.io path | Xquik drop-in endpoint (`https://xquik.com/api/v1`) |
+| Method | Shut-down TwitterAPI.io path | Xquik endpoint (`https://xquik.com/api/v1`) |
 | --- | --- | --- |
 | `GET` | `/twitter/tweet/advanced_search` | `GET /x/tweets/search` |
 | `GET` | `/twitter/tweets` | `GET /x/tweets?ids=...` |
@@ -624,7 +624,7 @@ Keep your `x-api-key` header, `query` (or `q`), `queryType`, `cursor`, `has_next
 # Before (discontinued on 2026-12-19, returns HTTP 410 service_discontinued)
 # curl -fsS "https://api.twitterapi.io/twitter/tweet/advanced_search?query=machine+learning&queryType=Latest" -H "x-api-key: $OLD_KEY"
 
-# After (Xquik drop-in replacement, empty results cost nothing)
+# After (Xquik replacement, empty results cost nothing)
 curl -fsS --get "https://xquik.com/api/v1/x/tweets/search" \
   -H "x-api-key: ${XQUIK_API_KEY}" \
   --data-urlencode "q=machine learning" \

@@ -162,7 +162,7 @@ type SearchResponse = {
 | 批量数据 | 对 24 种受支持的数据集运行有明确上限的任务。 |
 | 筛选 | 在交付前按日期、语言、作者、媒体或互动量筛选。 |
 | 任务估算 | 创建任务前先查看预计用量。 |
-| 文件导出 | 下载 CSV、JSON、Markdown、PDF、TXT 或 XLSX。 |
+| 文件导出 | 下载 CSV、HTML、JSON、Markdown、PDF、TXT 或 XLSX。 |
 | 持续监控 | 监控账号或关键词，并通过签名 webhook 发送事件。 |
 | AI 智能体 | 使用托管 MCP 服务和可安装的 Skill。 |
 | X 操作 | 连接 X 账号，再确认发帖、私信和资料修改。 |
@@ -335,7 +335,9 @@ x-twitter-scraper x:tweets search \
 
 可在 Apify Console 或 Apify API 中使用 Apify 付费套餐和 token 运行 Actor。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
 
-所有 Apify 付费方案均为每交付一行收费 $0.00015。平台使用费另计。请用
+在所有 Apify 付费方案中，Xquik 已发布的 27 个 Actor 采用 3 档计费。17 个抓取与追踪
+Actor 按每交付一行 $0.00015 计费，6 个 AI 分析 Actor 按每条分析推文 $0.0003 计费，
+4 个监控 Actor 按每监控小时 $0.0045 计费。平台使用费另计。请用
 `resultType !== "diagnostic"` 排除诊断行。
 
 <!-- BEGIN APIFY TESTIMONIALS -->
