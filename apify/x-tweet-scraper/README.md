@@ -73,7 +73,8 @@ queries with 50+ filters.
 - **Embed code for each tweet.** `mode: "embed"` returns the HTML that shows a
   tweet on your site.
 - **No cap on Tweet IDs.** Look up any number of Tweet IDs in 1 run. Rows come
-  back in your input order. Your spend limit & timeout still apply.
+  back in your input order. Posts that load late can come at the end. Your spend
+  limit & timeout still apply.
 - **Latest & Top in 1 run.** Set `queryType` to `Latest + Top` for both search
   orders. You pay for each tweet once.
 
@@ -279,9 +280,10 @@ Paste any mix of tweet, profile, search or List URLs.
 }
 ```
 
-Tweet URLs return those tweets, unique & in your input order. Profile URLs
-return the account's posts. Search URLs run their query. List URLs return the
-List's posts. `maxItems` caps results across all pasted URLs.
+Tweet URLs return those tweets, unique & in your input order. Posts that load
+late can come at the end. Profile URLs return the account's posts. Search URLs
+run their query. List URLs return the List's posts. `maxItems` caps results
+across all pasted URLs.
 
 ### Scrape many handles
 
@@ -333,8 +335,9 @@ for reposts only.
 ```
 
 Results keep your input order, drop duplicates & include only the tweets you
-asked for. The lookup also accepts `tweetId`, `tweetIDs`, `tweets`, `postIds`,
-`lookupPostIds`, `tweetUrls` & `postUrls`.
+asked for. Posts that load late can come at the end. The lookup also accepts
+`tweetId`, `tweetIDs`, `tweets`, `postIds`, `lookupPostIds`, `tweetUrls` &
+`postUrls`.
 
 Each entry is a tweet ID or a tweet URL. The run skips any other entry at no
 charge & reads the rest. Its status counts the skipped entries & its log lists

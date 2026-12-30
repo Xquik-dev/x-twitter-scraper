@@ -67,8 +67,8 @@ kabul eder.
 - **Her gönderi için gömme kodu.** `mode: "embed"`, bir gönderiyi sitende
   gösteren HTML'i döndürür.
 - **Gönderi ID'lerinde sınır yok.** 1 çalıştırmada istediğin kadar gönderi ID'si
-  sorgula. Satırlar girdi sıranla döner. Harcama sınırın & zaman aşımın yine
-  geçerli.
+  sorgula. Satırlar girdi sıranla döner. Geç yüklenen gönderiler sonda
+  gelebilir. Harcama sınırın & zaman aşımın yine geçerli.
 - **1 çalıştırmada en yeni & popüler sonuçlar.** İki arama sıralaması için
   `queryType` alanını `Latest + Top` yap. Her gönderi için 1 kez ödersin.
 
@@ -278,10 +278,11 @@ Gönderi, profil, arama veya Liste URL'lerini istediğin gibi karıştırıp yap
 }
 ```
 
-Gönderi URL'leri o gönderileri tekrarsız & girdi sırasıyla döndürür. Profil
-URL'leri hesabın gönderilerini döndürür. Arama URL'leri kendi sorgusunu
-çalıştırır. Liste URL'leri Listenin gönderilerini döndürür. `maxItems`,
-yapıştırdığın tüm URL'lerin toplam sonucunu sınırlar.
+Gönderi URL'leri o gönderileri tekrarsız & girdi sırasıyla döndürür. Geç
+yüklenen gönderiler sonda gelebilir. Profil URL'leri hesabın gönderilerini
+döndürür. Arama URL'leri kendi sorgusunu çalıştırır. Liste URL'leri Listenin
+gönderilerini döndürür. `maxItems`, yapıştırdığın tüm URL'lerin toplam sonucunu
+sınırlar.
 
 ### Birden çok kullanıcı adı kazı
 
@@ -332,8 +333,9 @@ yeniden gönderileri dışarıda bırakır. Onları tutmak için
 ```
 
 Sonuçlar girdi sırasını korur, tekrarları atar & yalnızca istediğin gönderileri
-içerir. Getirme ayrıca `tweetId`, `tweetIDs`, `tweets`, `postIds`,
-`lookupPostIds`, `tweetUrls` & `postUrls` alanlarını kabul eder.
+içerir. Geç yüklenen gönderiler sonda gelebilir. Getirme ayrıca `tweetId`,
+`tweetIDs`, `tweets`, `postIds`, `lookupPostIds`, `tweetUrls` & `postUrls`
+alanlarını kabul eder.
 
 Her öğe bir gönderi ID'si veya bir gönderi URL'si olur. Çalıştırma başka türden
 bir öğeyi ücretsiz atlar & gerisini okur. Çalıştırmanın durumu atlanan öğeleri

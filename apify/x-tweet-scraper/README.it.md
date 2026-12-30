@@ -62,8 +62,9 @@ post & query di ricerca con oltre 50 filtri.
 - **Codice di incorporamento per ogni tweet.** `mode: "embed"` restituisce
   l'HTML che mostra un tweet sul tuo sito.
 - **Nessun limite agli ID dei post.** Cerca qualsiasi numero di ID dei post in 1
-  esecuzione. Le righe tornano nell'ordine del tuo input. Valgono comunque il
-  tuo limite di spesa & il timeout.
+  esecuzione. Le righe tornano nell'ordine del tuo input. I post che si caricano
+  in ritardo possono comparire alla fine. Valgono comunque il tuo limite di
+  spesa & il timeout.
 - **Latest & Top in 1 esecuzione.** Imposta `queryType` su `Latest + Top` per
   avere entrambi gli ordinamenti di ricerca. Paghi ogni tweet una sola volta.
 
@@ -276,9 +277,10 @@ Incolla un mix qualsiasi di URL di post, profili, ricerche o liste.
 ```
 
 Gli URL dei post restituiscono quei post, senza duplicati & nell'ordine del tuo
-input. Gli URL dei profili restituiscono i post dell'account. Gli URL di ricerca
-eseguono la loro query. Gli URL delle liste restituiscono i post della lista.
-`maxItems` limita i risultati su tutti gli URL incollati.
+input. I post che si caricano in ritardo possono comparire alla fine. Gli URL
+dei profili restituiscono i post dell'account. Gli URL di ricerca eseguono la
+loro query. Gli URL delle liste restituiscono i post della lista. `maxItems`
+limita i risultati su tutti gli URL incollati.
 
 ### Estrai molti nomi utente
 
@@ -328,8 +330,9 @@ quindi esclude i repost. Aggiungi `include:nativeretweets` per tenerli, oppure
 ```
 
 I risultati mantengono l'ordine del tuo input, eliminano i duplicati & includono
-solo i post richiesti. La ricerca per ID accetta anche `tweetId`, `tweetIDs`,
-`tweets`, `postIds`, `lookupPostIds`, `tweetUrls` & `postUrls`.
+solo i post richiesti. I post che si caricano in ritardo possono comparire alla
+fine. La ricerca per ID accetta anche `tweetId`, `tweetIDs`, `tweets`,
+`postIds`, `lookupPostIds`, `tweetUrls` & `postUrls`.
 
 Ogni voce è un ID o un URL di un post. L'esecuzione salta senza addebito ogni
 altra voce & legge il resto. Il suo stato conta le voci saltate & il suo log le

@@ -62,8 +62,8 @@ Suchanfragen mit über 50 Filtern.
 - **Einbettungscode für jeden Tweet.** `mode: "embed"` liefert das HTML, das
   einen Tweet auf deiner Website zeigt.
 - **Keine Obergrenze für Post-IDs.** Ruf beliebig viele Post-IDs in 1 Run ab.
-  Datensätze kommen in deiner Eingabereihenfolge zurück. Dein Ausgabenlimit &
-  dein Timeout gelten weiterhin.
+  Datensätze kommen in deiner Eingabereihenfolge zurück. Posts, die spät laden,
+  können am Ende stehen. Dein Ausgabenlimit & dein Timeout gelten weiterhin.
 - **Latest & Top in 1 Run.** Setze `queryType` auf `Latest + Top` für beide
   Suchreihenfolgen. Du zahlst für jeden Tweet nur einmal.
 
@@ -278,9 +278,10 @@ Füge eine beliebige Mischung aus Post-, Profil-, Such- oder Listen-URLs ein.
 ```
 
 Post-URLs liefern genau diese Posts, ohne Duplikate & in deiner
-Eingabereihenfolge. Profil-URLs liefern die Posts des Accounts. Such-URLs führen
-ihre Suchanfrage aus. Listen-URLs liefern die Posts der Liste. `maxItems`
-begrenzt die Ergebnisse über alle eingefügten URLs.
+Eingabereihenfolge. Posts, die spät laden, können am Ende stehen. Profil-URLs
+liefern die Posts des Accounts. Such-URLs führen ihre Suchanfrage aus.
+Listen-URLs liefern die Posts der Liste. `maxItems` begrenzt die Ergebnisse über
+alle eingefügten URLs.
 
 ### Viele Nutzernamen scrapen
 
@@ -329,9 +330,9 @@ Füge `include:nativeretweets` hinzu, um sie zu behalten, oder
 ```
 
 Die Ergebnisse behalten deine Eingabereihenfolge, verwerfen Duplikate &
-enthalten nur die Posts, die du angefragt hast. Der Abruf akzeptiert auch
-`tweetId`, `tweetIDs`, `tweets`, `postIds`, `lookupPostIds`, `tweetUrls` &
-`postUrls`.
+enthalten nur die Posts, die du angefragt hast. Posts, die spät laden, können am
+Ende stehen. Der Abruf akzeptiert auch `tweetId`, `tweetIDs`, `tweets`,
+`postIds`, `lookupPostIds`, `tweetUrls` & `postUrls`.
 
 Jeder Eintrag ist eine Post-ID oder eine Post-URL. Der Run überspringt jeden
 anderen Eintrag kostenlos & liest den Rest. Sein Status zählt die übersprungenen
