@@ -23,16 +23,17 @@ return only a notice and 0 scraped or generated items.
 with Claude Code, Codex, Cursor & more, from 6:07.
 
 Xquik is the world's fastest & cheapest X (Twitter) scraper service with the
-most complete X data. Xquik's X (Twitter) Monitor sends Twitter alerts for the
-accounts & keywords you pick. It catches every new tweet, reply, quote, repost &
-profile change of a watched account. It usually catches each one in under a
-second after X shows it. For a keyword, it catches every new matching tweet. It
+most complete X data. Xquik's X (Twitter) Monitor checks accounts that posted in the last 2 hours
+about every second, quieter accounts about every ten seconds, and keywords less
+often. It sends Twitter alerts for the accounts and keywords you pick. It
+catches new tweets, replies, quotes, reposts, and profile changes of a watched
+account, and catches new tweets matching a keyword. It
 also catches follows & followers. Each event reaches Discord, Telegram, Slack or
 your webhook as an alert. Most other Apify Actors charge before filtering or
 deduplicating. Xquik charges only for delivered, unique results, & here only for
 the hours a monitor watches.
 
-Run real-time Twitter monitoring & Twitter keyword alerts from one input. Paste
+Run continuous Twitter monitoring & Twitter keyword alerts from 1 input. Paste
 accounts or keywords & click Start. Monitoring starts at once, & alerts arrive
 between runs. You pay **$0.0045 per monitor-hour**. Events & alerts are free, &
 Apify bills platform usage separately.
@@ -71,9 +72,8 @@ Apify bills platform usage separately.
 
 ### Fresh data
 
-- Account monitors see changes within about a second.
-- Keyword monitors catch every matching post.
-- Monitors don't miss posts.
+- Account monitors check accounts that posted recently more often than quieter
+  accounts.
 - A monitor that falls behind catches up on what it missed.
 - Live videos & Spaces raise an event when they start.
 - Reads keep working when X ships changes.
@@ -122,13 +122,13 @@ Apify bills platform usage separately.
 
 ## What data does X (Twitter) Monitor send?
 
-- Every new tweet, reply, quote tweet & repost of watched accounts. It usually
-  catches each in under a second after X shows it.
-- Every new tweet that matches your keyword, with any Twitter search operator.
+- New tweets, replies, quote tweets, and reposts of watched accounts, checked
+  about every second when an account posted in the last 2 hours and about every
+  ten seconds when quieter.
+- New tweets that match your keyword, with any Twitter search operator.
 - Deleted tweets, live videos & Spaces an account starts.
-- Profile changes, also usually caught in under a second after X shows them.
-  They cover display name, username, bio, profile photo, banner, location,
-  website, verification, protection, pinned tweet & availability.
+- Profile changes (display name, username, bio, profile photo, banner, location,
+  website, verification, protection, pinned tweet, and availability).
 - New follows & unfollows of each watched account.
 - New & lost followers of each watched account.
 - Tweets with mentions, hashtags, media, links or polls, & long tweets, in
@@ -183,7 +183,7 @@ connected.
 | `twitterHandles`                     | Usernames with or without @, or `x.com` profile URLs, 1 a line.                    |
 | `searchTerms`                        | Twitter searches, such as `"x api" lang:en`. Each search is 1 monitor.             |
 | `monitorName`                        | Names this set of accounts & keywords, for runs without a saved task.              |
-| `newPosts`                           | Every new tweet. On by default.                                                    |
+| `newPosts`                           | New tweets. On by default.                                                         |
 | `replies`, `quotes`, `reposts`       | Replies, quote tweets & reposts. On by default.                                    |
 | `deletedPosts`, `liveVideos`         | Deleted tweets, live videos & Spaces of accounts.                                  |
 | `profileChanges`, `followingChanges` | Profile changes, follows & unfollows of accounts.                                  |
@@ -416,7 +416,7 @@ Choose the Actor that returns the data you need.
   trait answers. Use it when you study why tweets spread or flop. From $0.0003
   per analyzed tweet.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  sends every new tweet, reply, quote tweet & repost to a Discord channel via
+  sends new tweets, replies, quote tweets & reposts to a Discord channel via
   webhook, with no bot to host. Use it when you want an account's tweets in a
   Discord channel. From $0.0045 per monitor-hour.
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker)
@@ -443,8 +443,8 @@ No. Xquik's X (Twitter) Monitor needs no X account or API key.
 ### How do I track a Twitter account?
 
 Paste its username into `twitterHandles`, pick the events you want & add an
-alert destination. Xquik usually catches each new tweet in under a second after
-X shows it, & every event stays in the dataset.
+alert destination. Xquik usually catches new tweets within seconds, & every
+event stays in the dataset.
 
 ### Can it track crypto accounts & coin mentions?
 
@@ -454,9 +454,9 @@ as alerts.
 
 ### How fast do alerts arrive?
 
-Xquik usually catches a new tweet, reply, quote, repost or profile change of a
-watched account in under a second after X shows it. A tweet's alert usually
-reaches you about a second after X shows it. Alerts never wait for a run.
+Xquik usually catches a new tweet, reply, quote or repost of a watched account
+within seconds, and also watches for profile changes. Alerts are sent once Xquik
+records an event. Alerts never wait for a run.
 
 ### Why does the run say monitoring needs a paid plan?
 

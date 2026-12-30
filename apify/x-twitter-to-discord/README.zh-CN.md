@@ -5,7 +5,7 @@
 
 使用 Xquik 需要 [Apify 付费套餐](https://apify.com/pricing)。免费套餐的运行仅返回一条提示，不会抓取或生成任何数据。
 
-Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X (Twitter) to Discord Bot 会把你选择的账号发布的每一条新推文、回复、引用和转帖发送到你的 Discord 频道。在 X 显示之后，它通常不到一秒就能捕获每一项。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付且不重复的结果收费，在这里也只对监控运行的小时数收费。
+Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最完整。Xquik 的 X (Twitter) to Discord Bot 约每秒检查一次过去 2 小时内发过帖的账号，约每十秒检查一次较安静的账号，关键词的检查频率更低。它会把被监控账号的新推文、回复、引用推文和转帖发送到你的 Discord 频道。其他大多数 Apify Actor 在过滤或去重之前就开始收费。Xquik 只对已交付且不重复的结果收费，在这里也只对监控运行的小时数收费。
 
 粘贴一个 Discord webhook URL 和要监控的账号，然后点击 Start。提醒会在运行之间送达你的频道，无需托管或邀请机器人。费用为**每个 monitor-hour $0.0045**。事件和提醒免费，Apify 另行收取平台使用费。
 
@@ -36,9 +36,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ### 数据保持最新
 
-- 账号监控约 1 秒内就能看到变化。
-- 关键词监控会捕获每一条匹配的推文。
-- 监控不会漏掉推文。
+- 账号监控检查近期发过帖的账号比检查较安静的账号更频繁。
 - 落后的监控会补上它错过的内容。
 - 直播视频和空间开始时会触发事件。
 - X 发布改动后，读取仍能正常进行。
@@ -86,8 +84,8 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ## X (Twitter) to Discord Bot 会发送哪些数据？
 
-- 你监控的账号发布的每一条新推文、回复、引用和转帖，通常在 X 显示后不到一秒就能捕获。
-- 你的关键词在 X 最新搜索结果中出现的每一条新推文，支持任意 X 搜索运算符。
+- 被监控账号的新推文、回复、引用推文和转帖。过去 2 小时内发过帖的账号约每秒检查一次，较安静的账号约每十秒检查一次。
+- 匹配你关键词的新推文，支持任意 X 搜索运算符。
 - 开启后，还会发送直播视频、空间、已删除的推文、个人资料变更、关注动态和关注者。
 - 每条提醒都是一条 Discord 消息，写明账号和事件，包含推文正文，并链接到 X 上的推文。
 - 每个事件都会写入本次运行的数据集，以及每个已保存任务或监控名称各自的 1 个历史数据集。
@@ -219,7 +217,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 - [X (Twitter) News Monitor with AI Analysis](https://apify.com/xquik/x-twitter-news-monitor) 用 AI 按形式、来源标注&话题相关性标注新闻帖子。适合区分新闻报道和评论的场景。每条已分析帖子 $0.0003 起。
 - [X Tweet Classifier with AI Analysis](https://apify.com/xquik/x-twitter-tweet-classifier) 用 AI 为每条帖子回答你自定义的分类、评分&是非问题。适合预设分析不符合你的标签的场景。每条已分析帖子 $0.0003 起。
 - [X Tweet Viral Score Analyzer with AI](https://apify.com/xquik/x-tweet-viral-score-analyzer) 根据 8 个 AI 特征答案，为每条帖子估算 0 到 100 的 Viral Score & 结论。适合研究帖子为何走红或遇冷的场景。每条已分析帖子 $0.0003 起。
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) 捕获账号的每一条新推文、回复、引用、转帖和个人资料变更，通常在 X 显示后不到一秒，还会捕获关键词推文和关注动态。适合需要在 X 显示推文后立即收到提醒的场景。每个 monitor-hour $0.0045 起。
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) 通常在几秒内捕获被监控账号的新推文、回复、引用推文和转帖，还会捕获个人资料变更、关键词推文和关注动态。适合需要接收新推文和账号动态提醒的场景。每个 monitor-hour $0.0045 起。
 - [X (Twitter) Crypto Tracker](https://apify.com/xquik/x-twitter-crypto-tracker) 跟踪加密货币账号和 KOL 的推文、已删除推文、个人资料变更和关注动态，以及 cashtag 推文。适合根据加密货币账号的发帖或关注采取行动的场景。每个 monitor-hour $0.0045 起。
 - [X (Twitter) Follower Tracker](https://apify.com/xquik/x-twitter-follower-tracker) 跟踪账号新增和失去的关注者，以及它关注或取消关注了谁，并附上每个账号的完整资料。适合把账号的关注者或关注动态当作信号的场景。每个 monitor-hour $0.0045 起。
 - [X (Twitter) Post Tracker](https://apify.com/xquik/x-twitter-post-tracker) 每次运行时记录所选帖子的浏览量、点赞、转帖、回复、引用和书签数，以及自上次运行以来的变化。适合跟踪帖子长期表现的场景。每个快照 $0.00015 起。
@@ -238,11 +236,11 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ### 推文多快到达 Discord？
 
-Xquik 通常在 X 显示后不到一秒就能捕获被监控账号的新推文、回复、引用或转帖。推文通常在 X 显示后约一秒到达 Discord。提醒从不等待运行。
+Xquik 通常会在几秒内捕获被监控账号的新推文、回复、引用或转帖。Xquik 记录事件后会向 Discord 发送提醒。提醒从不等待运行。
 
 ### 可以把关键词推文发送到 Discord 吗？
 
-可以。把 X 搜索添加到 `searchTerms`。这些搜索在 X 最新搜索结果中出现的每一条新推文都会送达频道。
+可以。把 X 搜索添加到 `searchTerms`。Xquik 会把匹配的新推文发送到频道。
 
 ### 可以发到 1 个以上的频道吗？
 

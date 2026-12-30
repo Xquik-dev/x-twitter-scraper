@@ -12,8 +12,9 @@ o generados.
 
 Xquik es el servicio de scraping de X (Twitter) más rápido y económico del
 mundo, con los datos de X más completos. X (Twitter) Crypto Tracker de Xquik
-detecta todos los tweets nuevos de las cuentas cripto y los KOL que elijas.
-Normalmente detecta cada uno en menos de un segundo después de que X lo muestra.
+revisa las cuentas que publicaron en las últimas 2 horas aproximadamente cada
+segundo y las más tranquilas aproximadamente cada diez segundos, y detecta
+tweets nuevos de las cuentas cripto y los KOL que elijas.
 La mayoría de los demás Actores de Apify cobran antes de filtrar o quitar
 duplicados. Xquik solo cobra los resultados entregados y únicos, y aquí solo las
 horas que vigila un monitor.
@@ -60,9 +61,8 @@ Apify factura aparte el uso de la plataforma.
 
 ### Datos actualizados
 
-- Los monitores de cuentas detectan los cambios en cerca de un segundo.
-- Los monitores de palabras clave detectan todos los tweets que coinciden.
-- Los monitores no se pierden ningún tweet.
+- Los monitores de cuentas revisan las cuentas que publicaron hace poco con más
+  frecuencia que las cuentas más tranquilas.
 - Un monitor que se atrasa recupera lo que se perdió.
 - Los videos en vivo & los Espacios generan un evento cuando empiezan.
 - Las lecturas siguen funcionando cuando X lanza cambios.
@@ -117,17 +117,17 @@ Apify factura aparte el uso de la plataforma.
 
 ## ¿Qué datos envía X (Twitter) Crypto Tracker?
 
-- Todos los tweets, respuestas, citas y reposts nuevos de las cuentas cripto y
-  los KOL que vigilas, normalmente detectados en menos de un segundo después de
-  que X los muestra.
+- Tweets nuevos, respuestas, tweets citados y reposts de cuentas cripto y KOL
+  vigilados, revisados aproximadamente cada segundo cuando una cuenta publicó en
+  las últimas 2 horas y aproximadamente cada diez segundos cuando tiene menos
+  actividad.
 - Tweets eliminados, para que veas qué borró una cuenta.
-- Cambios de perfil, como nombre visible, nombre de usuario, biografía, foto de
-  perfil, sitio web y tweet fijado, también detectados normalmente en menos de
-  un segundo después de que X los muestra.
+- Cambios de perfil (nombre visible, nombre de usuario, biografía, foto de
+  perfil, sitio web y tweet fijado).
 - Las cuentas que cada cuenta empieza a seguir o deja de seguir, con el perfil
   completo de la cuenta seguida, cuando activas `followingChanges`.
-- Todos los tweets nuevos que X muestra en la búsqueda Más reciente para un
-  cashtag, el nombre de una moneda o una dirección de contrato.
+- Tweets nuevos que coinciden con un cashtag, el nombre de una moneda o una
+  dirección de contrato.
 - Cada evento en el dataset de la ejecución y en 1 dataset de historial.
 
 ## Cómo rastrear cuentas cripto de Twitter
@@ -362,14 +362,14 @@ necesitas.
   estima un Viral Score de 0 a 100 & un veredicto para cada post a partir de 8
   respuestas de IA sobre sus rasgos. Úsalo cuando estudies por qué los posts se
   difunden o fracasan. Desde $0.0003 por post analizado.
-- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) detecta cada
-  tweet, respuesta, cita, repost y cambio de perfil nuevos de las cuentas,
-  normalmente en menos de un segundo después de que X lo muestra, además de los
-  tweets de palabras clave y los seguimientos. Úsalo cuando necesites alertas en
-  cuanto X muestre un tweet. Desde $0.0045 por monitor-hour.
+- [X (Twitter) Monitor](https://apify.com/xquik/x-twitter-monitor) detecta
+  tweets nuevos, respuestas, tweets citados y reposts de cuentas vigiladas,
+  normalmente en cuestión de segundos, además de cambios de perfil, tweets de
+  palabras clave y seguimientos. Úsalo cuando necesites alertas de tweets nuevos
+  y actividad de cuentas. Desde $0.0045 por monitor-hour.
 - [X (Twitter) to Discord Bot](https://apify.com/xquik/x-twitter-to-discord)
-  envía cada nuevo tweet, respuesta, cita & repost de las cuentas a un canal de
-  Discord con su webhook, sin bot que alojar. Úsalo cuando quieras los tweets de
+  envía tweets nuevos, respuestas, tweets citados y reposts a un canal de
+  Discord mediante webhook, sin bot que alojar. Úsalo cuando quieras los tweets de
   una cuenta en un canal de Discord. Desde $0.0045 por monitor-hour.
 - [X (Twitter) Follower Tracker](https://apify.com/xquik/x-twitter-follower-tracker)
   sigue los seguidores nuevos & perdidos de una cuenta, & a quién sigue o deja
@@ -393,16 +393,15 @@ de API ni credenciales.
 
 ### ¿Qué tan rápido me llegan los tweets de los KOL?
 
-Xquik normalmente detecta un tweet, una respuesta, una cita, un repost o un
-cambio de perfil nuevo de una cuenta vigilada en menos de un segundo después de
-que X lo muestra. Las alertas salen a medida que llegan los eventos y nunca
-esperan a una ejecución.
+Xquik normalmente detecta un tweet, una respuesta, una cita o un repost nuevo de
+una cuenta vigilada en cuestión de segundos, y también vigila cambios de perfil.
+Las alertas salen a medida que llegan los eventos y nunca esperan a una
+ejecución.
 
 ### ¿Puede rastrear meme coins y direcciones de contrato?
 
 Sí. Agrega el cashtag, el nombre o la dirección de contrato de la moneda en
-`searchTerms`. Cada tweet nuevo que X muestra para eso en la búsqueda Más
-reciente llega a tus alertas.
+`searchTerms`. Xquik te envía alertas de los tweets nuevos que coinciden.
 
 ### ¿Ve los tweets eliminados?
 
