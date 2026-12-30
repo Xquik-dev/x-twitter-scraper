@@ -452,7 +452,7 @@ Les réponses aux questions fréquentes, puis où trouver de l'aide.
 ### Ai-je besoin d'une connexion X ou d'une clé API ?
 
 Non. X Email Scraper de Xquik n'a besoin ni de connexion X, ni de clé API, ni
-d'identifiants. Chaque lecture passe par l'infrastructure de Xquik.
+d'identifiants.
 
 ### D'où viennent les e-mails ?
 

@@ -214,7 +214,7 @@ API全体が1回の呼び出しです。各呼び出しはモニターを開始�
 
 ### XのログインやAPIキーは必要ですか？
 
-いいえ。XquikのX (Twitter) Follower Trackerは、Xのログイン、APIキー、認証情報を必要としません。チェックはすべてXquikのインフラで実行します。
+いいえ。XquikのX (Twitter) Follower Trackerは、Xのログイン、APIキー、認証情報を必要としません。
 
 ### Xで自分のフォロワーから外れた人を確認できますか？
 

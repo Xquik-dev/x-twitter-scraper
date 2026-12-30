@@ -395,7 +395,6 @@ Answers to common questions, then where to get help.
 ### Do I need an X account or an API key?
 
 No. Xquik's X (Twitter) Account Location Scraper needs no X account or API key.
-Every read runs on Xquik's infrastructure.
 
 ### Does the label show where the account owner lives?
 

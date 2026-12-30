@@ -380,7 +380,7 @@ Le risposte alle domande più comuni, poi dove trovare assistenza.
 ### Servono il login di X o una chiave API?
 
 No. X (Twitter) Crypto Tracker di Xquik non richiede login di X, chiave API o
-credenziali. Ogni controllo avviene sull'infrastruttura di Xquik.
+credenziali.
 
 ### Quanto velocemente mi arrivano i tweet dei KOL?
 

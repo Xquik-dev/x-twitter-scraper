@@ -483,7 +483,7 @@ Les réponses aux questions fréquentes, puis où trouver de l'aide.
 ### Ai-je besoin d'une connexion X ou d'une clé API ?
 
 Non. X (Twitter) Monitor de Xquik n'a besoin ni de connexion X, ni de clé API,
-ni d'identifiants. Chaque vérification s'exécute sur l'infrastructure de Xquik.
+ni d'identifiants.
 
 ### Comment surveiller un compte Twitter ?
 

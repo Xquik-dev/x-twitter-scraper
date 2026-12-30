@@ -431,8 +431,7 @@ Antworten auf häufige Fragen, danach, wo du Hilfe bekommst.
 ### Brauche ich einen X-Login oder einen API-Schlüssel?
 
 Nein. X Quote Tweets Scraper von Xquik braucht keinen X-Login, keinen
-API-Schlüssel & keine Zugangsdaten. Jeder Abruf läuft auf der Infrastruktur von
-Xquik.
+API-Schlüssel & keine Zugangsdaten.
 
 ### Kann ich die Zitate vieler Posts in 1 Run scrapen?
 

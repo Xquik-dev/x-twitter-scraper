@@ -350,7 +350,7 @@ Discord 웹훅 URL과 감시할 계정을 붙여 넣고 Start를 클릭하세요
 
 ### X 로그인이나 API 키가 필요한가요?
 
-아니요. Xquik의 X (Twitter) to Discord Bot은 X 로그인, API 키, 자격 증명이 모두 필요 없습니다. 모든 확인은 Xquik 인프라에서 실행됩니다.
+아니요. Xquik의 X (Twitter) to Discord Bot은 X 로그인, API 키, 자격 증명이 모두 필요 없습니다.
 
 ### 봇을 호스팅하거나 초대해야 하나요?
 

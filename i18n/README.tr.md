@@ -96,9 +96,9 @@ gemini skills list
 
 ## İlk tweet aramasını yap
 
-Herkese açık okumalar Xquik'in kendi altyapısında çalışır. Resmî X geliştirici hesabı veya X hesabı gerekmez.
+Herkese açık okumalar için X geliştirici hesabı veya bağlı X hesabı gerekmez.
 Xquik API anahtarı yeterlidir.
-Bağlı X hesapları yalnızca gönderi paylaşma ve yazma işlemleri için kullanılır.
+Gönderi paylaşma ve diğer yazma işlemleri için bağlı bir X hesabı gerekir.
 
 [Xquik panelinden](https://dashboard.xquik.com/tr/api-keys) bir API anahtarı oluşturun.
 Anahtarı bir kabuk satırına yazmadan parola yöneticinizden veya gizli deponuzdan `XQUIK_API_KEY` ortam değişkenine yükleyin (ya da `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` ile gizlice okuyun) ve sınırlı bir tweet araması yapın.

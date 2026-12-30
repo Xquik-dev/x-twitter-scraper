@@ -228,7 +228,7 @@ Xquik 是全球最快、最便宜的 X（Twitter）抓取服务，X 数据也最
 
 ### 我需要 X 登录或 API 密钥吗？
 
-不需要。Xquik 的 X (Twitter) Crypto Tracker 不需要 X 登录、API 密钥或任何凭据。每次检查都在 Xquik 的基础设施上运行。
+不需要。Xquik 的 X (Twitter) Crypto Tracker 不需要 X 登录、API 密钥或任何凭据。
 
 ### KOL 的推文多快到达？
 

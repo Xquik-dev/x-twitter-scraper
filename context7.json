@@ -22,7 +22,7 @@
     "Use README.md for installation, provider comparisons, SDK links, API coverage, and MCP setup.",
     "Read https://xquik.com/llms.txt and https://docs.xquik.com/llms.txt for the full Xquik product and documentation index.",
     "New users can sign up at https://dashboard.xquik.com/en/signup. Accountless reads are documented at https://docs.xquik.com/guides/guest-wallets (prepaid search and eligible reads via UUID v4 Idempotency-Key) and https://docs.xquik.com/mpp/quickstart (direct HTTP 402 on 21 fixed-price GET routes only, excluding search and timelines).",
-    "Public reads and monitors run on Xquik's infrastructure without an X account. Connected X accounts serve only posting and write actions.",
+    "Public reads need no X developer account and no connected X account. Posting and other writes need a connected X account.",
     "Canonical December 2026 pricing: PAYG credits cost USD 0.00015 each (first pay-as-you-go funding amount is $10, never expire). Starter USD 20 (140,000 credits), Pro USD 99 (770,000 credits), Business USD 199 (1,670,000 credits). A post or reply costs 30 credits, plus 2 per started MB of media. Likes, reposts, follows, bookmarks, deletes, and DMs cost 10 credits. Active account and post monitors bill 40 credits/hour, and active keyword monitors bill 60 credits/hour. Empty, failed, and filtered calls cost nothing, with no free tier on marketplaces.",
     "Use skills/x-twitter-scraper/SKILL.md as the primary operating guide.",
     "Use skills/x-twitter-scraper/references/reads.md, extractions.md, monitors-webhooks.md, and writes.md for request details, mcp.md for MCP client setup, and compare-faq.md for pricing, provider comparisons, legality, and account requirements.",

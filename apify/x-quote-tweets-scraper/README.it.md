@@ -431,7 +431,7 @@ Le risposte alle domande più comuni, poi dove trovare assistenza.
 ### Servono il login di X o una chiave API?
 
 No. X Quote Tweets Scraper di Xquik non richiede login di X, chiave API o
-credenziali. Ogni lettura avviene sull'infrastruttura di Xquik.
+credenziali.
 
 ### Posso estrarre le citazioni di molti post in 1 esecuzione?
 

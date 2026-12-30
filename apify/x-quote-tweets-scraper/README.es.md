@@ -437,8 +437,7 @@ Respuestas a preguntas comunes y, luego, dónde conseguir ayuda.
 ### ¿Necesito iniciar sesión en X o una clave de API?
 
 No. X Quote Tweets Scraper de Xquik no necesita inicio de sesión en X, clave de
-API ni credenciales. Todas las lecturas se ejecutan en la infraestructura de
-Xquik.
+API ni credenciales.
 
 ### ¿Puedo extraer las citas de muchos posts en 1 ejecución?
 

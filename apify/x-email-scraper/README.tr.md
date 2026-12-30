@@ -451,7 +451,7 @@ Sık sorulan soruların cevapları, sonra da nereden yardım alacağın.
 ### X girişi veya API anahtarı gerekir mi?
 
 Hayır. Xquik'in X Email Scraper'ı X girişi, API anahtarı veya kimlik bilgisi
-istemez. Her okuma Xquik'in altyapısında çalışır.
+istemez.
 
 ### E-postalar nereden gelir?
 

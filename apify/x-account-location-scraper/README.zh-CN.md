@@ -254,7 +254,7 @@ Xquik 的 X Account Location Scraper 在 1 次运行中读取多个账号。已�
 
 ### 我需要 X 登录或 API 密钥吗？
 
-不需要。Xquik 的 X Account Location Scraper 不需要 X 登录、API 密钥或凭据。每次读取都在 Xquik 的基础设施上运行。
+不需要。Xquik 的 X Account Location Scraper 不需要 X 登录、API 密钥或凭据。
 
 ### 这个标签能说明账号主人住在哪里吗？
 

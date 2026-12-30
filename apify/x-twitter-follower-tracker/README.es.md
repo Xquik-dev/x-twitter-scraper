@@ -370,8 +370,7 @@ Respuestas a preguntas comunes y, luego, dónde conseguir ayuda.
 ### ¿Necesito iniciar sesión en X o una clave de API?
 
 No. X (Twitter) Follower Tracker de Xquik no necesita inicio de sesión en X,
-clave de API ni credenciales. Todas las revisiones se ejecutan en la
-infraestructura de Xquik.
+clave de API ni credenciales.
 
 ### ¿Puedo ver quién salió de mis seguidores en X?
 

@@ -363,7 +363,7 @@ Le risposte alle domande più comuni, poi dove trovare assistenza.
 ### Servono il login di X o una chiave API?
 
 No. X (Twitter) Follower Tracker di Xquik non richiede login di X, chiave API o
-credenziali. Ogni controllo avviene sull'infrastruttura di Xquik.
+credenziali.
 
 ### Posso vedere chi ha lasciato i miei follower su X?
 

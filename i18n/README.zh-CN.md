@@ -86,9 +86,9 @@ gemini skills list
 
 ## 发送第一个请求
 
-公开数据读取在 Xquik 基础设施上运行，无需官方 X 开发者账号，也无需连接 X 账号。
+公开数据读取无需 X 开发者账号，也无需连接 X 账号。
 只需使用 Xquik API 密钥。
-已连接的 X 账号仅用于发帖和写入操作。
+发帖及其他写入操作需要已连接的 X 账号。
 
 在 [Xquik 控制台](https://dashboard.xquik.com/zh/api-keys)创建 API 密钥。
 请勿在命令行中明文输入密钥，而是从密码管理器或系统密钥库将其加载到 `XQUIK_API_KEY`（或使用 `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` 静默读取），然后运行有结果上限的搜索。
