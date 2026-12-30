@@ -347,7 +347,7 @@ Telegram에는 사용자 아이디나 채팅 ID가 필요 없습니다. 실행 �
 
 ### X 로그인이나 API 키가 필요한가요?
 
-아니요. Xquik의 X (Twitter) Crypto Tracker는 X 로그인, API 키, 자격 증명이 모두 필요 없습니다. 모든 확인은 Xquik 인프라에서 실행됩니다.
+아니요. Xquik의 X (Twitter) Crypto Tracker는 X 로그인, API 키, 자격 증명이 모두 필요 없습니다.
 
 ### KOL의 트윗은 얼마나 빨리 도착하나요?
 

@@ -241,8 +241,8 @@ They do not verify claims or give investment advice.
 
 ## Account-scoped boundaries
 
-Public reads run on Xquik's own infrastructure without an X account. Connected
-X accounts serve only posting and write actions (see [writes](writes.md)).
+Public reads need no X developer account and no connected X account. Posting and
+other writes need a connected X account (see [writes](writes.md)).
 `GET /x/accounts` lists connected accounts available for write actions.
 
 ## Pagination and errors

@@ -416,7 +416,6 @@ Answers to common questions, then where to get help.
 ### Do I need an X account or an API key?
 
 No. Xquik's X (Twitter) Quote Tweets Scraper needs no X account or API key.
-Every read runs on Xquik's infrastructure.
 
 ### Can I scrape the quotes of many posts in 1 run?
 

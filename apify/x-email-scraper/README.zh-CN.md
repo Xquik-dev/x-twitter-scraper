@@ -267,7 +267,7 @@ Xquik 的 X Email Scraper 在 1 次运行中读取多个账号、名单&搜索�
 
 ### 我需要 X 登录或 API 密钥吗？
 
-不需要。Xquik 的 X Email Scraper 不需要 X 登录、API 密钥或任何凭据。每次读取都在 Xquik 的基础设施上运行。
+不需要。Xquik 的 X Email Scraper 不需要 X 登录、API 密钥或任何凭据。
 
 ### 这些邮箱来自哪里？
 

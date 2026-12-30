@@ -388,8 +388,7 @@ Antworten auf häufige Fragen, danach, wo du Hilfe bekommst.
 ### Brauche ich einen X-Login oder einen API-Schlüssel?
 
 Nein. X (Twitter) to Discord Bot von Xquik braucht keinen X-Login, keinen
-API-Schlüssel & keine Zugangsdaten. Jede Prüfung läuft auf der Infrastruktur von
-Xquik.
+API-Schlüssel & keine Zugangsdaten.
 
 ### Muss ich einen Bot hosten oder einladen?
 

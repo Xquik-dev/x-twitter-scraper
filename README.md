@@ -4,7 +4,7 @@ Use this X (Twitter) scraper & X (Twitter) data API by Xquik to search tweets & 
 Run X (Twitter) search, export X (Twitter) followers & track X (Twitter) trends.
 Read profiles, timelines, threads & replies through REST, MCP, SDKs, CLI, webhooks & the Apify tweet scraper.
 Pay-as-you-go reads cost USD 0.00015 per result.
-This Twitter scraper is a pay-per-use X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
+This Twitter scraper is a pay-per-use X (Twitter) API alternative. Public reads need no X developer account and no connected X account. Posting and other writes need a connected X account.
 Xquik is independent and not affiliated with X Corp.
 
 <p align="center">
@@ -90,12 +90,7 @@ The command discovers `x-twitter-scraper`, `xquik-mcp`, and `xquik-social-resear
 
 ## Scrape tweets with the Twitter scraper API
 
-You need an `XQUIK_API_KEY` for the request below. Public reads and monitors
-run on Xquik's own infrastructure without an official X (Twitter) developer
-account or connected X account.
-
-Connected X accounts serve only posting and write actions such as creating
-posts, replies, likes, reposts, bookmarks, follows, and direct messages.
+You need an `XQUIK_API_KEY` for the request below.
 Never send X passwords, cookies, session exports, or 2FA codes.
 Keep them out of Xquik and agent chats.
 
@@ -580,7 +575,7 @@ stable IDs. Have a lawful purpose and a deletion plan for collected data.
 
 | Option | Pricing and billing model | Empty calls and filters | Setup and capabilities |
 | --- | --- | --- | --- |
-| Xquik | USD 0.00015 per result PAYG, down to USD 0.00012 per result on the largest plan. Starter is USD 20 per month (140,000 credits), Pro is USD 99 per month (770,000 credits), and Business is USD 199 per month (1,670,000 credits) | Empty, failed, duplicate, and filtered results cost nothing | Public reads run on Xquik's own infrastructure with 1 API key. REST, 8 SDKs, CLI, remote MCP, signed webhooks, 24 extraction types, and Apify Actors |
+| Xquik | USD 0.00015 per result PAYG, down to USD 0.00012 per result on the largest plan. Starter is USD 20 per month (140,000 credits), Pro is USD 99 per month (770,000 credits), and Business is USD 199 per month (1,670,000 credits) | Empty, failed, duplicate, and filtered results cost nothing | Public reads need 1 API key. REST, 8 SDKs, CLI, remote MCP, signed webhooks, 24 extraction types, and Apify Actors |
 | Official X API pay-per-use | USD 0.005 per post read (33x Xquik), USD 0.010 per user or follower (66x Xquik), USD 0.015 per text post (USD 0.200 with URL), verified 2026-12-21 on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing) | Per-resource billing, 3,000,000 monthly post read cap before Enterprise | Requires an official X (Twitter) developer account and custom export, retry, and webhook code |
 | Official X API Basic (legacy USD 200 per month) and Pro (legacy USD 5,000 per month) | Fixed monthly tiers deprecated by X in favor of pay-per-use credits (see X developer community notices for [Basic](https://devcommunity.x.com/t/266305) and [Pro](https://devcommunity.x.com/t/273255)) | Fixed tier caps | Required developer app approval and fixed monthly commitments |
 | TwitterAPI.io | Permanently shut down on 2026-12-19 (`HTTP 410 service_discontinued`) | Previously billed a USD 0.00015 minimum even on empty calls | Discontinued. Migrate to Xquik below |

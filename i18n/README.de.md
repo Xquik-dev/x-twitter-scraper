@@ -95,8 +95,8 @@ gemini skills list
 
 ## Erste Anfrage senden
 
-Öffentliche Abrufe laufen über die Infrastruktur von Xquik ohne offizielles X-Entwicklerkonto und ohne verbundenes X-Konto.
-Verbundene X-Konten dienen ausschließlich zum Veröffentlichen und für Schreibaktionen.
+Öffentliche Abrufe benötigen kein X-Entwicklerkonto und kein verbundenes X-Konto.
+Veröffentlichen und andere Schreibaktionen benötigen ein verbundenes X-Konto.
 
 Erstelle im [Xquik-Dashboard](https://dashboard.xquik.com/en/api-keys) einen API-Schlüssel.
 Lade ihn aus deinem Passwortmanager oder Secret Store als `XQUIK_API_KEY` (oder lies ihn verdeckt mit `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` ein, ohne den Schlüssel in eine Shell-Zeile zu schreiben) und starte eine begrenzte Suche.

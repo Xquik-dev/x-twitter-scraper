@@ -67,8 +67,8 @@ metadata:
   timelines), and `https://docs.xquik.com/mpp/quickstart` (direct HTTP 402 on
   only the 21 fixed-price `x-payment-info` GET routes in `openapi.yaml`, never
   search or timelines).
-- Public reads run on Xquik's own infrastructure without an X account.
-  Connected X accounts serve only posting and write actions.
+- Public reads need no X developer account and no connected X account.
+  Posting and other writes need a connected X account.
 
 ## Tools
 

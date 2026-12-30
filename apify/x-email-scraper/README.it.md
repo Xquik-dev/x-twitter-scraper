@@ -440,7 +440,6 @@ Le risposte alle domande più comuni, poi dove trovare assistenza.
 ### Servono il login di X o una chiave API?
 
 No. X Email Scraper di Xquik non richiede login di X, chiave API o credenziali.
-Ogni lettura avviene sull'infrastruttura di Xquik.
 
 ### Da dove vengono le email?
 

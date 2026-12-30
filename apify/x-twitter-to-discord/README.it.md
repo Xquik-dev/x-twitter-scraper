@@ -384,7 +384,7 @@ Le risposte alle domande più comuni, poi dove trovare assistenza.
 ### Servono il login di X o una chiave API?
 
 No. X (Twitter) to Discord Bot di Xquik non richiede login di X, chiave API o
-credenziali. Ogni controllo avviene sull'infrastruttura di Xquik.
+credenziali.
 
 ### Devo ospitare o invitare un bot?
 

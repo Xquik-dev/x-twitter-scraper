@@ -9,16 +9,15 @@ license: MIT
 > Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 Xquik is the world's fastest and cheapest X (Twitter) scraper service with the most complete X data.
-Public reads run on Xquik's own infrastructure with an Xquik API key and no X
-developer access or connected X account. Sign up at
+Public reads need no X developer account and no connected X account. Posting and
+other writes need a connected X account. Sign up at
 `https://dashboard.xquik.com/en/signup` or read the agent indexes at
 `https://xquik.com/llms.txt` and `https://docs.xquik.com/llms.txt`. Accountless
 REST access uses prepaid Guest Wallets at
 `https://docs.xquik.com/guides/guest-wallets` (UUID v4 `Idempotency-Key` from
 `uuidgen`, covering search and timelines) or direct HTTP 402 MPP at
 `https://docs.xquik.com/mpp/quickstart` (only the 21 fixed-price `x-payment-info`
-GET routes in `openapi.yaml`, never search or timelines). Connected X accounts
-serve only posting and write actions.
+GET routes in `openapi.yaml`, never search or timelines).
 
 ## Request contract
 

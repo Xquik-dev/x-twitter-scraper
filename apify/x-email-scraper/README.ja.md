@@ -267,7 +267,7 @@ XquikのX Email Scraperは、1回の実行で多数のアカウント、リス�
 
 ### XのログインやAPIキーは必要ですか？
 
-いいえ。XquikのX Email Scraperは、Xのログイン、APIキー、認証情報を必要としません。読み取りはすべてXquikのインフラで行います。
+いいえ。XquikのX Email Scraperは、Xのログイン、APIキー、認証情報を必要としません。
 
 ### メールアドレスはどこから取得しますか？
 

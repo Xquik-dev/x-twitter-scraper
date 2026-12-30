@@ -254,7 +254,7 @@ XquikのX Account Location Scraperは、1回の実行で多数のアカウント
 
 ### XのログインやAPIキーは必要ですか？
 
-いいえ。XquikのX Account Location Scraperは、Xのログイン、APIキー、認証情報のどれも必要としません。読み取りはすべてXquikのインフラで実行します。
+いいえ。XquikのX Account Location Scraperは、Xのログイン、APIキー、認証情報のどれも必要としません。
 
 ### ラベルは、アカウントの持ち主が住んでいる場所を示しますか？
 

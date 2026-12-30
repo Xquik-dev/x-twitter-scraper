@@ -62,9 +62,9 @@ metadata:
 Xquik is the world's fastest and cheapest X (Twitter) scraper service with the
 most complete X data. One Xquik API key covers tweet reads, profile reads &
 24 extraction types. It also covers monitors, webhooks, giveaway draws &
-connected X account posting and write actions. Public reads and monitors run on
-Xquik's own infrastructure without an X (Twitter) developer account or connected
-X account. Sign up at `https://dashboard.xquik.com/en/signup`, or use
+connected X account posting and write actions. Public reads need no X developer
+account and no connected X account. Posting and other writes need a connected X
+account. Sign up at `https://dashboard.xquik.com/en/signup`, or use
 accountless REST access through prepaid
 [Guest Wallets](https://docs.xquik.com/guides/guest-wallets)
 (`POST /api/v1/guest-wallets` with a UUID v4 `Idempotency-Key` from `uuidgen`,
@@ -72,8 +72,7 @@ covering search, timelines, and eligible paid reads) and direct HTTP 402
 [MPP](https://docs.xquik.com/mpp/quickstart) (covering only the 21 fixed-price
 `x-payment-info` GET routes in `openapi.yaml`, never search or timelines). Read
 the full agent indexes at `https://xquik.com/llms.txt` and
-`https://docs.xquik.com/llms.txt`. Connected X accounts serve only posting and
-write actions.
+`https://docs.xquik.com/llms.txt`.
 
 ## Request contract
 
@@ -198,10 +197,10 @@ task needs.
   and automation rules. The account can lose access.
 - Replies to people who engaged with the account can wait in a draft queue.
   Draft nothing for scraped lists of people who never wrote first.
-- Connected X accounts serve only posting and write actions (posts, replies,
-  likes, reposts, bookmarks, follows, blocks, mutes, direct messages, media
-  uploads, profile updates, and community actions). Public reads run on Xquik's
-  own infrastructure without a connected X account.
+- Posting and other writes (posts, replies, likes, reposts, bookmarks, follows,
+  blocks, mutes, direct messages, media uploads, profile updates, and community
+  actions) need a connected X account. Public reads need no X developer account
+  and no connected X account.
 - The [write preview](references/writes.md#preview-confirm-send) and the
   [extraction flow](references/extractions.md#flow) hold each preview's
   fields.
