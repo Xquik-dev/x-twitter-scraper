@@ -443,7 +443,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 ## Twitter izleme, olaylar ve webhook'lar
 
 Hesap ve anahtar kelime izleyicileri her saniye değişiklikleri denetler.
-Her aktif izleyici saatte 30 kredi, günde 720 kredi kullanır.
+Her aktif hesap veya tweet izleyicisi saatte 40 kredi, günde 960 kredi kullanır. Her aktif anahtar kelime izleyicisi saatte 60 kredi, günde 1.440 kredi kullanır.
 Saklanan olaylar ve webhook teslimatları buna dahildir.
 Olayı işlemeden önce `X-Xquik-Timestamp`, `X-Xquik-Nonce` ve `X-Xquik-Signature` başlıklarını doğrulayın.
 

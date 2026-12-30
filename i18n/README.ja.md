@@ -421,7 +421,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 ## モニター、イベント、webhook
 
 アカウントとキーワードの monitor は毎秒チェックします。
-有効な monitor は 1 時間に 30 クレジット、1 日あたり 720 クレジットです。
+有効なアカウントまたはポストの monitor は 1 時間に 40 クレジット、1 日あたり 960 クレジットです。キーワードの monitor は 1 時間に 60 クレジット、1 日あたり 1,440 クレジットです。
 保存イベントと webhook 配信は含まれます。
 処理前に `X-Xquik-Timestamp`、`X-Xquik-Nonce`、`X-Xquik-Signature` を検証します。
 

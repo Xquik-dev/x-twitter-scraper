@@ -421,7 +421,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 ## 监控、事件与 webhook
 
 账号和关键词 monitor 每秒检查变化。
-每个活跃 monitor 每小时消耗 30 个信用点，每天 720 个信用点。
+每个活跃账号或帖子 monitor 每小时消耗 40 个信用点，每天 960 个信用点。每个活跃关键词 monitor 每小时消耗 60 个信用点，每天 1,440 个信用点。
 已保存事件和 webhook 交付已包含。
 处理事件前，请验证 `X-Xquik-Timestamp`、`X-Xquik-Nonce` 和 `X-Xquik-Signature`。
 

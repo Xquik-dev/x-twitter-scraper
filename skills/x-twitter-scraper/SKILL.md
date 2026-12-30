@@ -149,8 +149,9 @@ task needs.
 - Articles bill 5 credits per article.
 - Extractions bill 1 credit per returned tweet or profile, so $0.00015 per result.
   `POST /api/v1/extractions/estimate` prices a job for free.
-- An active monitor bills 30 credits per hour, so 720 a day. Pausing it with
-  `PATCH` stops the billing while keeping stored events.
+- An active account or post monitor bills 40 credits per hour, so 960 a day. An
+  active keyword monitor bills 60 credits per hour, so 1,440 a day. Pausing it
+  with `PATCH` stops the billing while keeping stored events.
 - A post costs 30 credits, plus 2 per started MB of media.
 - A like, repost, follow, DM, or delete costs 10.
 - A write may need up to 2 sign-ins to your X account at 10 credits each.

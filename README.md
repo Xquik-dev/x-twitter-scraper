@@ -235,7 +235,8 @@ Xquik and marketplace listings carry no free tier.
 | Trends (`GET /api/v1/x/trends`) | A trends request bills 1 credit | USD 0.00015 PAYG | Up to 50 trends per request. |
 | Standard writes and DMs | Likes, reposts, follows, bookmarks, deletes, and DMs cost 10 credits | USD 0.0015 PAYG | Per call, plus media uploads and undo calls. |
 | Create post or reply | A text-only post or reply costs 30 credits | USD 0.0045 PAYG | Media adds 2 credits per started MB. |
-| Active monitor | 30 credits per active monitor-hour | USD 0.108 a day PAYG | Stored events and signed webhook deliveries included. |
+| Active account or post monitor | 40 credits per active monitor-hour | USD 0.144 a day PAYG | Stored events and signed webhook deliveries included. |
+| Active keyword monitor | 60 credits per active monitor-hour | USD 0.216 a day PAYG | Stored events and signed webhook deliveries included. |
 | Empty, failed, or filtered calls | None | USD 0 | Bad input, empty searches, and failed requests cost nothing. |
 
 Server-side filters remove unwanted tweets before billing.
@@ -522,8 +523,8 @@ an estimate as a final invoice.
 ## Monitoring, events, and webhooks
 
 Create an X (Twitter) monitor to monitor X (Twitter) accounts or keywords.
-Active monitors cost 30 credits per hour.
-That price includes stored events & X (Twitter) webhook deliveries.
+Active account and post monitors cost 40 credits per hour, and active keyword monitors cost 60 credits per hour.
+Those rates include stored events and X (Twitter) webhook deliveries.
 Active account monitors check every 1 to 3 seconds for accounts that posted within 2 hours and about every 10 seconds for quieter accounts. Post monitors check every 2 to 4 seconds.
 X limits search, so keyword monitors can take an hour or more between checks.
 

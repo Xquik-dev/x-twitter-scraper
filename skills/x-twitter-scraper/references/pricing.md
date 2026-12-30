@@ -35,7 +35,8 @@ has the details.
 | Post or reply | 30, plus 2 per started MB of media |
 | Like, repost, follow, DM, delete or media upload | 10 each |
 | Sign-in a write needs (up to 2 per write, refunded if it fails) | 10 each |
-| Active monitor | 30 per hour, 720 a day |
+| Active account or post monitor | 40 per hour, 960 a day |
+| Active keyword monitor | 60 per hour, 1,440 a day |
 | Giveaway draw | 2 base, plus 1 per inspected reply, reposter read or follow check |
 
 Estimates, stored events, webhooks, monitor setup, account reads, empty

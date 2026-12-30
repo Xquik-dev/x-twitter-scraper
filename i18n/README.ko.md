@@ -428,7 +428,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
 ## 모니터, 이벤트, webhook
 
 계정과 키워드 monitor는 매초 변화를 확인합니다.
-활성 monitor 1개는 시간당 30크레딧, 하루 720크레딧을 사용합니다.
+활성 계정 또는 게시물 monitor 1개는 시간당 40크레딧, 하루 960크레딧을 사용합니다. 키워드 monitor 1개는 시간당 60크레딧, 하루 1,440크레딧을 사용합니다.
 저장된 이벤트와 webhook 전달은 포함됩니다.
 처리 전에 `X-Xquik-Timestamp`, `X-Xquik-Nonce`, `X-Xquik-Signature`를 검증하세요.
 
