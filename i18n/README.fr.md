@@ -97,9 +97,9 @@ gemini skills list
 
 ## Envoyer votre première requête
 
-Les lectures publiques s'exécutent sur l'infrastructure de Xquik sans compte développeur ni compte X connecté.
+Les lectures publiques ne nécessitent ni compte développeur X ni compte X connecté.
 Une clé API Xquik suffit.
-Les comptes X connectés servent uniquement à publier et exécuter des actions d'écriture.
+La publication et les autres actions d'écriture nécessitent un compte X connecté.
 
 Créez une clé API dans le [tableau de bord Xquik](https://dashboard.xquik.com/en/api-keys).
 Chargez-la dans `XQUIK_API_KEY` depuis votre gestionnaire de mots de passe ou coffre de secrets (ou avec `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` sans écrire la clé dans une commande shell) et lancez une recherche limitée.

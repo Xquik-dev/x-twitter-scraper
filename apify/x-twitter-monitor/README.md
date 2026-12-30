@@ -438,8 +438,7 @@ Answers to common questions, then where to get help.
 
 ### Do I need an X account or an API key?
 
-No. Xquik's X (Twitter) Monitor needs no X account or API key. Every check runs
-on Xquik's infrastructure.
+No. Xquik's X (Twitter) Monitor needs no X account or API key.
 
 ### How do I track a Twitter account?
 

@@ -468,7 +468,7 @@ Sık sorulan soruların cevapları, sonra da nereden yardım alacağın.
 ### X girişi veya API anahtarı gerekir mi?
 
 Hayır. Xquik'in X (Twitter) Monitor Actor'ı X girişi, API anahtarı ya da kimlik
-bilgisi istemez. Her kontrol Xquik'in altyapısında çalışır.
+bilgisi istemez.
 
 ### Bir Twitter hesabını nasıl izlerim?
 

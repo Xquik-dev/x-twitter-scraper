@@ -92,9 +92,8 @@ information, not legal advice.
 
 ## Account requirements
 
-Public reads and monitors run on Xquik's own infrastructure without an X
-account or X developer account. Connected X accounts serve only posting and
-write actions.
+Public reads need no X developer account and no connected X account. Posting and
+other writes need a connected X account.
 
 | Work | Needs |
 | --- | --- |

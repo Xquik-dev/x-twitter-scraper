@@ -445,7 +445,7 @@ Antworten auf häufige Fragen, danach, wo du Hilfe bekommst.
 ### Brauche ich einen X-Login oder einen API-Schlüssel?
 
 Nein. X Email Scraper von Xquik braucht keinen X-Login, keinen API-Schlüssel &
-keine Zugangsdaten. Jeder Abruf läuft auf der Infrastruktur von Xquik.
+keine Zugangsdaten.
 
 ### Woher kommen die E-Mails?
 

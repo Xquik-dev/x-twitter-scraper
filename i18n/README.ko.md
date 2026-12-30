@@ -91,9 +91,9 @@ gemini skills list
 
 ## 첫 요청 보내기
 
-공개 데이터 읽기는 Xquik 인프라에서 동작하며 공식 X 개발자 계정이나 X 계정 연결이 필요 없습니다.
+공개 데이터 읽기에는 X 개발자 계정이나 연결된 X 계정이 필요하지 않습니다.
 Xquik API 키만 사용합니다.
-연결된 X 계정은 게시와 쓰기 작업에만 사용됩니다.
+게시 및 기타 쓰기 작업에는 연결된 X 계정이 필요합니다.
 
 [Xquik 대시보드](https://dashboard.xquik.com/ko/api-keys)에서 API 키를 만드세요.
 셸 명령줄에 키를 직접 적지 말고 비밀번호 관리자나 시크릿 저장소에서 `XQUIK_API_KEY`를 불러온 뒤(또는 `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY`로 입력한 뒤) 결과 수를 제한한 검색을 실행합니다.

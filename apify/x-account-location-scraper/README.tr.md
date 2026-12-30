@@ -421,7 +421,7 @@ Sık sorulan soruların cevapları, sonra da nereden yardım alacağın.
 ### X girişi veya API anahtarı gerekir mi?
 
 Hayır. Xquik'in X Account Location Scraper'ı X girişi, API anahtarı veya kimlik
-bilgisi istemez. Her okuma Xquik'in altyapısında çalışır.
+bilgisi istemez.
 
 ### Etiket hesap sahibinin nerede yaşadığını gösterir mi?
 

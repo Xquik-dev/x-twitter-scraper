@@ -461,7 +461,7 @@ Antworten auf häufige Fragen, danach, wo du Hilfe bekommst.
 ### Brauche ich einen X-Login oder einen API-Schlüssel?
 
 Nein. X (Twitter) Monitor von Xquik braucht keinen X-Login, keinen API-Schlüssel
-& keine Zugangsdaten. Jede Prüfung läuft auf der Infrastruktur von Xquik.
+& keine Zugangsdaten.
 
 ### Wie überwache ich einen Twitter-Account?
 

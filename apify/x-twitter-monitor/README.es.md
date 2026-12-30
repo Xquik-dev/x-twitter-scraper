@@ -466,8 +466,7 @@ Respuestas a preguntas comunes y, luego, dónde conseguir ayuda.
 ### ¿Necesito iniciar sesión en X o una clave de API?
 
 No. X (Twitter) Monitor de Xquik no necesita inicio de sesión en X, clave de API
-ni credenciales. Todas las revisiones se ejecutan en la infraestructura de
-Xquik.
+ni credenciales.
 
 ### ¿Cómo monitoreo una cuenta de Twitter?
 

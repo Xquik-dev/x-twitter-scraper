@@ -441,7 +441,7 @@ Sık sorulan soruların cevapları, sonra da nereden yardım alacağın.
 ### X girişi veya API anahtarı gerekir mi?
 
 Hayır. Xquik'in X Quote Tweets Scraper'ı X girişi, API anahtarı veya kimlik
-bilgisi istemez. Her okuma Xquik'in altyapısında çalışır.
+bilgisi istemez.
 
 ### 1 çalıştırmada birçok gönderinin alıntılarını kazıyabilir miyim?
 

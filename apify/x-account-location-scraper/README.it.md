@@ -412,7 +412,7 @@ Le risposte alle domande più comuni, poi dove trovare assistenza.
 ### Servono il login di X o una chiave API?
 
 No. X Account Location Scraper di Xquik non richiede login di X, chiave API o
-credenziali. Ogni lettura avviene sull'infrastruttura di Xquik.
+credenziali.
 
 ### L'etichetta mostra dove vive il proprietario dell'account?
 

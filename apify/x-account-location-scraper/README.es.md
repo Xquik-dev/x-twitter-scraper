@@ -423,8 +423,7 @@ Respuestas a preguntas comunes y, luego, dónde conseguir ayuda.
 ### ¿Necesito iniciar sesión en X o una clave de API?
 
 No. X Account Location Scraper de Xquik no necesita inicio de sesión en X, clave
-de API ni credenciales. Todas las lecturas se ejecutan en la infraestructura de
-Xquik.
+de API ni credenciales.
 
 ### ¿La etiqueta muestra dónde vive el dueño de la cuenta?
 

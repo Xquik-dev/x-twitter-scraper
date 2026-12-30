@@ -331,7 +331,7 @@ Apify 플랫폼 사용료는 Apify가 따로 청구합니다.
 
 ### X 로그인이나 API 키가 필요한가요?
 
-아니요. Xquik의 X (Twitter) Follower Tracker는 X 로그인, API 키, 자격 증명이 모두 필요 없습니다. 모든 확인은 Xquik 인프라에서 실행됩니다.
+아니요. Xquik의 X (Twitter) Follower Tracker는 X 로그인, API 키, 자격 증명이 모두 필요 없습니다.
 
 ### X에서 내 팔로워를 떠난 사람을 볼 수 있나요?
 

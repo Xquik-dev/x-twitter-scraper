@@ -397,7 +397,7 @@ Xquik의 X Quote Tweets Scraper는 실행 1번에 여러 게시물을 읽습니�
 
 ### X 로그인이나 API 키가 필요한가요?
 
-아니요. Xquik의 X Quote Tweets Scraper는 X 로그인, API 키, 자격 증명이 모두 필요 없습니다. 모든 읽기는 Xquik 인프라에서 실행됩니다.
+아니요. Xquik의 X Quote Tweets Scraper는 X 로그인, API 키, 자격 증명이 모두 필요 없습니다.
 
 ### 실행 1번에 여러 게시물의 인용 게시물을 스크랩할 수 있나요?
 

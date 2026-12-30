@@ -274,7 +274,7 @@ Actorは、`handles` や `usernames` のようにエージェントが推測し�
 
 ### XのログインやAPIキーは必要ですか？
 
-いいえ。XquikのX (Twitter) Monitorは、Xのログイン、APIキー、認証情報を必要としません。チェックはすべてXquikのインフラで実行します。
+いいえ。XquikのX (Twitter) Monitorは、Xのログイン、APIキー、認証情報を必要としません。
 
 ### Twitterアカウントを監視するにはどうすればいいですか？
 

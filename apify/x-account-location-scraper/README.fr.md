@@ -422,7 +422,7 @@ Les réponses aux questions fréquentes, puis où trouver de l'aide.
 ### Ai-je besoin d'une connexion X ou d'une clé API ?
 
 Non. X Account Location Scraper de Xquik n'a besoin ni de connexion X, ni de clé
-API, ni d'identifiants. Chaque lecture s'exécute sur l'infrastructure de Xquik.
+API, ni d'identifiants.
 
 ### Le libellé indique-t-il où vit le titulaire du compte ?
 

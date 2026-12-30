@@ -277,7 +277,7 @@ XquikのX Quote Tweets Scraperは、1回の実行で多数のポストを読み�
 
 ### XのログインやAPIキーは必要ですか？
 
-いいえ。XquikのX Quote Tweets Scraperは、Xのログイン、APIキー、認証情報を必要としません。読み取りはすべてXquikのインフラで行います。
+いいえ。XquikのX Quote Tweets Scraperは、Xのログイン、APIキー、認証情報を必要としません。
 
 ### 1回の実行で多数のポストの引用ポストをスクレイピングできますか？
 

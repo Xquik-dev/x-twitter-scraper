@@ -277,7 +277,7 @@ Xquik 的 X Quote Tweets Scraper 在 1 次运行中读取多条帖子。已交�
 
 ### 我需要 X 登录或 API 密钥吗？
 
-不需要。Xquik 的 X Quote Tweets Scraper 不需要 X 登录、API 密钥或任何凭据。每次读取都在 Xquik 的基础设施上运行。
+不需要。Xquik 的 X Quote Tweets Scraper 不需要 X 登录、API 密钥或任何凭据。
 
 ### 1 次运行可以抓取多条帖子的引用帖子吗？
 
