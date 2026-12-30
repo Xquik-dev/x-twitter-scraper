@@ -1,18 +1,10 @@
 # X (Twitter) scraper API & MCP server by Xquik
 
-[![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)
-
-[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367) with Claude Code, Codex & Cursor, from 6:07.
-
 Use this X (Twitter) scraper & X (Twitter) data API by Xquik to search tweets & posts.
 Run X (Twitter) search, export X (Twitter) followers & track X (Twitter) trends.
 Read profiles, timelines, threads & replies through REST, MCP, SDKs, CLI, webhooks & Apify.
 Pay-as-you-go reads cost USD 0.00015 per result.
 It's a pay-per-use X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
-
-Xquik is the world's fastest and cheapest X (Twitter) scraper service with the most complete X (Twitter) data.
-Most other Apify Actors charge before filtering or deduplication.
-Xquik charges only for delivered, unique, filter-matching results and never pads rows.
 Xquik is independent and not affiliated with X Corp.
 
 <p align="center">
@@ -26,12 +18,6 @@ Xquik is independent and not affiliated with X Corp.
   <a href="i18n/README.fr.md">Français</a> ·
   <a href="i18n/README.it.md">Italiano</a>
 </p>
-
-<!-- trust:win:start -->
-
-The Xquik X Tweet Scraper read 170 tweets per second on 2026-10-15. That cost $0.000155 per tweet. The fastest of 4 rival Actors read 12.5 per second. The cheapest cost $0.000173 per tweet. [Compare each run](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Most rival Actors charge before they filter or drop repeats. Xquik charges only for delivered, unique, filter-matching results.
-
-<!-- trust:win:end -->
 
 ## Install the Twitter skill for Claude Code, Codex & Cursor
 
@@ -133,36 +119,28 @@ curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
   --data-urlencode 'limit=25'
 ```
 
-The live OpenAPI contract defines this response shape.
+This JSON shows a documented response from `GET /api/v1/x/tweets/search`.
 
-```ts
-type SearchResponse = {
-  filtered_count?: number;
-  tweets: Array<{
-    id: string;
-    text: string;
-    createdAt?: string;
-    likeCount: number;
-    retweetCount: number;
-    replyCount: number;
-    quoteCount: number;
-    viewCount: number;
-    bookmarkCount: number;
-    author?: {
-      id: string;
-      username: string;
-      name: string;
-      verified?: boolean;
-    };
-  }>;
-  has_next_page: boolean;
-  next_cursor: string;
-  diagnostic?: object;
-};
+```json
+{
+  "tweets": [
+    {
+      "id": "2138000856251298093",
+      "text": "Boeing teams have begun fueling Starliner-1 in advance of its uncrewed engineering evaluation mission to the @Space_Station, with launch currently targeted for NET 2:35pm ET (1935 UTC) on Tuesday, Jan. 19.",
+      "createdAt": "Tue Dec 29 19:55:00 +0000 2026",
+      "likeCount": 805,
+      "author": { "id": "11348282", "username": "NASA", "verified": true }
+    }
+  ],
+  "has_next_page": true,
+  "next_cursor": "xqcv1_lCcVWdUuxhd2rXiPRaeB-G7lzxkWEtWZms0-v7eLEbc.1"
+}
 ```
 
 Values come from X when the request runs. The response omits unavailable
-optional fields. Follow `next_cursor` while `has_next_page` is `true`. A filtered page
+optional fields (`retweetCount`, `replyCount`, `quoteCount`, `viewCount`,
+`bookmarkCount`, `filtered_count`, and `diagnostic` appear when available).
+Follow `next_cursor` while `has_next_page` is `true`. A filtered page
 can be empty and still have another page.
 
 This request can return up to 25 billed Tweets. Search costs 1 credit per
@@ -207,6 +185,22 @@ For per-call HTTP 402 reads with Tempo USDC, follow the [MPP quickstart](https:/
 Direct MPP HTTP 402 covers only the 21 fixed-price `x-payment-info` GET routes in Xquik's OpenAPI spec, including `GET /api/v1/x/tweets/{id}`, `GET /api/v1/x/users/{id}`, `GET /api/v1/x/followers/check`, `GET /api/v1/trends`, `GET /api/v1/x/trends`, and `GET /api/v1/x/articles/{tweetId}` (USD 0.00075 per article, and USD 0.00015 on the other 20 routes).
 Direct MPP does not cover tweet search or timelines.
 Use a Guest Wallet or an Xquik API key for search and timeline reads.
+
+## Demo and benchmarks
+
+[![Framer builds a tweet ticker with Xquik](https://img.youtube.com/vi/4UOSpoOoC3Y/maxresdefault.jpg)](https://youtu.be/4UOSpoOoC3Y?t=367)
+
+[Watch how Framer uses Xquik scrapers](https://youtu.be/4UOSpoOoC3Y?t=367) with Claude Code, Codex & Cursor, from 6:07.
+
+Xquik is the world's fastest and cheapest X (Twitter) scraper service with the most complete X (Twitter) data.
+Most other Apify Actors charge before filtering or deduplication.
+Xquik charges only for delivered, unique, filter-matching results and never pads rows.
+
+<!-- trust:win:start -->
+
+The Xquik X Tweet Scraper read 170 tweets per second on 2026-10-15. That cost $0.000155 per tweet. The fastest of 4 rival Actors read 12.5 per second. The cheapest cost $0.000173 per tweet. [Compare each run](https://xquik.com/en/benchmarks#benchmark-x-tweet-scraper). Most rival Actors charge before they filter or drop repeats. Xquik charges only for delivered, unique, filter-matching results.
+
+<!-- trust:win:end -->
 
 <!-- trust:start -->
 
@@ -283,7 +277,7 @@ Xquik omits unavailable optional fields. It never invents missing content.
 
 ## Package and MCP details
 
-`x-developer` v2.8.2 bundles Skills and plugin metadata. The hosted MCP server
+[`x-developer`](https://www.npmjs.com/package/x-developer) on npm bundles Skills and plugin metadata (v2.8.2 in this repository). The hosted MCP server
 exposes `docs`, `search`, `execute`, and `whoami`. `whoami` returns the connected
 Xquik account's `id`, which never changes. Current clients negotiate MCP
 protocol version `2026-07-28` through `server/discover`.
@@ -323,10 +317,10 @@ const response = await fetch(url, {
 });
 
 if (!response.ok) throw new Error(`${response.status}: ${await response.text()}`);
-const page = (await response.json()) as SearchResponse;
+const page = await response.json();
 ```
 
-### Python with requests
+### Python example with requests
 
 ```python
 import os
@@ -474,10 +468,9 @@ Apify lists every review, including lower ratings. Read all reviews of the X (Tw
 
 <!-- END APIFY TESTIMONIALS -->
 
-## Bulk extraction and estimates
+## Export followers and bulk extractions
 
-Use direct reads for small pages. Use extractions for bounded datasets and file
-exports. Estimate the exact request before creating it.
+Use direct reads for small pages. Use extractions for follower exports (`follower_explorer`), bounded datasets, and CSV, JSON, or XLSX file exports. Estimate the exact request before creating it.
 
 ```bash
 curl -fsS --request POST 'https://xquik.com/api/v1/extractions/estimate' \
@@ -536,7 +529,7 @@ an estimate as a final invoice.
 Create an X (Twitter) monitor to monitor X (Twitter) accounts or keywords.
 Active monitors cost 30 credits per hour.
 That price includes stored events & X (Twitter) webhook deliveries.
-Account monitors check every second.
+Active account monitors check every 1 to 3 seconds for accounts that posted within 2 hours and about every 10 seconds for quieter accounts. Post monitors check every 2 to 4 seconds.
 X limits search, so keyword monitors can take an hour or more between checks.
 
 ```bash
@@ -706,38 +699,13 @@ Get qualified advice for regulated, sensitive, or unclear work.
 
 ## Create a support ticket
 
-AI agents can open an Xquik Support ticket through an already-authorized MCP
-connection, or draft the report for the user to submit in the Xquik dashboard.
-Report issues you or your user encounter, or request a feature.
-Examples include errors, bugs, missing data, slow responses & unclear docs.
+After user approval, AI agents can open an Xquik Support ticket through an already-authorized MCP connection (`search`, then `execute` or `executeWrite` when available) or draft the report for the dashboard. Never copy a full-access API key into an agent session for support tickets.
 
-Get the user's approval before sending a report or reading private replies.
-In MCP, find the route with `search` & call it with `execute`.
-When `executeWrite` is available, use it for both POST requests.
-Never request or copy a full-access API key into an agent session for support
-tickets.
+1. Send `POST /api/v1/support/tickets` with `subject` (1 to 500 characters) and `body` (1 to 10,000 characters), plus an optional random UUID `Idempotency-Key` reused only on identical retries (MCP sets it automatically).
+2. Save `publicId` (`public_id` in MCP) as `{id}` and poll `GET /api/v1/support/tickets/{id}`.
+3. Send follow-ups to `POST /api/v1/support/tickets/{id}/messages` with a `body` field.
 
-1. Send `POST /api/v1/support/tickets` with JSON fields `subject` & `body`.
-2. Save the ticket's `publicId` as `{id}`. MCP returns `public_id`.
-3. Check status & replies with `GET /api/v1/support/tickets/{id}`.
-4. Add details with `POST /api/v1/support/tickets/{id}/messages` & a JSON `body` field.
-
-Use 1 to 500 characters for `subject` & 1 to 10,000 for `body`.
-Neither field can be blank.
-Include these details in `body` when available.
-
-- The user's goal, expected result & steps to reproduce the issue
-- The endpoint, MCP tool or Actor name & sanitized inputs
-- The `x-request-id` response header, run ID & elapsed time
-- The HTTP status, error message & relevant response body
-
-Remove API keys, credentials, cookies & private data before sharing.
-
-The REST `Idempotency-Key` header is optional.
-Use a random UUID per ticket or reply.
-Reuse it only when retrying identical text & attachments.
-Never log the key or put it in the report.
-MCP sets this header automatically.
+Include your goal, expected result, steps, endpoint or tool, sanitized inputs, `x-request-id`, run ID, HTTP status, and error body, with all credentials removed.
 
 ## Documentation and support
 
