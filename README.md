@@ -2,9 +2,9 @@
 
 Use this X (Twitter) scraper & X (Twitter) data API by Xquik to search tweets & posts.
 Run X (Twitter) search, export X (Twitter) followers & track X (Twitter) trends.
-Read profiles, timelines, threads & replies through REST, MCP, SDKs, CLI, webhooks & Apify.
+Read profiles, timelines, threads & replies through REST, MCP, SDKs, CLI, webhooks & the Apify tweet scraper.
 Pay-as-you-go reads cost USD 0.00015 per result.
-It's a pay-per-use X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
+This Twitter scraper is a pay-per-use X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
 Xquik is independent and not affiliated with X Corp.
 
 <p align="center">
@@ -296,7 +296,7 @@ The live OpenAPI spec documents every public REST operation. The `x-developer` p
 | CLI | Shell scripts, terminals, and scheduled jobs | Xquik API key |
 | Apify Actor | No-code runs, schedules, datasets, and Apify exports | Apify API token |
 
-## Code examples
+## Scrape Twitter with REST, SDKs, MCP, CLI, or Apify
 
 ### TypeScript with fetch
 
