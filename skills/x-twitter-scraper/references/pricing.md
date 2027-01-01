@@ -54,11 +54,10 @@ searches, failed calls, and filtered-out or duplicate rows cost 0 credits.
 
 ## Rate limits
 
-| Bucket | Limit |
+| Tier | Limit |
 | --- | --- |
-| Reads | 500 reads per second |
-| Changes | 6,000 changes per minute |
-| X actions | 120 X actions per minute |
+| Reads | 500 reads per second per account |
+| Changes | 6,000 changes per minute per account, including connected X write actions |
 
 ## Apify Actors
 

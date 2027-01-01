@@ -461,9 +461,8 @@ Una risposta `429` include l'intestazione `Retry-After`.
 
 | Categoria | Limite |
 | --- | --- |
-| Letture | 500 letture al secondo |
-| Modifiche | 6.000 modifiche al minuto |
-| Azioni su X | 120 azioni su X al minuto |
+| Letture | 500 letture al secondo per account |
+| Modifiche | 6.000 modifiche al minuto per account, incluse le azioni di scrittura degli account X collegati |
 
 ## Sicurezza di account e agenti
 

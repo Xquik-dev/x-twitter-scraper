@@ -460,9 +460,8 @@ Bei Überschreitung folgt `429` mit `Retry-After`.
 
 | Bereich | Limit |
 | --- | --- |
-| Lesezugriffe | 500 Abrufe pro Sekunde |
-| Änderungen | 6.000 Änderungen pro Minute |
-| X-Aktionen | 120 X-Aktionen pro Minute |
+| Lesezugriffe | 500 Abrufe pro Sekunde pro Konto |
+| Änderungen | 6.000 Änderungen pro Minute pro Konto, einschließlich Schreibaktionen verbundener X-Konten |
 
 ## Konto- und Agentensicherheit
 

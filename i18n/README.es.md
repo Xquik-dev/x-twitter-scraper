@@ -464,9 +464,8 @@ Un error `429` incluye el encabezado `Retry-After`.
 
 | Tipo | Límite |
 | --- | --- |
-| Lecturas | 500 lecturas por segundo |
-| Cambios | 6,000 cambios por minuto |
-| Acciones en X | 120 acciones en X por minuto |
+| Lecturas | 500 lecturas por segundo por cuenta |
+| Cambios | 6,000 cambios por minuto por cuenta, incluidas las acciones de escritura en cuentas de X conectadas |
 
 ## Seguridad de cuentas y agentes
 
