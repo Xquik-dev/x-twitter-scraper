@@ -466,9 +466,8 @@ Sınır aşıldığında `Retry-After` başlığıyla `429` yanıtı döner.
 
 | Grup | Sınır |
 | --- | --- |
-| Okumalar | Saniyede 500 okuma |
-| Değişiklikler | Dakikada 6.000 değişiklik |
-| X işlemleri | Dakikada 120 X işlemi |
+| Okumalar | Hesap başına saniyede 500 okuma |
+| Değişiklikler | Bağlı X hesaplarındaki yazma işlemleri dahil, hesap başına dakikada 6.000 değişiklik |
 
 ## Hesap ve ajan güvenliği
 
