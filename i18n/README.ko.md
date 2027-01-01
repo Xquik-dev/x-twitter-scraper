@@ -147,13 +147,13 @@ type SearchResponse = {
 ## 벤치마크와 사용 현황
 
 [![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://www.skills.sh/xquik-dev/x-twitter-scraper)
-[![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://apify.com/xquik)
-[![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
+[![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://xquik.com/en/benchmarks#apify-users)
+[![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://xquik.com/en/benchmarks#apify-runs)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
 - 이 저장소의 Skill은 skills.sh에서 1,600회 이상 설치되었습니다 ([출처](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
-- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor 사용자는 27,000명 이상입니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
-- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor는 18,000,000회 이상 실행되었습니다 ([출처](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
+- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor 사용자는 27,000명 이상입니다 ([출처](https://xquik.com/en/benchmarks#apify-users)) <!-- trust:apify-users 27891 -->
+- Apify에 있는 Xquik의 X(Twitter) 스크레이퍼 Actor는 18,000,000회 이상 실행되었습니다 ([출처](https://xquik.com/en/benchmarks#apify-runs)) <!-- trust:apify-runs 18599327 -->
 - X Tweet Scraper는 Apify 리뷰 20개에서 5점 만점에 4.26점입니다 ([출처](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
 2026-12-28에 확인했습니다. 각 숫자의 날짜와 출처는 [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) 또는 [JSON](https://xquik.com/trust.json)에서 볼 수 있습니다.

@@ -16,7 +16,7 @@ behalf.
 | Claude.ai and Claude Desktop | Settings, Connectors, Add custom connector, enter the URL |
 | Cursor | In `~/.cursor/mcp.json` or `.cursor/mcp.json`, add `{"mcpServers": {"xquik": {"url": "https://xquik.com/mcp"}}}`. Cursor opens OAuth when the server answers `401` |
 | VS Code | In `.vscode/mcp.json`, add `{"servers": {"xquik": {"type": "http", "url": "https://xquik.com/mcp"}}}`, start it from the MCP view, and follow the OAuth prompt |
-| Codex CLI | Load `XQUIK_API_KEY` from your OS secret store or password manager outside the agent, then run `codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY` |
+| Codex CLI | On Codex CLI 0.147.0 or later, run `codex mcp add xquik --url https://xquik.com/mcp` and `codex mcp login xquik` for OAuth 2.1. For headless setups or older builds, load `XQUIK_API_KEY` from your OS secret store or password manager outside the agent and pass `--bearer-token-env-var XQUIK_API_KEY` |
 | ChatGPT | Developer mode, Apps, Create, enter the URL, choose OAuth |
 
 Confirm the connection by listing the client's MCP servers or tools and

@@ -38,8 +38,8 @@ Let each client use its documented registration flow. Both
 use Authorization Code with S256 PKCE and the `mcp:tools` scope.
 
 Use the [canonical client compatibility matrix](https://docs.xquik.com/mcp/overview#client-compatibility)
-for current per-client support. Cline and Qwen Code support OAuth.
-Pi 1.0.0 has native MCP. Goose supports native OAuth.
+for current per-client support. Codex CLI 0.147.0 or later, Cline, and Qwen
+Code support OAuth. Pi 1.0.0 has native MCP. Goose supports native OAuth.
 Roo Code's archived final release accepts only API keys.
 
 > Start OAuth from the MCP client. Do not open Xquik login routes
@@ -87,10 +87,18 @@ Check your plan & workspace controls before setup.
 
 ### Codex CLI
 
-Use a current Codex CLI release and authenticate with an Xquik API key stored
-in `XQUIK_API_KEY`. Load `XQUIK_API_KEY` into your shell environment from your
-operating-system secret store or password manager outside the agent (never pass
-a literal key through a shell command or agent tool call), then run:
+Codex CLI 0.147.0 or later supports browser OAuth 2.1 on `https://xquik.com/mcp`.
+
+```bash
+codex mcp add xquik --url https://xquik.com/mcp
+codex mcp login xquik
+codex mcp list
+```
+
+For headless environments or Codex CLI releases older than 0.147.0, load
+`XQUIK_API_KEY` into your shell environment from your operating-system secret
+store or password manager outside the agent (never pass a literal key through a
+shell command or agent tool call), then run:
 
 ```bash
 codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY

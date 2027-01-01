@@ -153,13 +153,13 @@ página filtrada puede estar vacía y aun tener otra página.
 ## Benchmarks y uso
 
 [![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://www.skills.sh/xquik-dev/x-twitter-scraper)
-[![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://apify.com/xquik)
-[![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
+[![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://xquik.com/en/benchmarks#apify-users)
+[![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://xquik.com/en/benchmarks#apify-runs)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
 - 1,600+ instalaciones de los Skills de este repositorio en skills.sh ([fuente](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
-- 27,000+ usuarios de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
-- 18,000,000+ ejecuciones de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
+- 27,000+ usuarios de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://xquik.com/en/benchmarks#apify-users)) <!-- trust:apify-users 27891 -->
+- 18,000,000+ ejecuciones de los Actors de Xquik para scraping de X (Twitter) en Apify ([fuente](https://xquik.com/en/benchmarks#apify-runs)) <!-- trust:apify-runs 18599327 -->
 - 4.26 de 5 para X Tweet Scraper con 20 reseñas en Apify ([fuente](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
 Revisado el 2026-12-28. Mira cada número con su fecha y fuente en [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) o en [JSON](https://xquik.com/trust.json).
