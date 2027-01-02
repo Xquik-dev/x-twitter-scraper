@@ -57,22 +57,22 @@ lh skill list --source market
 
 ### Codex
 
-Add the marketplace, install & confirm the plugin, load `XQUIK_API_KEY` from
-your secret store or password manager (or prompt silently with
-`IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` so no key sits on a shell
-line), then add the MCP server with your API key.
+Add the marketplace, install and confirm the plugin, then connect Codex CLI
+0.147.0 or later to `https://xquik.com/mcp` with browser OAuth 2.1.
 
 ```bash
 codex plugin marketplace add Xquik-dev/x-twitter-scraper
 codex plugin add x-twitter-scraper@x-twitter-scraper
 codex plugin list
-codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
+codex mcp add xquik --url https://xquik.com/mcp
+codex mcp login xquik
 ```
 
-The plugin adds the Skills and points Codex at `https://xquik.com/mcp`. Passing
-`--bearer-token-env-var XQUIK_API_KEY` lets Codex authenticate with your API key
-from `XQUIK_API_KEY` without storing the key in config files. Follow the [Codex
-API key steps](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)
+For headless setups or Codex CLI releases older than 0.147.0, load
+`XQUIK_API_KEY` from your secret store or password manager (or prompt silently
+with `IFS= read -rs XQUIK_API_KEY && export XQUIK_API_KEY` so no key sits on a
+shell line) and pass `--bearer-token-env-var XQUIK_API_KEY` to `codex mcp add`.
+Follow the [Codex API key steps](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)
 for details.
 
 ### Gemini CLI
@@ -202,13 +202,13 @@ The Xquik X Tweet Scraper read 170 tweets per second on 2026-10-15. That cost $0
 ## Benchmarks & usage
 
 [![x-twitter-scraper Skill installs on skills.sh](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fskills-x-twitter-scraper.json)](https://www.skills.sh/xquik-dev/x-twitter-scraper)
-[![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://apify.com/xquik)
-[![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://apify.com/xquik)
+[![X (Twitter) scraper users on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-users.json)](https://xquik.com/en/benchmarks#apify-users)
+[![X (Twitter) scraper runs on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-runs.json)](https://xquik.com/en/benchmarks#apify-runs)
 [![X (Twitter) tweet scraper rating on Apify](https://img.shields.io/endpoint?url=https%3A%2F%2Fxquik.com%2Fbadges%2Fapify-rating.json)](https://apify.com/xquik/x-tweet-scraper/reviews)
 
 - 1,600+ installs of this repo's Skills on skills.sh ([source](https://www.skills.sh/xquik-dev/x-twitter-scraper)) <!-- trust:skills-x-twitter-scraper 1602 -->
-- 27,000+ users of Xquik's X (Twitter) scraper Actors on Apify ([source](https://apify.com/xquik)) <!-- trust:apify-users 27891 -->
-- 18,000,000+ runs of Xquik's X (Twitter) scraper Actors on Apify ([source](https://apify.com/xquik)) <!-- trust:apify-runs 18599327 -->
+- 27,000+ users of Xquik's X (Twitter) scraper Actors on Apify ([source](https://xquik.com/en/benchmarks#apify-users)) <!-- trust:apify-users 27891 -->
+- 18,000,000+ runs of Xquik's X (Twitter) scraper Actors on Apify ([source](https://xquik.com/en/benchmarks#apify-runs)) <!-- trust:apify-runs 18599327 -->
 - 4.26 of 5 for the X Tweet Scraper from 20 Apify reviews ([source](https://apify.com/xquik/x-tweet-scraper/reviews)) <!-- trust:apify-rating 4.26 20 -->
 
 Checked on 2026-12-28. See each number with its date & source on [xquik.com/en/benchmarks](https://xquik.com/en/benchmarks) or as [JSON](https://xquik.com/trust.json).
