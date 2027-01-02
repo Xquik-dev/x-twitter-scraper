@@ -22,9 +22,9 @@ page = get_json(
 | `GET /x/tweets/search` | `q` (required), `queryType` (`Latest` default, or `Top`), `limit` (1 to 10,000, default 20), `cursor` |
 | `GET /x/tweets/{id}` | Tweet ID |
 | `GET /x/tweets?ids=` | Up to 100 comma-separated tweet IDs |
-| `GET /x/tweets/{id}/replies` | `pageSize` (1 to 300), `sort` (`relevance`, `latest`, `oldest`, `likes`), `excludeOriginalAuthor`, `includeOriginalPost`, `hasMediaOnly`, `scope`, `cursor` |
-| `GET /x/tweets/{id}/quotes` | `pageSize` (1 to 300), `sinceTime`, `untilTime`, `includeReplies`, `cursor` |
-| `GET /x/tweets/{id}/thread` | Visible posts in the conversation thread, from any author. Takes `pageSize` (1 to 100), `cursor` |
+| `GET /x/tweets/{id}/replies` | `pageSize` (1 to 10,000 automatic, 1 to 100 standard, default 20), `sort` (`relevance`, `latest`, `oldest`, `likes`), `excludeOriginalAuthor`, `includeOriginalPost`, `hasMediaOnly`, `scope`, `cursor` |
+| `GET /x/tweets/{id}/quotes` | `pageSize` (1 to 10,000 automatic, 1 to 100 standard, default 20), `sinceTime`, `untilTime`, `includeReplies`, `cursor` |
+| `GET /x/tweets/{id}/thread` | Visible posts in the conversation thread, from any author. Takes `pageSize` (up to 10,000, default 20), `cursor` |
 | `GET /x/tweets/{id}/retweeters` | `pageSize` (1 to 200), profile filters, `cursor` |
 | `GET /x/tweets/{id}/favoriters` | `pageSize` (1 to 200), profile filters, `cursor`. Account-scoped authored tweet likers |
 | `GET /x/articles/{tweetId}` | Full X Article content |
@@ -68,12 +68,12 @@ username or numeric ID.
 | Route | Key parameters |
 | --- | --- |
 | `GET /x/users/{id}` | Profile with `followers`, `following`, `description` (bio), `verified`, `isVerified`, `isBlueVerified`, `verifiedType`, `statusesCount`, `location`, `createdAt` |
-| `GET /x/users/search` | `q` (required), `pageSize` (1 to 100), profile filters, `cursor` |
+| `GET /x/users/search` | `q` (required), `pageSize` (up to 10,000, default 20), profile filters, `cursor` |
 | `GET /x/users/batch` | `ids` (comma-separated user IDs), profile filters |
-| `GET /x/users/{id}/tweets` | `pageSize` (1 to 300, default 20), `sinceTime`, `untilTime`, `includeReplies` (default `false`), tweet filters, `cursor` |
-| `GET /x/users/{id}/replies` | With Replies timeline. Takes `pageSize` (1 to 300), `sinceTime`, `untilTime`, tweet filters, `cursor` |
+| `GET /x/users/{id}/tweets` | `pageSize` (1 to 10,000 automatic, 1 to 100 standard, default 20), `sinceTime`, `untilTime`, `includeReplies` (default `false`), tweet filters, `cursor` |
+| `GET /x/users/{id}/replies` | With Replies timeline. Takes `pageSize` (1 to 10,000 automatic, 1 to 100 standard, default 20), `sinceTime`, `untilTime`, tweet filters, `cursor` |
 | `GET /x/users/{id}/media` | `pageSize` (1 to 100), tweet filters, `cursor` |
-| `GET /x/users/{id}/mentions` | `pageSize` (1 to 100), `sinceTime`, `untilTime`, tweet filters, `cursor`. Read only on explicit user request for a named account and small cap |
+| `GET /x/users/{id}/mentions` | `pageSize` (up to 10,000, default 20), `sinceTime`, `untilTime`, tweet filters, `cursor`. Read only on explicit user request for a named account and small cap |
 | `GET /x/users/{id}/likes` | `pageSize` (1 to 100), tweet filters, `cursor`. Account-scoped owner likes |
 | `GET /x/users/batch/tweets` | Newest posts of up to 20 users. Takes `ids` or `usernames` (comma-separated, send 1 of the 2), `pageSize` (1 to 20) |
 | `GET /x/users/{id}/articles` | Posts on the Articles tab, newest first. Takes `pageSize` (1 to 100), tweet filters, `cursor`. Read the full text with `GET /x/articles/{tweetId}` |
@@ -96,7 +96,7 @@ such as `Business`. Report only the values the response returns.
 
 | Route | Key parameters |
 | --- | --- |
-| `GET /x/users/{id}/followers` | `pageSize` (1 to 300), `cursor`, profile filters |
+| `GET /x/users/{id}/followers` | `pageSize` (1 to 10,000 automatic, 1 to 200 standard, default 200), `cursor`, profile filters |
 | `GET /x/users/{id}/following` | Same as followers |
 | `GET /x/users/{id}/verified-followers` | Same as followers |
 | `GET /x/followers/check` | `source` and `target` usernames. Returns `isFollowing` and `isFollowedBy` |
@@ -181,10 +181,12 @@ Subtitles bill 1 credit only when a caption track returns.
 ## Media
 
 `POST /x/media/download` with JSON `{"tweetInput": "<tweet URL or ID>"}` for
-one tweet, or `{"tweetIds": ["<id>", "..."]}` for up to 50 tweets.
+one tweet, or `{"tweetIds": ["<id>", "..."]}` for bulk downloads within the
+1,048,576-byte (1 MiB) JSON request body cap.
 
 - One tweet returns `tweetId`, `galleryUrl`, and `cacheHit`.
 - Several tweets return `galleryUrl`, `totalTweets`, and `totalMedia`.
+- Any invalid item in `tweetIds` returns `400 invalid_tweet_id` naming the first invalid item.
 - `galleryUrl` is the page where the user saves the files.
 - A tweet without media returns `400 no_media`.
 

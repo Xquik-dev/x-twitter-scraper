@@ -39,11 +39,11 @@ GET routes in `openapi.yaml`, never search or timelines).
 | --- | --- | --- |
 | Search tweets | `GET /api/v1/x/tweets/search` | `q` (required), `queryType` (`Latest` or `Top`), `limit` (1 to 10,000), `cursor` |
 | Look up a tweet | `GET /api/v1/x/tweets/{id}` | Tweet ID |
-| Read a thread | `GET /api/v1/x/tweets/{id}/thread` | `pageSize` (1 to 100), `cursor` |
-| Search users | `GET /api/v1/x/users/search` | `q` (required), `pageSize` (1 to 100), `cursor` |
+| Read a thread | `GET /api/v1/x/tweets/{id}/thread` | `pageSize` (up to 10,000, default 20), `cursor` |
+| Search users | `GET /api/v1/x/users/search` | `q` (required), `pageSize` (up to 10,000, default 20), `cursor` |
 | Look up a user | `GET /api/v1/x/users/{id}` | Username or user ID |
-| Profile tweets | `GET /api/v1/x/users/{id}/tweets` | `pageSize` (1 to 300), `sinceTime`, `untilTime`, `cursor` |
-| Followers | `GET /api/v1/x/users/{id}/followers` | `pageSize` (1 to 300), `cursor` |
+| Profile tweets | `GET /api/v1/x/users/{id}/tweets` | `pageSize` (1 to 10,000 automatic, 1 to 100 standard, default 20), `sinceTime`, `untilTime`, `cursor` |
+| Followers | `GET /api/v1/x/users/{id}/followers` | `pageSize` (1 to 10,000 automatic, 1 to 200 standard, default 200), `cursor` |
 | Trends | `GET /api/v1/x/trends` | `woeid` (default 1), `count` (1 to 50) |
 
 - A profile timeline uses the timeline route, not tweet search.

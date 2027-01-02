@@ -152,10 +152,11 @@ task needs.
 - An active account or post monitor bills 40 credits per hour, so 960 a day. An
   active keyword monitor bills 60 credits per hour, so 1,440 a day. Pausing it
   with `PATCH` stops the billing while keeping stored events.
-- A post costs 30 credits, plus 2 per started MB of media.
+- A post costs 30 credits text-only (with or without a URL), plus 2 per started MB of media.
 - A like, repost, follow, DM, or delete costs 10.
 - A write may need up to 2 sign-ins to your X account at 10 credits each.
-  Xquik refunds them if the sign-in fails.
+  Xquik refunds a failed sign-in, while a completed sign-in stays billed in
+  `billing.signInCredits` even if X refuses the write.
 - AI analysis bills 2 credits per analyzed post, so $0.0003. Posts without an
   analysis cost nothing.
 - [Pricing](references/pricing.md) lists every current rate and limit.
