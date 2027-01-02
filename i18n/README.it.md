@@ -456,13 +456,12 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## Limiti di frequenza
 
-Le risposte autenticate includono `RateLimit-Policy` e `RateLimit`.
+Le risposte autenticate in lettura includono `RateLimit-Policy` e `RateLimit`.
 Una risposta `429` include l'intestazione `Retry-After`.
 
 | Categoria | Limite |
 | --- | --- |
-| Letture | 500 letture al secondo per account |
-| Modifiche | 6.000 modifiche al minuto per account, incluse le azioni di scrittura degli account X collegati |
+| Letture | 500 richieste GET, HEAD e OPTIONS al secondo per account su tutte le chiavi API |
 
 ## Sicurezza di account e agenti
 

@@ -446,13 +446,12 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## 요청 속도 제한
 
-인증된 응답에는 `RateLimit-Policy`와 `RateLimit` 헤더가 포함됩니다.
+인증된 읽기 응답에는 `RateLimit-Policy`와 `RateLimit` 헤더가 포함됩니다.
 제한을 초과하면 `Retry-After`가 포함된 `429` 응답을 반환합니다.
 
 | 구분 | 제한 |
 | --- | --- |
-| 읽기 | 계정당 초당 500회 |
-| 변경 | 연결된 X 계정의 쓰기 작업을 포함해 계정당 분당 6,000회 |
+| 읽기 | 모든 API 키 합산 계정당 초당 GET, HEAD, OPTIONS 요청 500회 |
 
 ## 계정과 에이전트 보안
 

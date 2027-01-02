@@ -439,13 +439,12 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## レート制限
 
-認証済みレスポンスには `RateLimit-Policy` と `RateLimit` ヘッダーが含まれます。
+認証済みの読み取りレスポンスには `RateLimit-Policy` と `RateLimit` ヘッダーが含まれます。
 上限超過時は `Retry-After` 付きの `429` を返します。
 
 | 区分 | 上限 |
 | --- | --- |
-| 読み取り | アカウントごとに毎秒 500 回 |
-| 変更 | アカウントごとに毎分 6,000 回、連携済み X アカウントの書き込み操作を含む |
+| 読み取り | アカウントごとに全 API キー合計で毎秒 500 件の GET・HEAD・OPTIONS リクエスト |
 
 ## アカウントとエージェントの安全
 

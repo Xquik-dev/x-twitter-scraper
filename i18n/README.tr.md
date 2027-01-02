@@ -461,13 +461,12 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## İstek hız sınırları
 
-Kimliği doğrulanmış yanıtlar `RateLimit-Policy` ve `RateLimit` başlıklarını içerir.
+Kimliği doğrulanmış okuma yanıtları `RateLimit-Policy` ve `RateLimit` başlıklarını içerir.
 Sınır aşıldığında `Retry-After` başlığıyla `429` yanıtı döner.
 
 | Grup | Sınır |
 | --- | --- |
-| Okumalar | Hesap başına saniyede 500 okuma |
-| Değişiklikler | Bağlı X hesaplarındaki yazma işlemleri dahil, hesap başına dakikada 6.000 değişiklik |
+| Okumalar | Tüm API anahtarları genelinde hesap başına saniyede 500 GET, HEAD ve OPTIONS isteği |
 
 ## Hesap ve ajan güvenliği
 
