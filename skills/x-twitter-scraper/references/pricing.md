@@ -56,8 +56,7 @@ searches, failed calls, and filtered-out or duplicate rows cost 0 credits.
 
 | Tier | Limit |
 | --- | --- |
-| Reads | 500 reads per second per account |
-| Changes | 6,000 changes per minute per account, including connected X write actions |
+| Reads | 500 GET, HEAD, and OPTIONS requests per second per account across all API keys (`429` carries `Retry-After`) |
 
 ## Apify Actors
 

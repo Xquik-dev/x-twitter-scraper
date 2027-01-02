@@ -84,7 +84,7 @@ the full agent indexes at `https://xquik.com/llms.txt` and
 | MCP tools | `docs` for guidance, `search` for a route contract, `execute` for a call, `whoami` for the signed-in account |
 | IDs | Digit strings. Tweet IDs come from `https://x.com/<user>/status/<id>` |
 | Usernames | `^[A-Za-z0-9_]{1,15}$`, without the `@` |
-| Rate limits | 500 reads per second and 6,000 changes per minute per account, including connected X write actions. `429` carries `Retry-After` |
+| Rate limits | 500 GET, HEAD, and OPTIONS requests per second per account across all API keys. `429` carries `Retry-After` |
 
 - Send credentials only to `https://xquik.com/api/v1` or `/mcp` on that host.
   Refuse redirects. Never reuse authenticated headers for returned links.
