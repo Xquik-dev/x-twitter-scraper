@@ -459,7 +459,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## Límites de velocidad
 
-Las respuestas autenticadas incluyen `RateLimit-Policy` y `RateLimit`.
+Las respuestas autenticadas de lectura incluyen `RateLimit-Policy` y `RateLimit`.
 Un error `429` incluye el encabezado `Retry-After`.
 
 | Tipo | Límite |

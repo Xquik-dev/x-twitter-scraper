@@ -455,7 +455,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## Ratenlimits
 
-Authentifizierte Antworten senden die Header `RateLimit-Policy` und `RateLimit`.
+Authentifizierte Leseantworten senden die Header `RateLimit-Policy` und `RateLimit`.
 Bei Überschreitung folgt `429` mit `Retry-After`.
 
 | Bereich | Limit |

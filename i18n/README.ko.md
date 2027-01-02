@@ -446,7 +446,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## 요청 속도 제한
 
-인증된 응답에는 `RateLimit-Policy`와 `RateLimit` 헤더가 포함됩니다.
+인증된 읽기 응답에는 `RateLimit-Policy`와 `RateLimit` 헤더가 포함됩니다.
 제한을 초과하면 `Retry-After`가 포함된 `429` 응답을 반환합니다.
 
 | 구분 | 제한 |

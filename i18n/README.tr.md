@@ -461,7 +461,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## İstek hız sınırları
 
-Kimliği doğrulanmış yanıtlar `RateLimit-Policy` ve `RateLimit` başlıklarını içerir.
+Kimliği doğrulanmış okuma yanıtları `RateLimit-Policy` ve `RateLimit` başlıklarını içerir.
 Sınır aşıldığında `Retry-After` başlığıyla `429` yanıtı döner.
 
 | Grup | Sınır |

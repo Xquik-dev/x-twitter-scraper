@@ -439,7 +439,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## 速率限制
 
-已认证响应包含 `RateLimit-Policy` 和 `RateLimit` 请求头。
+已认证的读取响应包含 `RateLimit-Policy` 和 `RateLimit` 请求头。
 超出限制时返回带 `Retry-After` 的 `429` 响应。
 
 | 类别 | 限制 |

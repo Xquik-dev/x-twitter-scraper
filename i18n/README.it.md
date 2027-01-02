@@ -456,7 +456,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## Limiti di frequenza
 
-Le risposte autenticate includono `RateLimit-Policy` e `RateLimit`.
+Le risposte autenticate in lettura includono `RateLimit-Policy` e `RateLimit`.
 Una risposta `429` include l'intestazione `Retry-After`.
 
 | Categoria | Limite |

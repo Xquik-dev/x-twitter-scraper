@@ -439,7 +439,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## レート制限
 
-認証済みレスポンスには `RateLimit-Policy` と `RateLimit` ヘッダーが含まれます。
+認証済みの読み取りレスポンスには `RateLimit-Policy` と `RateLimit` ヘッダーが含まれます。
 上限超過時は `Retry-After` 付きの `429` を返します。
 
 | 区分 | 上限 |

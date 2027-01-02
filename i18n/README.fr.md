@@ -459,7 +459,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 ## Limites de débit
 
-Les réponses authentifiées incluent `RateLimit-Policy` et `RateLimit`.
+Les réponses authentifiées en lecture incluent `RateLimit-Policy` et `RateLimit`.
 Une réponse `429` inclut l'en-tête `Retry-After`.
 
 | Type | Limite |
