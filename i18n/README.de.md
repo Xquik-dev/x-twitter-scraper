@@ -460,8 +460,7 @@ Bei Überschreitung folgt `429` mit `Retry-After`.
 
 | Bereich | Limit |
 | --- | --- |
-| Lesezugriffe | 500 Abrufe pro Sekunde pro Konto |
-| Änderungen | 6.000 Änderungen pro Minute pro Konto, einschließlich Schreibaktionen verbundener X-Konten |
+| Lesezugriffe | 500 GET-, HEAD- und OPTIONS-Anfragen pro Sekunde pro Konto über alle API-Schlüssel |
 
 ## Konto- und Agentensicherheit
 

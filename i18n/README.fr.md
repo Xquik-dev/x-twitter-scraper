@@ -464,8 +464,7 @@ Une réponse `429` inclut l'en-tête `Retry-After`.
 
 | Type | Limite |
 | --- | --- |
-| Lectures | 500 lectures par seconde par compte |
-| Modifications | 6 000 modifications par minute par compte, y compris les actions d'écriture des comptes X connectés |
+| Lectures | 500 requêtes GET, HEAD et OPTIONS par seconde par compte sur toutes les clés API |
 
 ## Sécurité des comptes et des agents
 

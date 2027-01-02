@@ -444,8 +444,7 @@ curl -fsS --request POST 'https://xquik.com/api/v1/monitors/keywords' \
 
 | 类别 | 限制 |
 | --- | --- |
-| 读取 | 每个账号每秒 500 次读取 |
-| 更改 | 每个账号每分钟 6,000 次更改，包括已连接 X 账号的写入操作 |
+| 读取 | 每个账号下所有 API 密钥合计每秒 500 次 GET、HEAD 和 OPTIONS 请求 |
 
 ## 账号与智能体安全
 

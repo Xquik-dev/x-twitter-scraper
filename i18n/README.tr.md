@@ -466,8 +466,7 @@ Sınır aşıldığında `Retry-After` başlığıyla `429` yanıtı döner.
 
 | Grup | Sınır |
 | --- | --- |
-| Okumalar | Hesap başına saniyede 500 okuma |
-| Değişiklikler | Bağlı X hesaplarındaki yazma işlemleri dahil, hesap başına dakikada 6.000 değişiklik |
+| Okumalar | Tüm API anahtarları genelinde hesap başına saniyede 500 GET, HEAD ve OPTIONS isteği |
 
 ## Hesap ve ajan güvenliği
 
