@@ -25,9 +25,9 @@ are in the dashboard.
 | Trends | 1 per call |
 | AI analysis of a post or your own text | 2 per analyzed post |
 | Media download | 1 per tweet with media |
-| Post or reply | 30, plus 2 per started MB of media |
+| Post or reply | 30 text-only (with or without a URL), plus 2 per started MB of media |
 | Like, repost, follow, their undo calls, remove follower, DM, delete, media upload | 10 per call |
-| Sign-in a write needs (up to 2 per write, refunded if it fails) | 10 each |
+| Sign-in a write needs (up to 2 per write. Failed sign-in refunded, completed sign-in billed in `billing.signInCredits`) | 10 each |
 | Active account or post monitor | 40 per hour, 960 a day |
 | Active keyword monitor | 60 per hour, 1,440 a day |
 | Giveaway draw | 2, plus 1 per inspected reply, 1 per reposter read, and 1 per follow check |

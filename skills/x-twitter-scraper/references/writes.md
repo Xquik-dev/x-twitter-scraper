@@ -11,11 +11,13 @@ Pass that account in `account` as a handle without `@` or an account ID.
   guessing.
 - The preview shows the method, full URL, headers, JSON body, cost & effect.
   An effect reads like "a new post appears on @my_brand for its followers".
-- A post or reply costs 30 credits, plus 2 per started MB of media.
+- A post or reply costs 30 credits text-only (with or without a URL), plus 2 per started MB of media.
   Likes, reposts, bookmarks, follows, blocks, mutes, DMs & deletes cost 10 credits each.
 - A write may need up to 2 sign-ins to your X account at 10 credits each.
-  Xquik refunds them if the sign-in fails. It signs in when no working
-  session exists or X rejects one. Name this possible fee in every preview.
+  Xquik refunds a failed sign-in, while a completed sign-in stays billed in
+  `billing.signInCredits` even if X refuses the write. It signs in when no
+  working session exists or X rejects one. Name this possible fee in every
+  preview.
 - Itemize each operation, lookups included, with rates, total credits &
   dollars. Show the media charge, or say a text-only post has none.
 - Include `statusUrl`, or `GET https://xquik.com/api/v1/x/write-actions/{id}`,
