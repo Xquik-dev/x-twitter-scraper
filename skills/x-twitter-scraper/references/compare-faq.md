@@ -108,8 +108,7 @@ passwords, 2FA codes, cookies, or session tokens.
 
 - Deleted, protected, or unavailable content can stay inaccessible. Xquik
   omits missing optional fields and never invents data.
-- Standard rate limits allow 500 reads per second and 6,000 changes per minute
-  per account, including connected X write actions. A `429` includes
-  `Retry-After`.
+- Standard read rate limits allow 500 GET, HEAD, and OPTIONS requests per second
+  per account across all API keys. A `429` includes `Retry-After`.
 - The repository README lists typed TypeScript and Python SDKs.
 - Docs for the user are at `https://docs.xquik.com`.
